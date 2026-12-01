@@ -58,7 +58,7 @@ cuantitativos de la Oleada 3.
 
 El banco contiene **68 entidades**: 21 conceptos, 45 signos y 2 casos.
 El índice contiene 61 entidades, todas publicadas.
-Hay **7 borradores**: 6 signos y 1 caso, excluidos de las salidas públicas. Incluyen 6 fichas de planificación sin redacción clínica; el concepto de exploración no concluyente fue aprobado y publicado el 2026-11-03 con envío a 12 suscriptores.
+Hay **6 borradores**: 5 signos y 1 caso, excluidos de las salidas públicas. Incluyen 5 fichas de planificación sin redacción clínica; el concepto de exploración no concluyente fue aprobado y publicado el 2026-11-03 con envío a 12 suscriptores.
 Hay 39 signos con URL pública. ONSD fue revisado y publicado el
 2026-10-10, con envío por email a 12 suscriptores e imagen de Wikimedia Commons.
 Tiroides fue publicada el 2026-10-22 con imagen atribuida de Wikimedia Commons.
@@ -257,7 +257,7 @@ y `conceptos`; no implican que una competencia clínica ya haya sido adquirida.
 
 ### 6.2. Otras extensiones — después del bloque obstétrico
 
-Se conserva el orden relativo de los temas pendientes. Carótidas incluirá
+Se conserva el orden relativo de los temas pendientes. El capítulo de carótidas incluye
 explícitamente adquisición dúplex, Doppler color y Doppler espectral.
 
 | signo | sistema | organo | nivel | notas |
@@ -265,7 +265,7 @@ explícitamente adquisición dúplex, Doppler color y Doppler espectral.
 | [Vaina del nervio óptico (ONSD)](https://www.biosemiotics.net/vaina-del-nervio-optico-una-pista-de-presion-no-un-permiso-para-descartar/) | nervioso | nervio-optico | intermedio | ✅ publicado; sospecha de presión intracraneal elevada en adultos; seguridad ocular y límites de medición; imagen anatómica de Wikimedia Commons en dominio público |
 | [Pancreatitis](https://www.biosemiotics.net/pancreatitis-en-pocus-lo-que-el-pancreas-deja-ver/) | digestivo | pancreas | intermedio | ✅ publicado el 2026-10-15 con imagen de Wikimedia Commons, CC BY-SA 4.0; adquisición transabdominal, apoyo y búsqueda biliar; revisión clínica aprobada por Alcy el 2026-10-15 |
 | [Tiroides (nódulos, bocio)](https://www.biosemiotics.net/tiroides-en-pocus-reconocer-el-hallazgo-y-orientar-el-siguiente-paso/) | endocrino | tiroides | intermedio | ✅ publicado el 2026-10-22 con imagen de Wikimedia Commons, CC BY-SA 3.0; adquisición con sonda lineal, nódulos y bocio en adultos; TI-RADS aparte; revisión clínica aprobada por Alcy el 2026-10-22 |
-| Carótidas (estenosis, GIM) | vascular | carotida | avanzado | Planificación en [signo-carotidas](signos/carotidas.qmd); adquisición dúplex, Doppler color y espectral |
+| Carótidas (estenosis, GIM) | vascular | carotida | avanzado | [Carótidas](signos/carotidas.qmd) con revisión clínica y editorial aprobada el 2026-12-01. Incluye adquisición dúplex, Doppler color y espectral. |
 | Arterial periférico | vascular | arteria-periferica | avanzado | Planificación en [signo-arterial-periferico](signos/arterial-periferico.qmd); Doppler, isquemia/pulsos |
 | Rastreo ganglionar | musculoesqueletico | ganglio | intermedio | Planificación en [signo-rastreo-ganglionar](signos/rastreo-ganglionar.qmd); descripción y límites |
 | Colecistitis alitiásica | digestivo | vesicula | intermedio | Planificación en [signo-colecistitis-alitiasica](signos/colecistitis-alitiasica.qmd); unidad independiente |
@@ -323,7 +323,7 @@ Cada cifra, verificada contra PubMed antes de publicar. Cada signo, con su secci
 - Oleada 1 completada: **8 de 8 signos**
 - Oleada 2 **escrita completa: 8 de 8 signos** (8 publicados, 0 esperando URL). La fila «colección/absceso, hernia complicada» se desdobló en dos: son dos significantes y dos decisiones distintas
 - Conceptos base pendientes de las oleadas 1–3: **0** — Doppler y «Cuantificación y sus límites» escritos y validados. **La Oleada 3 está completa**
-- Concepto base POCUS en la embarazada: **publicado**. Permanecen **6 fichas de planificación**, todas de signos, incluidas en el banco y excluidas de las salidas públicas. El bloque de embarazo temprano está publicado completo. Hay **61 fichas publicadas**, incluido el caso de integración obstétrica. La primera edición conserva sus **56 fichas hasta el 2026-11-13**.
+- Concepto base POCUS en la embarazada: **publicado**. Permanecen **5 fichas de planificación**, todas de signos, incluidas en el banco y excluidas de las salidas públicas. El bloque de embarazo temprano está publicado completo. Hay **61 fichas publicadas**, incluido el caso de integración obstétrica. La primera edición conserva sus **56 fichas hasta el 2026-11-13**.
 - FAST/eFAST **completo**: 4 ventanas nuevas (Morrison, esplenorrenal, Douglas, hemotórax) + el nodo integrador `protocolo-fast` como concepto de técnica; pericardio y neumotórax se reutilizan de la Oleada 1
 - El banco superó las **~48 entidades** proyectadas; coartación aórtica
   cierra la Oleada 3. La secuencia editorial continúa con el bloque obstétrico

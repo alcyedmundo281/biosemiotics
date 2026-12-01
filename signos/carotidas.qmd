@@ -1,36 +1,84 @@
 ---
-estado: borrador
-fecha_revision: null
+estado: revisado
+fecha_revision: 2026-12-01
+revisado_por: Alcy Torres
 ghost_id: null
 id: signo-carotidas
 tipo: signo
 titulo: 'Carótidas: estenosis y grosor íntima-media'
 url: ''
-organo: carotida
-ventana: null
-sonda: []
-nivel: avanzado
-significante: null
-significado: null
-decision: null
-umbral: ''
-se_basa_en:
-- doppler
-- tipos-de-sonda
-- cuantificacion-limites
-contrasta_con: []
-falsos_positivos: []
-medios: []
-refs: []
 sistema: vascular
-abstract: ''
-tags:
-- planificacion-editorial
-- extensiones
+organo: carotida
+ventana: cervical-anterolateral-bilateral
+sonda: [lineal]
+nivel: avanzado
+escenario: [consulta, urgencias]
+pregunta_clinica: '¿Hay una placa que estrecha la carótida interna y altera el flujo en el mismo segmento?'
+abstract: >
+  El dúplex carotídeo combina la imagen de la placa con el Doppler color y
+  espectral para reconocer un estrechamiento focal de la carótida interna.
+  El grosor íntima-media describe la pared de un segmento sin placa y se
+  mide por separado. Una exploración focal ayuda a documentar la sospecha.
+  Los síntomas neurológicos recientes requieren evaluación urgente aunque
+  la ventana sea limitada o parezca normal.
+significante: 'Placa que reduce la luz de la carótida interna con aceleración focal del flujo en el mismo segmento'
+significado: 'Sospecha de estenosis aterosclerótica cuya gravedad requiere un estudio vascular completo'
+decision: 'Priorizar la ruta neurovascular ante síntomas focales recientes y documentar el lado, el segmento y la calidad del hallazgo para la evaluación formal'
+umbral: 'En dúplex formal, la IAC usa 180 cm/s de velocidad sistólica pico como referencia para una estenosis de al menos el 50 % de la carótida interna, en conjunto con la placa y los parámetros Doppler complementarios'
+se_basa_en: [doppler, tipos-de-sonda, cuantificacion-limites]
+falsos_positivos:
+  - 'Aliasing en Doppler color por una escala demasiado baja'
+  - 'Velocidad sobrestimada por corrección angular oblicua respecto al flujo'
+  - 'Aceleración al atravesar una curva de la carótida interna sin placa visible'
+medios: []
+refs: [amin2023ait, aium2026cerebrovascular, gornik2021duplex, touboul2012mannheim, uspstf2021carotidas]
+tags: [pocus, vascular, carotidas, doppler]
+fecha: 2026-12-01
+actualizado: 2026-12-01
+licencia: CC BY 4.0
 ---
 
-**Ficha de planificación editorial.** No contiene una redacción clínica revisada.
+## La pregunta clínica
 
-Desarrollar adquisición dúplex, Doppler color y espectral. Delimitar por separado estenosis y grosor íntima-media; pendiente de evidencia y revisión.
+En un adulto con pérdida visual monocular transitoria, debilidad unilateral o alteración súbita del lenguaje, ¿hay una placa que estrecha la carótida interna y altera el flujo en el mismo sitio? Si los síntomas están presentes, activa de inmediato la ruta local de ictus. Si ya se resolvieron y son compatibles con un ataque isquémico transitorio (AIT), se requiere evaluación neurovascular urgente. El barrido cervical solo tiene cabida si puede hacerse sin retrasar el traslado, la evaluación ni la neuroimagen indicada [amin2023ait].
 
-No se han asignado referencias, umbrales, hallazgos, conductas ni datos de pacientes.
+## Por qué el examen físico no basta
+
+Un soplo cervical puede acompañar un flujo turbulento. La auscultación tiene precisión insuficiente para detectar o graduar una estenosis. Una placa, su efecto sobre la luz y el cambio de velocidad se valoran mediante un dúplex que reúna anatomía y flujo [uspstf2021carotidas] [aium2026cerebrovascular].
+
+## Cómo se obtiene la ventana
+
+1. **Modo B.** Con sonda lineal y el paciente en decúbito supino, gira suavemente la cabeza al lado contrario al explorado. Barre ambas carótidas comunes (ACC) hasta el bulbo y la bifurcación, en transversal y longitudinal. Sigue la carótida interna (ACI) tanto como permita la ventana. Las ramas cervicales ayudan a reconocer la carótida externa.
+2. **Doppler color.** Ajusta escala y ganancia para llenar la luz sin desbordar sus bordes. Busca un cambio focal del flujo donde la placa reduce la luz. Si el mosaico de color se extiende al segmento vecino, comprueba la escala antes de interpretarlo.
+3. **Doppler espectral.** En eje largo, coloca el volumen de muestra dentro del chorro y alinea la corrección angular con su dirección. Procura un ángulo de 45–60°. Busca el pico sistólico máximo en el estrechamiento y registra la velocidad al final de la diástole. Conserva el espectro de la ACC ipsilateral en el punto que define el protocolo del laboratorio para calcular la relación entre picos sistólicos ACI/ACC [aium2026cerebrovascular].
+
+## El signo
+
+**Significante.** Placa focal que ocupa parte de la luz de la ACI y coincide con aceleración espectral en el mismo segmento.
+
+**Significado.** La concordancia anatómica y hemodinámica apoya la sospecha de estenosis. Para graduarla, el laboratorio integra la placa, la velocidad sistólica pico, la velocidad al final de la diástole y la relación de picos sistólicos ACI/ACC [gornik2021duplex].
+
+Como referencia para el dúplex formal de una ACI nativa, la IAC recomienda 180 cm/s de velocidad sistólica pico como umbral de referencia para una estenosis de al menos el 50 % en combinación con los demás hallazgos. Algunas lesiones del 50–69 % presentan picos de 125 a menos de 180 cm/s, con relación ACI/ACC de al menos 2,0, placa significativa y otros indicios como turbulencia distal. Las categorías dependen del conjunto de datos y del protocolo validado del laboratorio. [Criterios de interpretación IAC](https://intersocietal.org/document/carotid-stenosis-interpretation-criteria/) [gornik2021duplex].
+
+**Grosor íntima-media (GIM).** Mide el espesor de la pared en eje largo, entre las interfaces luz–íntima y media–adventicia, en la pared lejana de la ACC distal, en un segmento libre de placa y al final de la diástole. Regístralo por separado. El GIM describe la pared y la estenosis describe cuánto se estrecha la luz en un segmento [touboul2012mannheim].
+
+## La bifurcación
+
+- **Síntomas focales recientes.** La decisión inmediata depende de la historia y el examen, incluso si la imagen carotídea parece normal. Comunica la cronología de los síntomas y activa la evaluación neurovascular indicada [amin2023ait].
+- **Placa observada de forma incidental.** Documenta el lado, el segmento, los hallazgos y la calidad de la ventana. Integra el hallazgo con el riesgo vascular y decide con el equipo tratante si un dúplex formal aportaría información que cambie la conducta. La USPSTF desaconseja el tamizaje de estenosis carotídea en la población adulta asintomática general [uspstf2021carotidas].
+- **Ventana incompleta o hallazgos discordantes.** Informa qué segmento quedó sin valorar y por qué. Si existe indicación clínica, recurre al estudio vascular completo o a la modalidad de imagen que defina la ruta neurovascular [aium2026cerebrovascular] [amin2023ait].
+
+## Dónde NO confiar
+
+- **Color sin correlato.** Una escala baja puede producir aliasing en una luz permeable. Busca el estrechamiento en modo B y comprueba con espectral el sitio que muestra el mosaico [aium2026cerebrovascular].
+- **Ángulo inadecuado o tortuosidad.** Una cifra alta en una curva sin placa visible requiere revisar la geometría del flujo y repetir la medición desde otra ventana. Declara la limitación si el ángulo sigue siendo inadecuado [aium2026cerebrovascular].
+- **Sombra calcificada o flujo muy lento.** Si la sombra oculta la luz, la falta de señal en ese tramo deja la permeabilidad indeterminada. En una casi oclusión las velocidades pueden ser altas, bajas o indetectables. Se necesita confirmación formal antes de clasificar el vaso como ocluido [aium2026cerebrovascular]. [Criterios de interpretación IAC](https://intersocietal.org/document/carotid-stenosis-interpretation-criteria/).
+- **Una ventana focal aparentemente normal.** Un AIT puede tener otra causa y la exploración del cuello cubre solo parte del árbol vascular. Mantén la evaluación urgente guiada por los síntomas [amin2023ait].
+
+## Practica esto
+
+En un taller supervisado, sigue la carótida común hasta sus dos ramas, identifica la externa por una rama visible y guarda un espectro longitudinal de la interna con el ángulo en pantalla. Después, baja la escala de color y vuelve a ajustarla. Observa qué parte del mosaico desaparece al corregir el equipo. Si practicas la medición del GIM, registra el plano y marca las dos interfaces en una zona sin placa [aium2026cerebrovascular] [touboul2012mannheim].
+
+## Discusión abierta
+
+Si el color muestra un mosaico en una curva y la velocidad parece alta, ¿qué revisarías primero? ¿Qué documentarías si la calcificación impide ver la luz en el punto donde sospechas la lesión?
