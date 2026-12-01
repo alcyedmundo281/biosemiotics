@@ -1384,6 +1384,65 @@
    "n_refs": 10
   },
   {
+   "id": "signo-carotidas",
+   "tipo": "signo",
+   "titulo": "Carótidas: estenosis y grosor íntima-media",
+   "estado": "revisado",
+   "fecha_revision": "2026-12-01",
+   "ghost_id": null,
+   "ghost_sha256": "75a17e9b4c499ab7bef2684e47ac96e25497aa26857afc9be13fd0e4d3c3bb3b",
+   "abstract": "El dúplex carotídeo combina la imagen de la placa con el Doppler color y espectral para reconocer un estrechamiento focal de la carótida interna. El grosor íntima-media describe la pared de un segmento sin placa y se mide por separado. Una exploración focal ayuda a documentar la sospecha. Los síntomas neurológicos recientes requieren evaluación urgente aunque la ventana sea limitada o parezca normal.\n",
+   "sistema": "vascular",
+   "organo": "carotida",
+   "nivel": "avanzado",
+   "ventana": "cervical-anterolateral-bilateral",
+   "pregunta_clinica": "¿Hay una placa que estrecha la carótida interna y altera el flujo en el mismo segmento?",
+   "significante": "Placa que reduce la luz de la carótida interna con aceleración focal del flujo en el mismo segmento",
+   "significado": "Sospecha de estenosis aterosclerótica cuya gravedad requiere un estudio vascular completo",
+   "umbral": "En dúplex formal, la IAC usa 180 cm/s de velocidad sistólica pico como referencia para una estenosis de al menos el 50 % de la carótida interna, en conjunto con la placa y los parámetros Doppler complementarios",
+   "licencia": "CC BY 4.0",
+   "revisado_por": "Alcy Torres",
+   "fecha": "2026-12-01",
+   "actualizado": "2026-12-01",
+   "decision": "Priorizar la ruta neurovascular ante síntomas focales recientes y documentar el lado, el segmento y la calidad del hallazgo para la evaluación formal",
+   "sonda": [
+    "lineal"
+   ],
+   "escenario": [
+    "consulta",
+    "urgencias"
+   ],
+   "tags": [
+    "pocus",
+    "vascular",
+    "carotidas",
+    "doppler"
+   ],
+   "falsos_positivos": [
+    "Aliasing en Doppler color por una escala demasiado baja",
+    "Velocidad sobrestimada por corrección angular oblicua respecto al flujo",
+    "Aceleración al atravesar una curva de la carótida interna sin placa visible"
+   ],
+   "se_basa_en": [
+    "doppler",
+    "tipos-de-sonda",
+    "cuantificacion-limites"
+   ],
+   "autores": [
+    {
+     "nombre": "Alcy Torres"
+    }
+   ],
+   "refs": [
+    "amin2023ait",
+    "aium2026cerebrovascular",
+    "gornik2021duplex",
+    "touboul2012mannheim",
+    "uspstf2021carotidas"
+   ],
+   "n_refs": 5
+  },
+  {
    "id": "signo-coartacion-aortica",
    "tipo": "signo",
    "titulo": "Coartación aórtica: la obstrucción que hay que buscar más allá del corazón",
