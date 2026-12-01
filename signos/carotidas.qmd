@@ -1,12 +1,15 @@
 ---
-estado: revisado
+estado: publicado
+numero: 62
+volumen: 1
+fecha_publicacion: "2026-12-01T12:53:30.000Z"
 fecha_revision: 2026-12-01
 revisado_por: Alcy Torres
-ghost_id: null
+ghost_id: "6b0ec1f012087e000165bdcb"
 id: signo-carotidas
 tipo: signo
 titulo: 'Carótidas: estenosis y grosor íntima-media'
-url: ''
+url: "https://www.biosemiotics.net/carotidas-estenosis-y-grosor-intima-media/"
 sistema: vascular
 organo: carotida
 ventana: cervical-anterolateral-bilateral
@@ -30,7 +33,17 @@ falsos_positivos:
   - 'Aliasing en Doppler color por una escala demasiado baja'
   - 'Velocidad sobrestimada por corrección angular oblicua respecto al flujo'
   - 'Aceleración al atravesar una curva de la carótida interna sin placa visible'
-medios: []
+medios:
+  - tipo: imagen
+    destacada: true
+    id: 'wikimedia:Carotid ultrasound.jpg'
+    descripcion: 'Colocación de la sonda en el cuello, imagen carotídea con Doppler color y trazado espectral del flujo'
+    credito: 'National Heart, Lung, and Blood Institute (NIH)'
+    fuente: Wikimedia Commons
+    fuente_url: 'https://commons.wikimedia.org/wiki/File:Carotid_ultrasound.jpg'
+    licencia_img: Dominio público
+    licencia_url: 'https://creativecommons.org/publicdomain/mark/1.0/'
+    archivo_local: assets/img/carotidas-duplex.jpg
 refs: [amin2023ait, aium2026cerebrovascular, gornik2021duplex, touboul2012mannheim, uspstf2021carotidas]
 tags: [pocus, vascular, carotidas, doppler]
 fecha: 2026-12-01
