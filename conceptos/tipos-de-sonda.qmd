@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a63a8ae7daff4000136f296
 id: tipos-de-sonda
 tipo: concepto
-titulo: "Sondas y orientación"
+titulo: "Sondas y orientación en ultrasonido: elegir la huella y no invertir la anatomía"
 url: "https://www.biosemiotics.net/sondas-orientacion-ultrasonido/"
 
 abstract: >

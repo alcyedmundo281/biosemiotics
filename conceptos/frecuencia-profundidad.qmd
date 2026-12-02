@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a5c53fef39c0b00010f47ca
 id: frecuencia-profundidad
 tipo: concepto
-titulo: "Frecuencia vs. profundidad"
+titulo: "Frecuencia y profundidad en ultrasonido: elegir la resolución que todavía llega al objetivo"
 url: "https://www.biosemiotics.net/frecuencia-profundidad-ultrasonido/"
 
 abstract: >

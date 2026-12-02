@@ -6,7 +6,7 @@ fecha_revision: 2026-11-14
 ghost_id: 6a65874e5aa3610001e68cfe
 id: ventanas-cardiacas
 tipo: concepto
-titulo: "Ventanas cardíacas"
+titulo: "Ventanas cardíacas en POCUS: orientar el corazón antes de interpretar"
 url: "https://www.biosemiotics.net/ventanas-cardiacas-en-pocus-orientar-el-corazon-antes-de-interpretar/"
 
 abstract: >

@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a5b75d7f39c0b00010f4753
 id: signo-riñon-cronico
 tipo: signo
-titulo: "Riñón crónico"
+titulo: "Riñón crónico en ultrasonido: interpretar tamaño, ecogenicidad y cortical sin confundir cronicidad con irreversibilidad"
 sistema: genitourinario
 organo: riñon
 ventana: flanco

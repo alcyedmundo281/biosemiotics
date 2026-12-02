@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a5acd00fe9c8200010c8ea1
 id: signo-derrame-pleural
 tipo: signo
-titulo: "Derrame pleural"
+titulo: "Derrame pleural en ultrasonido: detectar, caracterizar y decidir con seguridad"
 titulo_en: "Pleural effusion"
 url: "https://www.biosemiotics.net/derrame-pleural-ultrasonido/"
 doi: null

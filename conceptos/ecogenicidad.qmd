@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a5580898e1e420001c28c90
 id: ecogenicidad
 tipo: concepto
-titulo: "El lenguaje de la ecogenicidad"
+titulo: "Aprender a leer el cuerpo vivo"
 
 abstract: >
   Escala de grises que ordena la imagen según cuánto sonido refleja cada

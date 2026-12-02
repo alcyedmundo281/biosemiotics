@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a6a212cbe7b070001fd33b3
 id: signo-derrame-pericardico
 tipo: signo
-titulo: "Derrame pericárdico"
+titulo: "Derrame pericárdico en POCUS: reconocer líquido sin confundirlo con taponamiento"
 titulo_en: "Pericardial effusion"
 url: "https://www.biosemiotics.net/derrame-pericardico-en-pocus-reconocer-liquido-sin-confundirlo-con-taponamiento/"
 doi: null

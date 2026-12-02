@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a6a239bbe7b070001fd33d4
 id: signo-globo-vesical
 tipo: signo
-titulo: "Globo vesical"
+titulo: "Globo vesical en POCUS: confirmar retención antes de sondar"
 titulo_en: "Distended urinary bladder"
 url: "https://www.biosemiotics.net/globo-vesical-en-pocus-confirmar-retencion-antes-de-sondar/"
 doi: null

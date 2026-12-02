@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a63a75e7daff4000136f285
 id: propagacion-sonido
 tipo: concepto
-titulo: "Velocidad de propagación"
+titulo: "Velocidad de propagación: cómo el tiempo de vuelo se convierte en profundidad"
 url: "https://www.biosemiotics.net/velocidad-propagacion-ultrasonido/"
 
 abstract: >
