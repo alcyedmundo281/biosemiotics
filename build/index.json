@@ -3,7 +3,7 @@
   {
    "id": "artefacto-refuerzo-posterior",
    "tipo": "concepto",
-   "titulo": "Refuerzo acústico posterior",
+   "titulo": "Refuerzo acústico posterior: por qué el líquido ilumina el campo profundo",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a63a1147daff4000136f23e",
@@ -48,7 +48,7 @@
   {
    "id": "artefacto-reverberacion",
    "tipo": "concepto",
-   "titulo": "Reverberación",
+   "titulo": "Reverberación en ultrasonido: reconocer ecos repetidos sin confundirlos con anatomía",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a63a3547daff4000136f24a",
@@ -93,7 +93,7 @@
   {
    "id": "artefacto-sombra-acustica",
    "tipo": "concepto",
-   "titulo": "Sombra acústica",
+   "titulo": "Sombra acústica en ultrasonido: cuando la ausencia de ecos informa",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a639fe27daff4000136f232",
@@ -349,7 +349,7 @@
   {
    "id": "ecogenicidad",
    "tipo": "concepto",
-   "titulo": "El lenguaje de la ecogenicidad",
+   "titulo": "Aprender a leer el cuerpo vivo",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a5580898e1e420001c28c90",
@@ -394,7 +394,7 @@
   {
    "id": "efecto-piezoelectrico",
    "tipo": "concepto",
-   "titulo": "Efecto piezoeléctrico",
+   "titulo": "Efecto piezoeléctrico en ultrasonido: cómo la sonda convierte electricidad, sonido e imagen",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a5c5145f39c0b00010f4798",
@@ -486,7 +486,7 @@
   {
    "id": "frecuencia-profundidad",
    "tipo": "concepto",
-   "titulo": "Frecuencia vs. profundidad",
+   "titulo": "Frecuencia y profundidad en ultrasonido: elegir la resolución que todavía llega al objetivo",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a5c53fef39c0b00010f47ca",
@@ -532,7 +532,7 @@
   {
    "id": "knobology-ganancia",
    "tipo": "concepto",
-   "titulo": "Ganancia",
+   "titulo": "Ganancia en ultrasonido: amplificar la señal sin fabricar información",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a5c56c3f39c0b00010f47fa",
@@ -579,7 +579,7 @@
   {
    "id": "knobology-profundidad",
    "tipo": "concepto",
-   "titulo": "Profundidad",
+   "titulo": "Profundidad en ultrasonido: mostrar solo el campo que responde la pregunta",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a63a4d17daff4000136f257",
@@ -717,7 +717,7 @@
   {
    "id": "propagacion-sonido",
    "tipo": "concepto",
-   "titulo": "Velocidad de propagación",
+   "titulo": "Velocidad de propagación: cómo el tiempo de vuelo se convierte en profundidad",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a63a75e7daff4000136f285",
@@ -871,7 +871,7 @@
   {
    "id": "tipos-de-sonda",
    "tipo": "concepto",
-   "titulo": "Sondas y orientación",
+   "titulo": "Sondas y orientación en ultrasonido: elegir la huella y no invertir la anatomía",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a63a8ae7daff4000136f296",
@@ -917,7 +917,7 @@
   {
    "id": "ventanas-cardiacas",
    "tipo": "concepto",
-   "titulo": "Ventanas cardíacas",
+   "titulo": "Ventanas cardíacas en POCUS: orientar el corazón antes de interpretar",
    "estado": "publicado",
    "fecha_revision": "2026-11-14",
    "ghost_id": "6a65874e5aa3610001e68cfe",
@@ -1858,7 +1858,7 @@
   {
    "id": "signo-derrame-pericardico",
    "tipo": "signo",
-   "titulo": "Derrame pericárdico",
+   "titulo": "Derrame pericárdico en POCUS: reconocer líquido sin confundirlo con taponamiento",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a6a212cbe7b070001fd33b3",
@@ -1951,7 +1951,7 @@
   {
    "id": "signo-derrame-pleural",
    "tipo": "signo",
-   "titulo": "Derrame pleural",
+   "titulo": "Derrame pleural en ultrasonido: detectar, caracterizar y decidir con seguridad",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a5acd00fe9c8200010c8ea1",
@@ -2396,7 +2396,7 @@
   {
    "id": "signo-eyeball-ef",
    "tipo": "signo",
-   "titulo": "Función sistólica del VI a ojo (Eyeball EF)",
+   "titulo": "Función sistólica del VI a ojo: clasificar antes de cuantificar",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a6a22babe7b070001fd33c4",
@@ -3024,7 +3024,7 @@
   {
    "id": "signo-globo-vesical",
    "tipo": "signo",
-   "titulo": "Globo vesical",
+   "titulo": "Globo vesical en POCUS: confirmar retención antes de sondar",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a6a239bbe7b070001fd33d4",
@@ -3411,7 +3411,7 @@
   {
    "id": "signo-lineas-b",
    "tipo": "signo",
-   "titulo": "Líneas B (pulmón húmedo)",
+   "titulo": "Líneas B en ultrasonido pulmonar: del artefacto a la decisión clínica",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a5ab6f68539bf00012ae967",
@@ -3857,7 +3857,7 @@
   {
    "id": "signo-perfil-a",
    "tipo": "signo",
-   "titulo": "Perfil A (pulmón seco)",
+   "titulo": "Perfil A: leer el pulmón seco sin confundirlo con neumotórax",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a656b875aa3610001e68cc5",
@@ -4038,7 +4038,7 @@
   {
    "id": "signo-riñon-cronico",
    "tipo": "signo",
-   "titulo": "Riñón crónico",
+   "titulo": "Riñón crónico en ultrasonido: interpretar tamaño, ecogenicidad y cortical sin confundir cronicidad con irreversibilidad",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a5b75d7f39c0b00010f4753",
@@ -4098,7 +4098,7 @@
   {
    "id": "signo-sobrecarga-vd",
    "tipo": "signo",
-   "titulo": "Ventrículo derecho dilatado (sobrecarga aguda de presión)",
+   "titulo": "Sobrecarga del ventrículo derecho (TEP)",
    "estado": "publicado",
    "fecha_revision": null,
    "ghost_id": "6a763014ef685b00018b9234",
