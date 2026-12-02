@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a5ab6f68539bf00012ae967
 id: signo-lineas-b
 tipo: signo
-titulo: "Líneas B (pulmón húmedo)"
+titulo: "Líneas B en ultrasonido pulmonar: del artefacto a la decisión clínica"
 titulo_en: "B-lines (wet lung)"
 url: "https://www.biosemiotics.net/lineas-b-ultrasonido-pulmonar/"
 doi: null

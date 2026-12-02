@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: "6a5c56c3f39c0b00010f47fa"
 id: knobology-ganancia
 tipo: concepto
-titulo: "Ganancia"
+titulo: "Ganancia en ultrasonido: amplificar la señal sin fabricar información"
 url: "https://www.biosemiotics.net/ganancia-ultrasonido/"
 
 abstract: >

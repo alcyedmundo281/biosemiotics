@@ -567,6 +567,38 @@ verifica PMID/Crossref; la fase publicadora nunca toca esos campos. El rol
 publicador aporta lo que no existe antes de Ghost —URL e imagen finales— y el
 rol proveedor lo propaga después a los derivados.
 
+#### Metadatos de cita y enlace a Atlas por ficha nueva
+
+Después de registrar la publicación en el banco (paso 1), abre el artículo
+publicado y copia su h1 visible, su URL canónica y el día UTC de
+`article:published_time`. Coteja ese día con `fecha_publicacion` registrada.
+
+1. En el editor del artículo, abre **Post Settings → Code Injection → Post
+   Header**. Conserva el contenido previo y añade o reemplaza únicamente el
+   bloque delimitado por `<!-- citation:start -->` y `<!-- citation:end -->`.
+   Usa UTF-8 y escapa los valores como atributos HTML. Completa los siete
+   campos de la tabla.
+
+   | Etiqueta | Valor |
+   | --- | --- |
+   | `citation_title` | h1 visible del artículo |
+   | `citation_author` | Una etiqueta por autor del post, en formato `Apellido, Nombre` |
+   | `citation_publication_date` | Día UTC en `AAAA/MM/DD` |
+   | `citation_journal_title` | biosemiotics — atlas de POCUS para el médico de primer contacto |
+   | `citation_issn` | 3144-7813 |
+   | `citation_volume` | Año UTC de publicación menos 2025 |
+   | `citation_language` | es |
+
+   Guarda con **Update** y comprueba los siete campos en el HTML público. Debe haber un solo
+   `citation_title`, igual al h1, y la fecha debe coincidir con el día UTC de
+   `article:published_time`.
+2. En la página [Atlas](https://www.biosemiotics.net/atlas/), abre la tarjeta
+   HTML **Todas las fichas** (`id="fichas-del-seriado"`). Inserta en su `<ol>`
+   una línea `<li><a href="URL_CANONICA">H1_PUBLICADO</a></li>` en la posición
+   del `numero` registrado, con URL y título escapados en HTML. Guarda con
+   **Update** y confirma en el HTML público que el enlace aparece una sola
+   vez y que se llega por la ruta portada → Atlas → artículo.
+
 ### 3. Traspaso atómico del índice — obligatorio
 
 Para que el buscador nunca quede mostrando «(sin publicar)» después de que el

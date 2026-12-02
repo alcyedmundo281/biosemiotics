@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a63a1147daff4000136f23e
 id: artefacto-refuerzo-posterior
 tipo: concepto
-titulo: "Refuerzo acústico posterior"
+titulo: "Refuerzo acústico posterior: por qué el líquido ilumina el campo profundo"
 url: "https://www.biosemiotics.net/refuerzo-acustico-posterior-ultrasonido/"
 
 abstract: >

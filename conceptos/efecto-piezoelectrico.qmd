@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a5c5145f39c0b00010f4798
 id: efecto-piezoelectrico
 tipo: concepto
-titulo: "Efecto piezoeléctrico"
+titulo: "Efecto piezoeléctrico en ultrasonido: cómo la sonda convierte electricidad, sonido e imagen"
 url: "https://www.biosemiotics.net/efecto-piezoelectrico-ultrasonido/"
 
 abstract: >

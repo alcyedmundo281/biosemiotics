@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a63a3547daff4000136f24a
 id: artefacto-reverberacion
 tipo: concepto
-titulo: "Reverberación"
+titulo: "Reverberación en ultrasonido: reconocer ecos repetidos sin confundirlos con anatomía"
 url: "https://www.biosemiotics.net/reverberacion-ultrasonido/"
 
 abstract: >

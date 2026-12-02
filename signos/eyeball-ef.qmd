@@ -6,7 +6,7 @@ fecha_revision: null
 ghost_id: 6a6a22babe7b070001fd33c4
 id: signo-eyeball-ef
 tipo: signo
-titulo: "Función sistólica del VI a ojo (Eyeball EF)"
+titulo: "Función sistólica del VI a ojo: clasificar antes de cuantificar"
 titulo_en: "Visual assessment of left ventricular systolic function"
 url: "https://www.biosemiotics.net/funcion-sistolica-del-vi-a-ojo-clasificar-antes-de-cuantificar/"
 doi: null
