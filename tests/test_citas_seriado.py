@@ -3,11 +3,15 @@ import sys
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import MagicMock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
+from citas_ghost_admin import GhostAdmin, aplicar, combinar_head
 from citas_seriado import (
     AUTOR_PREDETERMINADO,
+    FIN,
+    INICIO,
     Ficha,
     HTMLArticulo,
     bloque,
@@ -124,6 +128,43 @@ class CitasSeriadoTest(unittest.TestCase):
         )
         with self.assertRaisesRegex(ValueError, "apellido"):
             formatear_autores([{"nombre": "María Pérez López"}])
+
+
+    def test_combina_el_head_sin_alterar_el_contenido_ajeno(self) -> None:
+        prefijo, sufijo = '<meta name="otro" content="&amp;">\r\n', '\n<script>1</script>\n'
+        anterior = prefijo + f"{INICIO}\nprevio\n{FIN}" + sufijo
+        contenido = f"{INICIO}\nnuevo\n{FIN}"
+        resultado = combinar_head(anterior, contenido)
+        self.assertEqual(resultado, prefijo + contenido + sufijo)
+        self.assertEqual(combinar_head(resultado, contenido), resultado)
+        self.assertEqual(combinar_head(prefijo, contenido), prefijo + contenido)
+        for roto in (INICIO, FIN + INICIO, INICIO + FIN + FIN):
+            with self.subTest(roto=roto), self.assertRaisesRegex(ValueError, "marcadores"):
+                combinar_head(roto, contenido)
+
+    def test_admin_api_aplica_solo_head_con_control_de_version(self) -> None:
+        pagina = pagina_publica()
+        esperado = bloque(etiquetas(self.ficha, pagina))
+        anterior = {
+            "id": self.ficha.ghost_id, "status": "published", "url": URL,
+            "published_at": pagina.fecha, "updated_at": "2026-12-01T01:01:00Z",
+            "codeinjection_head": "<!-- previo -->",
+        }
+        nuevo = "<!-- previo -->\n" + esperado
+        admin = MagicMock(spec=GhostAdmin)
+        actualizado = dict(anterior, codeinjection_head=nuevo)
+        admin.post.side_effect = [anterior, actualizado]
+        self.assertTrue(aplicar(self.ficha, admin, pagina))
+        admin.post.assert_called_with(
+            self.ficha.ghost_id,
+            {"updated_at": anterior["updated_at"], "codeinjection_head": nuevo},
+        )
+        self.assertEqual(admin.post.call_count, 2)
+
+        admin.reset_mock()
+        admin.post.side_effect = [actualizado]
+        self.assertFalse(aplicar(self.ficha, admin, pagina))
+        admin.post.assert_called_once_with(self.ficha.ghost_id)
 
 
 if __name__ == "__main__":
