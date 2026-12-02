@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Exporta las fichas publicadas del banco como artículos BibTeX en UTF-8."""
+"""Exporta el BibTeX del banco con los títulos públicos de Ghost."""
 
 from __future__ import annotations
 
 import argparse
+import re
 import sys
+from collections.abc import Mapping
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +23,7 @@ from rutas import (
     raiz_desde_argumentos,
 )
 from verificar_numeracion import verificar as verificar_numeracion
+from verificar_publicacion import descargar
 
 AUTOR = "Torres Guerrero, Alcy Edmundo"
 ESCAPES_TEX = str.maketrans({
@@ -49,7 +54,59 @@ def autores_bibtex(datos: object) -> str:
     return " and ".join(autores)
 
 
-def renderizar(entidades: list[dict[str, Any]]) -> str:
+class EncabezadoPublico(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.titulos: list[str] = []
+        self.canonicas: list[str] = []
+        self.partes: list[str] | None = None
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        atributos = dict(attrs)
+        if tag == "h1" and "hidden" not in atributos:
+            self.partes = []
+        elif tag == "br" and self.partes is not None:
+            self.partes.append(" ")
+        elif tag == "link" and "canonical" in (atributos.get("rel") or "").lower().split():
+            self.canonicas.append(atributos.get("href") or "")
+
+    def handle_data(self, data: str) -> None:
+        if self.partes is not None:
+            self.partes.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "h1" and self.partes is not None:
+            titulo = re.sub(r"[ \t\r\n\f]+", " ", "".join(self.partes)).strip(" ")
+            self.titulos.append(titulo)
+            self.partes = None
+
+
+def titulo_publico(url: str) -> str:
+    try:
+        html, final, tipo = descargar(url)
+        if final != url or not tipo.lower().startswith("text/html"):
+            raise ValueError("la respuesta no es el HTML de la URL del banco")
+        pagina = EncabezadoPublico()
+        pagina.feed(html.decode("utf-8"))
+        pagina.close()
+        if pagina.canonicas != [url]:
+            raise ValueError("se esperaba una única URL canónica igual a la del banco")
+        if len(pagina.titulos) != 1 or not pagina.titulos[0]:
+            raise ValueError("se esperaba un único h1 no vacío en el artículo")
+        return pagina.titulos[0]
+    except (OSError, ValueError) as exc:
+        raise ValueError(f"{url}: {exc}") from exc
+
+
+def obtener_titulos(publicadas: list[dict[str, Any]]) -> dict[str, str]:
+    urls = [ficha["url"] for ficha in publicadas]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        return dict(zip(urls, pool.map(titulo_publico, urls)))
+
+
+def renderizar(
+    entidades: list[dict[str, Any]], titulos_publicos: Mapping[str, str],
+) -> str:
     verificar_numeracion(entidades)
     publicadas = seleccionar_publicables(entidades, solo_publicados=True)
     entradas = []
@@ -61,9 +118,12 @@ def renderizar(entidades: list[dict[str, Any]]) -> str:
         volumen = ficha.get("volumen", 1 if anio == 2026 else None)
         if type(volumen) is not int or volumen < 1:
             raise ValueError(f"{ficha['_archivo']}: falta un volumen válido del seriado")
+        titulo = titulos_publicos.get(ficha["url"])
+        if not titulo or not titulo.strip():
+            raise ValueError(f"{ficha['_archivo']}: falta el h1 público de Ghost")
         campos = {
             "author": autores_bibtex(ficha.get("autores")).translate(ESCAPES_TEX),
-            "title": ficha["titulo"].translate(ESCAPES_TEX),
+            "title": titulo.translate(ESCAPES_TEX),
             "journal": TITULO_SERIADO,
             "year": str(anio),
             "volume": str(volumen),
@@ -86,7 +146,9 @@ def main() -> int:
     raiz = raiz_desde_argumentos(parser, args)
     destino = desde_raiz(raiz, args.salida)
     try:
-        contenido = renderizar(cargar(raiz))
+        entidades = cargar(raiz)
+        publicadas = seleccionar_publicables(entidades, solo_publicados=True)
+        contenido = renderizar(entidades, obtener_titulos(publicadas))
         destino.parent.mkdir(parents=True, exist_ok=True)
         escribir_texto(destino, contenido)
     except (OSError, RuntimeError, TypeError, ValueError) as exc:

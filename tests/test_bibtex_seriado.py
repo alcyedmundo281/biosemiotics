@@ -3,10 +3,15 @@ import sys
 import unittest
 from pathlib import Path
 from typing import Any
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from bibtex_seriado import renderizar
+from bibtex_seriado import renderizar, titulo_publico
+
+URL = "https://www.biosemiotics.net/ficha-1/"
+TITULOS = {URL: "Título publicado & POCUS",
+           "https://www.biosemiotics.net/ficha-2/": "Segundo título publicado"}
 
 
 def ficha(numero: int, **datos: Any) -> dict[str, Any]:
@@ -15,7 +20,7 @@ def ficha(numero: int, **datos: Any) -> dict[str, Any]:
         "id": f"ficha-{numero}",
         "tipo": "signo",
         "estado": "publicado",
-        "titulo": "Título & POCUS",
+        "titulo": "Título del banco",
         "numero": numero,
         "fecha_publicacion": "2026-01-01T00:02:00.000Z",
         "url": f"https://www.biosemiotics.net/ficha-{numero}/",
@@ -24,12 +29,13 @@ def ficha(numero: int, **datos: Any) -> dict[str, Any]:
 
 
 class BibtexSeriadoTest(unittest.TestCase):
-    def test_exporta_la_ficha_desde_el_banco_en_utf8(self) -> None:
-        texto = renderizar([ficha(1), ficha(99, url="", estado="borrador")])
+    def test_exporta_la_ficha_con_el_titulo_publico_en_utf8(self) -> None:
+        entidades = [ficha(1), ficha(99, url="", estado="borrador")]
+        texto = renderizar(entidades, TITULOS)
         self.assertEqual(texto, (
             "@article{biosemiotica2026e1,\n"
             "  author  = {Torres Guerrero, Alcy Edmundo},\n"
-            "  title   = {Título \\& POCUS},\n"
+            "  title   = {Título publicado \\& POCUS},\n"
             "  journal = {biosemiotics — atlas de POCUS para el médico de primer contacto},\n"
             "  year    = {2026},\n"
             "  volume  = {1},\n"
@@ -43,16 +49,34 @@ class BibtexSeriadoTest(unittest.TestCase):
         texto = renderizar([
             ficha(2, volumen=8, fecha_publicacion="2027-01-01T00:02:00Z"),
             ficha(1, autores=[{"nombre": "Alcy Edmundo Torres Guerrero"}]),
-        ])
+        ], TITULOS)
         self.assertLess(texto.index("biosemiotica2026e1"), texto.index("biosemiotica2027e2"))
         self.assertIn("volume  = {8}", texto)
         self.assertIn("pages   = {e2}", texto)
 
-    def test_falla_si_falta_una_designacion(self) -> None:
+    def test_falla_si_falta_una_designacion_o_un_titulo_publico(self) -> None:
         with self.assertRaisesRegex(RuntimeError, "huecos"):
-            renderizar([ficha(2)])
+            renderizar([ficha(2)], TITULOS)
         with self.assertRaisesRegex(ValueError, "volumen"):
-            renderizar([ficha(1, fecha_publicacion="2027-01-01T00:02:00Z")])
+            renderizar([ficha(1, fecha_publicacion="2027-01-01T00:02:00Z")], TITULOS)
+        with self.assertRaisesRegex(ValueError, "h1 público"):
+            renderizar([ficha(1)], {})
+
+    def test_lee_el_h1_y_comprueba_la_url_canonica(self) -> None:
+        html = (
+            f'<head><link rel="canonical" href="{URL}"><title>SEO</title></head>'
+            '<h1 hidden>Oculto</h1><h1>Título <em>publicado</em> &amp; POCUS</h1>'
+        ).encode()
+        with patch("bibtex_seriado.descargar", return_value=(html, URL, "text/html")):
+            self.assertEqual(titulo_publico(URL), TITULOS[URL])
+        ambigua = html + b"<h1>Otro</h1>"
+        respuesta_ambigua = patch("bibtex_seriado.descargar", return_value=(ambigua, URL, "text/html"))
+        with respuesta_ambigua, self.assertRaisesRegex(ValueError, "único h1"):
+            titulo_publico(URL)
+        otra = html.replace(URL.encode(), b"https://www.biosemiotics.net/otra/")
+        respuesta_ajena = patch("bibtex_seriado.descargar", return_value=(otra, URL, "text/html"))
+        with respuesta_ajena, self.assertRaisesRegex(ValueError, "canónica"):
+            titulo_publico(URL)
 
 
 if __name__ == "__main__":
