@@ -21,6 +21,7 @@ def ficha(numero: int, **datos: Any) -> dict[str, Any]:
         "tipo": "signo",
         "estado": "publicado",
         "titulo": "Título del banco",
+        "autores": [{"nombre": "Alcy Edmundo", "apellido": "Torres Guerrero"}],
         "numero": numero,
         "fecha_publicacion": "2026-01-01T00:02:00.000Z",
         "url": f"https://www.biosemiotics.net/ficha-{numero}/",
@@ -76,6 +77,22 @@ class BibtexSeriadoTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ficha publicada única"):
             renderizar(entidades, TITULOS, "ficha-99")
 
+    def test_rechaza_la_atribucion_implicita_en_exportacion_individual_y_completa(self) -> None:
+        segunda_url = "https://www.biosemiotics.net/ficha-2/"
+        segunda = ficha(2, titulo=TITULOS[segunda_url])
+        variantes: tuple[None, list[dict[str, str]]] = (None, [])
+        for autores in variantes:
+            with self.subTest(autores=autores):
+                primera = ficha(1, autores=autores)
+                if autores is None:
+                    del primera["autores"]
+                entidades = [primera, segunda]
+                with patch("bibtex_seriado.obtener_titulos") as obtener_titulos:
+                    for seleccion in (None, "ficha-1"):
+                        with self.assertRaisesRegex(ValueError, "ficha-1: declara autores explícitos"):
+                            renderizar(entidades, None, seleccion)
+                    obtener_titulos.assert_not_called()
+                self.assertIn("biosemiotica2026e2", renderizar(entidades, TITULOS, "ficha-2"))
 
     def test_lee_el_h1_y_comprueba_la_url_canonica(self) -> None:
         html = (

@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import io
 import sys
 import unittest
+from contextlib import ExitStack, redirect_stderr, redirect_stdout
 from pathlib import Path
 from typing import Any
 from unittest.mock import patch
@@ -22,6 +24,9 @@ from verificar_scholar import (
     verificar_atlas,
     verificar_cabecera,
 )
+from verificar_scholar import (
+    main as scholar_main,
+)
 
 
 def datos(numero: int = 1, **cambios: Any) -> dict[str, Any]:
@@ -33,6 +38,7 @@ def datos(numero: int = 1, **cambios: Any) -> dict[str, Any]:
         "estado": "publicado",
         "url": f"{DOMINIO_PUBLICO}prueba-{numero}/",
         "titulo": 'Doppler & POCUS "en práctica"',
+        "autores": [{"nombre": "Alcy Edmundo", "apellido": "Torres Guerrero"}],
         "fecha_publicacion": "2026-12-31T21:45:00-05:00",
         "volumen": 2,
         **cambios,
@@ -63,14 +69,14 @@ class ScholarTest(unittest.TestCase):
         self.assertTrue(bloque.endswith("\n<!-- citation:end -->"))
         self.assertEqual(bloque.count('<meta name="citation_'), 7)
         self.assertNotIn("citation_firstpage", bloque)
-        self.assertTrue(ficha.autor_por_defecto)
+        self.assertFalse(ficha.autor_por_defecto)
         self.assertEqual(verificar_articulo(ficha, Pagina(articulo(ficha, bloque))), [])
         self.assertEqual(verificar_atlas([ficha], Pagina(atlas(ficha.linea_atlas()))), [])
 
     def test_repite_autores_en_orden_y_reusa_sus_nombres_en_bibtex(self) -> None:
         entrada = datos(autores=[
             {"nombre": "Luz", "apellido": "De la Cruz"},
-            {"nombre": "Alcy Edmundo Torres Guerrero"},
+            {"nombre": "Alcy Edmundo Torres Guerrero", "orcid": "0000-0002-9742-375X"},
         ])
         ficha = Ficha.del_banco(entrada)
         self.assertEqual(ficha.autores, ["De la Cruz, Luz", "Torres Guerrero, Alcy Edmundo"])
@@ -107,6 +113,26 @@ class ScholarTest(unittest.TestCase):
         ):
             with self.subTest(mensaje=mensaje):
                 self.assertTrue(any(mensaje in e for e in verificar_articulo(ficha, Pagina(html))))
+
+    def test_generar_rechaza_autoria_implicita_sin_consultar_el_sitio(self) -> None:
+        args = ["verificar_scholar.py", "generar", "--id", "prueba-1", "--cotejar-publico"]
+        variantes: tuple[None, list[dict[str, str]]] = (None, [])
+        for autores in variantes:
+            with self.subTest(autores=autores):
+                entrada = datos(autores=autores)
+                if autores is None:
+                    del entrada["autores"]
+                salida, avisos = io.StringIO(), io.StringIO()
+                with ExitStack() as contexto:
+                    contexto.enter_context(patch.object(sys, "argv", args))
+                    contexto.enter_context(patch("verificar_scholar.cargar", return_value=[entrada]))
+                    descargar = contexto.enter_context(patch("verificar_scholar.descargar"))
+                    contexto.enter_context(redirect_stdout(salida))
+                    contexto.enter_context(redirect_stderr(avisos))
+                    self.assertEqual(scholar_main(), 1)
+                descargar.assert_not_called()
+                self.assertEqual(salida.getvalue(), "")
+                self.assertIn("prueba-1: declara autores explícitos", avisos.getvalue())
 
     def test_atlas_exige_enlaces_del_ol_correcto_unicos_y_ordenados(self) -> None:
         primera = Ficha.del_banco(datos(1))
@@ -146,6 +172,15 @@ class ScholarTest(unittest.TestCase):
             self.assertIn(estatica, errores[0])
             paginas[estatica] = "<h1>Página estática</h1>"
             self.assertEqual(rastrear([ficha], [ficha]), ([], 3))
+            historica = datos()
+            del historica["autores"]
+            args = ["verificar_scholar.py", "verificar"]
+            salida, avisos = io.StringIO(), io.StringIO()
+            banco = patch("verificar_scholar.cargar", return_value=[historica])
+            with patch.object(sys, "argv", args), banco, redirect_stdout(salida), redirect_stderr(avisos):
+                self.assertEqual(scholar_main(), 0)
+            self.assertIn("OK: 1 fichas", salida.getvalue())
+            self.assertIn("AVISO: prueba-1 sin autores explícitos", avisos.getvalue())
             paginas[DOMINIO_PUBLICO] = '<meta name="citation_volume" content="2">'
             self.assertIn(DOMINIO_PUBLICO, rastrear([ficha], [ficha])[0][0])
 

@@ -516,7 +516,10 @@ python scripts/auditar_pegado_ghost.py \
    ```
    Sin `--pie-esperado`, el auditor compara con el pie canónico de la cabecera.
    Debe salir con código 0 antes de publicar: detecta el pie duplicado.
-5. Una publicación nueva sale como **«Publish and email»**. Justo antes del
+5. Antes de publicar una ficha nueva, comprueba que el banco declare
+   `autores` explícitos y que el crédito visible coincida. Si falta la
+   autoría, solicita la información antes de publicar.
+   Una publicación nueva sale como **«Publish and email»**. Justo antes del
    último botón, confirma explícitamente con el usuario que se publicará en web
    **y** se enviará por email, con el número exacto de suscriptores que muestra
    Ghost.
@@ -602,10 +605,12 @@ a. **Post Header.** Ejecuta
 
 b. **Autoría.** Comprueba las etiquetas de autor y el byline visible. Las etiquetas
    salen de `autores` en el orden del banco, en formato `Apellido, Nombre`.
-   Para Alcy usa `Torres Guerrero, Alcy Edmundo`. El generador avisa si
-   aplica ese autor por defecto porque falta la lista o está vacía. En
-   Starter, los coautores se acreditan aquí y en el byline visible del
-   artículo. Si el byline necesita cambios, presenta la corrección para aprobación.
+   Declara `nombre`, `apellido` y el `orcid` verificado si existe. Para
+   Alcy usa `Torres Guerrero, Alcy Edmundo`. El generador se detiene si
+   falta `autores` o la lista está vacía. La auditoría de las fichas
+   históricas conserva el aviso y coteja la atribución publicada con
+   el autor por defecto. En Starter, los coautores se acreditan también en
+   el byline visible. Si necesita cambios, presenta la corrección para aprobación.
 c. **Atlas.** Inserta el segundo fragmento en el `<ol>` de la tarjeta HTML
    **Todas las fichas** (`id="fichas-del-seriado"`) de
    [Atlas](https://www.biosemiotics.net/atlas/), en la posición de `numero`.
@@ -629,6 +634,9 @@ e. **Search Console.** En la propiedad `https://www.biosemiotics.net/`,
    decide cuándo rastrea e indexa. [Guía de Google](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
 f. **ORCID.** Genera un archivo de una sola entrada con
    `python scripts/bibtex_seriado.py --id ID --salida build/biosemiotica-ficha.bib`.
+   El exportador exige autoría explícita en cada ficha seleccionada. Para
+   exportar una ficha nueva mientras se revisa la autoría histórica, usa
+   `--id` para seleccionar solo su entrada.
    Comprueba la clave `biosemiotica2026e{n}` para 2026 (año UTC real para
    otros volúmenes), la raya U+2014 del nombre del seriado, ISSN, volumen,
    localizador `e{n}` y URL. Presenta la entrada a Alcy y espera su
