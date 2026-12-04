@@ -2,12 +2,13 @@
 """Bloquea designaciones publicadas duplicadas o con huecos en cualquier volumen."""
 import argparse
 from collections import defaultdict
+from typing import Any
 
 from banco import cargar, estado_publicacion
 from rutas import blindar_salida, raiz_argumentos, raiz_desde_argumentos
 
 
-def verificar(entidades):
+def verificar(entidades: list[dict[str, Any]]) -> int:
     publicadas = [e for e in entidades if estado_publicacion(e) == 'publicado']
     por_numero = defaultdict(list)
     for e in publicadas:

@@ -62,6 +62,21 @@ class BibtexSeriadoTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "h1 público"):
             renderizar([ficha(1)], {})
 
+    def test_exporta_solo_la_ficha_solicitada_y_exige_titulo_conciliado(self) -> None:
+        segunda_url = "https://www.biosemiotics.net/ficha-2/"
+        entidades = [ficha(1), ficha(2, titulo=TITULOS[segunda_url])]
+        texto = renderizar(entidades, {segunda_url: TITULOS[segunda_url]}, "ficha-2")
+        self.assertTrue(texto.startswith("@article{biosemiotica2026e2,"))
+        self.assertEqual(texto.count("@article"), 1)
+        invalidas = [ficha(1), ficha(2, titulo=TITULOS[segunda_url], volumen=8)]
+        with self.assertRaisesRegex(ValueError, "volumen incompatible"):
+            renderizar(invalidas, TITULOS, "ficha-2")
+        with self.assertRaisesRegex(ValueError, "no coincide con el h1"):
+            renderizar(entidades, TITULOS, "ficha-1")
+        with self.assertRaisesRegex(ValueError, "ficha publicada única"):
+            renderizar(entidades, TITULOS, "ficha-99")
+
+
     def test_lee_el_h1_y_comprueba_la_url_canonica(self) -> None:
         html = (
             f'<head><link rel="canonical" href="{URL}"><title>SEO</title></head>'

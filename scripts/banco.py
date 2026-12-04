@@ -4,6 +4,7 @@ import re
 import sys
 from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
+from typing import Any
 from urllib.parse import urlsplit
 
 import yaml
@@ -95,7 +96,7 @@ def estado_publicacion(e):
     return estado
 
 
-def seleccionar_publicables(entidades, solo_publicados=False):
+def seleccionar_publicables(entidades: list[dict[str, Any]], solo_publicados: bool = False) -> list[dict[str, Any]]:
     """Valida contradicciones antes de filtrar; nunca oculta un caso público inválido."""
     estados = [(e, estado_publicacion(e)) for e in entidades]
     permitidos = ("publicado",) if solo_publicados else ("revisado", "publicado")

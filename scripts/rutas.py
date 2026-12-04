@@ -1,4 +1,5 @@
 """Rutas y salida comunes de las interfaces de comando del repositorio."""
+import argparse
 import sys
 from pathlib import Path
 
@@ -54,7 +55,7 @@ def desde_raiz(raiz: Path, valor) -> Path:
     return ruta if ruta.is_absolute() else raiz / ruta
 
 
-def raiz_argumentos(parser, *, legado=False):
+def raiz_argumentos(parser: argparse.ArgumentParser, *, legado: bool = False) -> None:
     parser.add_argument(
         "--raiz", type=Path, help="raíz del banco (por defecto, la del repositorio)"
     )
