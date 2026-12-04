@@ -567,37 +567,91 @@ verifica PMID/Crossref; la fase publicadora nunca toca esos campos. El rol
 publicador aporta lo que no existe antes de Ghost —URL e imagen finales— y el
 rol proveedor lo propaga después a los derivados.
 
-#### Metadatos de cita y enlace a Atlas por ficha nueva
+#### Scholar, Atlas, Search Console y ORCID por ficha nueva
 
-Después de registrar la publicación en el banco (paso 1), abre el artículo
-publicado y copia su h1 visible, su URL canónica y el día UTC de
-`article:published_time`. Coteja ese día con `fecha_publicacion` registrada.
+Este flujo empieza después de publicar en Ghost y registrar la designación
+en el banco (paso 1). En Ghost Starter se usa el editor de la ficha y sus
+ajustes, sin tema propio ni escritura por Admin API. La fuente pública para
+el título y la fecha es el h1 y `article:published_time` del artículo.
+El `titulo` y el día UTC de `fecha_publicacion` del banco deben coincidir.
+Coteja ambos también con la URL canónica. Si hay una discrepancia, detén
+el flujo y concilia el banco con el artículo antes de preparar el pegado.
 
-1. En el editor del artículo, abre **Post Settings → Code Injection → Post
-   Header**. Conserva el contenido previo y añade o reemplaza únicamente el
-   bloque delimitado por `<!-- citation:start -->` y `<!-- citation:end -->`.
-   Usa UTF-8 y escapa los valores como atributos HTML. Completa los siete
-   campos de la tabla.
+Para cada ficha real, presenta el cambio propuesto y espera la aprobación
+explícita de Alcy antes de **cada** modificación en Ghost, cada solicitud
+en Search Console y la importación en ORCID. La lectura de HTML y la
+generación local solo preparan la revisión.
+
+a. **Post Header.** Ejecuta
+   `python scripts/verificar_scholar.py generar --id ID --cotejar-publico`.
+   En **Post Settings → Code Injection → Post Header** pega el primer
+   fragmento y guarda con **Update**. Conserva el contenido previo y añade
+   o sustituye solo el bloque entre `<!-- citation:start -->` y
+   `<!-- citation:end -->`. Si hay marcadores ambiguos, revisa el contenido
+   antes de editar. Las siete etiquetas son las siguientes.
 
    | Etiqueta | Valor |
    | --- | --- |
-   | `citation_title` | h1 visible del artículo |
-   | `citation_author` | Una etiqueta por autor del post, en formato `Apellido, Nombre` |
+   | `citation_title` | h1 publicado |
+   | `citation_author` | Una etiqueta por autor, en orden |
    | `citation_publication_date` | Día UTC en `AAAA/MM/DD` |
    | `citation_journal_title` | biosemiotics — atlas de POCUS para el médico de primer contacto |
    | `citation_issn` | 3144-7813 |
    | `citation_volume` | Año UTC de publicación menos 2025 |
    | `citation_language` | es |
 
-   Guarda con **Update** y comprueba los siete campos en el HTML público. Debe haber un solo
-   `citation_title`, igual al h1, y la fecha debe coincidir con el día UTC de
-   `article:published_time`.
-2. En la página [Atlas](https://www.biosemiotics.net/atlas/), abre la tarjeta
-   HTML **Todas las fichas** (`id="fichas-del-seriado"`). Inserta en su `<ol>`
-   una línea `<li><a href="URL_CANONICA">H1_PUBLICADO</a></li>` en la posición
-   del `numero` registrado, con URL y título escapados en HTML. Guarda con
-   **Update** y confirma en el HTML público que el enlace aparece una sola
-   vez y que se llega por la ruta portada → Atlas → artículo.
+b. **Autoría.** Comprueba las etiquetas de autor y el byline visible. Las etiquetas
+   salen de `autores` en el orden del banco, en formato `Apellido, Nombre`.
+   Para Alcy usa `Torres Guerrero, Alcy Edmundo`. El generador avisa si
+   aplica ese autor por defecto porque falta la lista o está vacía. En
+   Starter, los coautores se acreditan aquí y en el byline visible del
+   artículo. Si el byline necesita cambios, presenta la corrección para aprobación.
+c. **Atlas.** Inserta el segundo fragmento en el `<ol>` de la tarjeta HTML
+   **Todas las fichas** (`id="fichas-del-seriado"`) de
+   [Atlas](https://www.biosemiotics.net/atlas/), en la posición de `numero`.
+   La línea contiene un enlace real con la URL canónica y el h1 como texto.
+   Guarda con **Update** tras la aprobación de ese cambio.
+d. **HTML público.** Ejecuta
+   `python scripts/verificar_scholar.py verificar --id ID`. Comprueba el
+   único bloque y sus siete campos, el h1 frente a `citation_title` y el
+   banco, el día UTC de `article:published_time`, el enlace único y ordenado
+   en Atlas y la ausencia de `citation_*` en la portada y las páginas
+   estáticas del sitemap. Verifica que Atlas siga accesible desde la portada.
+   Omite `--id` para auditar todas las fichas publicadas manualmente o en
+   una ejecución programada. CI ejecuta las pruebas offline del formato y
+   la validación con HTML simulado. El rastreo público queda fuera de CI.
+e. **Search Console.** En la propiedad `https://www.biosemiotics.net/`,
+   inspecciona la URL canónica y solicita indexación después de que Alcy
+   apruebe la solicitud. Si cambió Atlas, prepara también su solicitud y
+   espera aprobación. Usa la sesión de Google ya abierta. Si no hay sesión,
+   detente y avisa a Alcy. Hay un cupo diario (referencia operativa de unas
+   diez solicitudes). Registra el resultado de cada solicitud. Google
+   decide cuándo rastrea e indexa. [Guía de Google](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
+f. **ORCID.** Genera un archivo de una sola entrada con
+   `python scripts/bibtex_seriado.py --id ID --salida build/biosemiotica-ficha.bib`.
+   Comprueba la clave `biosemiotica2026e{n}` para 2026 (año UTC real para
+   otros volúmenes), la raya U+2014 del nombre del seriado, ISSN, volumen,
+   localizador `e{n}` y URL. Presenta la entrada a Alcy y espera su
+   aprobación antes de importarla.
+   [Guía de ORCID](https://support.orcid.org/hc/en-us/articles/360006894794-Importing-works-from-a-BibTeX-file).
+g. **Informe.** Registra una línea por paso (a–g), con el resultado
+   observado, las aprobaciones pendientes y el aviso de autor por defecto
+   cuando corresponda.
+
+**Identidad y alcance.** Conserva el título del sitio y el ISSN 3144-7813.
+Este flujo se hace sin GitHub Release ni tags. El webhook de Zenodo está
+desactivado deliberadamente. `citation_firstpage` para el e-locator queda
+para la fase 2. Google Scholar decide la indexación. Cuando Scholar proponga
+artículos, Alcy revisa el correo y los aprueba en su perfil
+(`user=UuP3GoQAAAAJ`). No añadas artículos al perfil por tu cuenta.
+
+Comprobaciones locales del código de este flujo:
+
+```bash
+python -m unittest discover -s tests
+python -m ruff check --target-version py39 scripts/verificar_scholar.py scripts/bibtex_seriado.py tests/test_verificar_scholar.py tests/test_bibtex_seriado.py
+python -m mypy --strict --follow-imports=silent scripts/verificar_scholar.py scripts/bibtex_seriado.py tests/test_verificar_scholar.py tests/test_bibtex_seriado.py
+```
 
 ### 3. Traspaso atómico del índice — obligatorio
 
