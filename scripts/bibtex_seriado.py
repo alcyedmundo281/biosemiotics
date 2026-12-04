@@ -34,7 +34,7 @@ ESCAPES_TEX = str.maketrans({
 
 def nombres_bibtex(datos: object) -> list[str]:
     if datos is None or datos == []:
-        return [AUTOR]
+        raise ValueError("declara autores explícitos antes de generar la entrada BibTeX")
     if not isinstance(datos, list):
         raise TypeError("autores debe ser una lista")
     autores = []
@@ -109,7 +109,8 @@ def obtener_titulos(publicadas: list[dict[str, Any]]) -> dict[str, str]:
 
 
 def renderizar(
-    entidades: list[dict[str, Any]], titulos_publicos: Mapping[str, str], entidad_id: str | None = None,
+    entidades: list[dict[str, Any]], titulos_publicos: Mapping[str, str] | None,
+    entidad_id: str | None = None,
 ) -> str:
     verificar_numeracion(entidades)
     publicadas = seleccionar_publicables(entidades, solo_publicados=True)
@@ -117,8 +118,17 @@ def renderizar(
         publicadas = [ficha for ficha in publicadas if ficha["id"] == entidad_id]
         if len(publicadas) != 1:
             raise ValueError(f"no se encontró una ficha publicada única para {entidad_id}")
+    publicadas.sort(key=lambda ficha: ficha["numero"])
+    autorias = []
+    for ficha in publicadas:
+        try:
+            autorias.append(autores_bibtex(ficha.get("autores")))
+        except (TypeError, ValueError) as exc:
+            raise ValueError(f"{ficha['id']}: {exc}") from exc
+    if titulos_publicos is None:
+        titulos_publicos = obtener_titulos(publicadas)
     entradas = []
-    for ficha in sorted(publicadas, key=lambda entidad: entidad["numero"]):
+    for ficha, autor in zip(publicadas, autorias):
         numero = ficha["numero"]
         fecha = datetime.fromisoformat(ficha["fecha_publicacion"].replace("Z", "+00:00"))
         anio = fecha.astimezone(timezone.utc).year
@@ -134,7 +144,7 @@ def renderizar(
         if entidad_id is not None and titulo != ficha["titulo"]:
             raise ValueError(f"{ficha['_archivo']}: el título del banco no coincide con el h1 público")
         campos = {
-            "author": autores_bibtex(ficha.get("autores")).translate(ESCAPES_TEX),
+            "author": autor.translate(ESCAPES_TEX),
             "title": titulo.translate(ESCAPES_TEX),
             "journal": TITULO_SERIADO,
             "year": str(anio),
@@ -162,10 +172,7 @@ def main() -> int:
     destino = desde_raiz(raiz, args.salida or Path("build/biosemiotica.bib"))
     try:
         entidades = cargar(raiz)
-        publicadas = seleccionar_publicables(entidades, solo_publicados=True)
-        if args.id is not None:
-            publicadas = [ficha for ficha in publicadas if ficha["id"] == args.id]
-        contenido = renderizar(entidades, obtener_titulos(publicadas), args.id)
+        contenido = renderizar(entidades, None, args.id)
         destino.parent.mkdir(parents=True, exist_ok=True)
         escribir_texto(destino, contenido)
     except (OSError, RuntimeError, TypeError, ValueError) as exc:
