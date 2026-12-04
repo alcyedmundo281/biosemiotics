@@ -32,9 +32,9 @@ ESCAPES_TEX = str.maketrans({
 })
 
 
-def autores_bibtex(datos: object) -> str:
+def nombres_bibtex(datos: object) -> list[str]:
     if datos is None or datos == []:
-        return AUTOR
+        return [AUTOR]
     if not isinstance(datos, list):
         raise TypeError("autores debe ser una lista")
     autores = []
@@ -51,7 +51,11 @@ def autores_bibtex(datos: object) -> str:
             autores.append(f"{apellido.strip()}, {nombre.strip()}")
         else:
             raise ValueError("cada autor requiere nombre y apellido explícitos")
-    return " and ".join(autores)
+    return autores
+
+
+def autores_bibtex(datos: object) -> str:
+    return " and ".join(nombres_bibtex(datos))
 
 
 class EncabezadoPublico(HTMLParser):
@@ -105,10 +109,14 @@ def obtener_titulos(publicadas: list[dict[str, Any]]) -> dict[str, str]:
 
 
 def renderizar(
-    entidades: list[dict[str, Any]], titulos_publicos: Mapping[str, str],
+    entidades: list[dict[str, Any]], titulos_publicos: Mapping[str, str], entidad_id: str | None = None,
 ) -> str:
     verificar_numeracion(entidades)
     publicadas = seleccionar_publicables(entidades, solo_publicados=True)
+    if entidad_id is not None:
+        publicadas = [ficha for ficha in publicadas if ficha["id"] == entidad_id]
+        if len(publicadas) != 1:
+            raise ValueError(f"no se encontró una ficha publicada única para {entidad_id}")
     entradas = []
     for ficha in sorted(publicadas, key=lambda entidad: entidad["numero"]):
         numero = ficha["numero"]
@@ -118,9 +126,13 @@ def renderizar(
         volumen = ficha.get("volumen", 1 if anio == 2026 else None)
         if type(volumen) is not int or volumen < 1:
             raise ValueError(f"{ficha['_archivo']}: falta un volumen válido del seriado")
+        if entidad_id is not None and volumen != anio - 2025:
+            raise ValueError(f"{ficha['_archivo']}: volumen incompatible con el año UTC {anio}")
         titulo = titulos_publicos.get(ficha["url"])
         if not titulo or not titulo.strip():
             raise ValueError(f"{ficha['_archivo']}: falta el h1 público de Ghost")
+        if entidad_id is not None and titulo != ficha["titulo"]:
+            raise ValueError(f"{ficha['_archivo']}: el título del banco no coincide con el h1 público")
         campos = {
             "author": autores_bibtex(ficha.get("autores")).translate(ESCAPES_TEX),
             "title": titulo.translate(ESCAPES_TEX),
@@ -141,14 +153,19 @@ def main() -> int:
     blindar_salida()
     parser = argparse.ArgumentParser(description=__doc__)
     raiz_argumentos(parser)
-    parser.add_argument("--salida", type=Path, default=Path("build/biosemiotica.bib"))
+    parser.add_argument("--salida", type=Path)
+    parser.add_argument("--id", help="exporta solo esta ficha publicada")
     args = parser.parse_args()
     raiz = raiz_desde_argumentos(parser, args)
-    destino = desde_raiz(raiz, args.salida)
+    if args.id and args.salida is None:
+        parser.error("--id requiere --salida para evitar sobreescribir el BibTeX completo")
+    destino = desde_raiz(raiz, args.salida or Path("build/biosemiotica.bib"))
     try:
         entidades = cargar(raiz)
         publicadas = seleccionar_publicables(entidades, solo_publicados=True)
-        contenido = renderizar(entidades, obtener_titulos(publicadas))
+        if args.id is not None:
+            publicadas = [ficha for ficha in publicadas if ficha["id"] == args.id]
+        contenido = renderizar(entidades, obtener_titulos(publicadas), args.id)
         destino.parent.mkdir(parents=True, exist_ok=True)
         escribir_texto(destino, contenido)
     except (OSError, RuntimeError, TypeError, ValueError) as exc:
