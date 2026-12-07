@@ -1,12 +1,15 @@
 ---
-estado: revisado
+estado: publicado
+numero: 63
+volumen: 1
+fecha_publicacion: "2026-12-07T19:58:51.000Z"
 fecha_revision: 2026-12-07
 revisado_por: Alcy Torres
-ghost_id: null
+ghost_id: "6b170f4e2dd1f300010b7bbc"
 id: signo-arterial-periferico
 tipo: signo
 titulo: Evaluación arterial periférica con Doppler
-url: ''
+url: "https://www.biosemiotics.net/evaluacion-arterial-periferica-con-doppler/"
 sistema: vascular
 organo: arteria-periferica
 ventana: dorso-del-pie-y-retromaleolar-medial
@@ -30,7 +33,17 @@ falsos_positivos:
   - 'Ausencia aparente de flujo por ángulo casi perpendicular, escala o filtro mural demasiado altos'
   - 'Pérdida aparente de señal en un segmento oculto por sombra de calcificación'
   - 'Patrón monofásico de ascenso rápido tras esfuerzo, interpretado como estenosis sin considerar la vasodilatación'
-medios: []
+medios:
+  - tipo: imagen
+    destacada: true
+    id: 'wikimedia:2129ab Lower Limb Arteries Anterior Posterior.jpg'
+    descripcion: 'Vistas anterior y posterior de las arterias del miembro inferior, con la pedia y la tibial posterior señaladas'
+    credito: 'OpenStax College'
+    fuente: Wikimedia Commons
+    fuente_url: 'https://commons.wikimedia.org/wiki/File:2129ab_Lower_Limb_Arteries_Anterior_Posterior.jpg'
+    licencia_img: CC BY 3.0
+    licencia_url: 'https://creativecommons.org/licenses/by/3.0/'
+    archivo_local: assets/img/arterial-periferico-openstax.jpg
 refs: [gornik2024arteriopatia, kim2020ondasdoppler]
 tags: [pocus, vascular, arterial-periferico, doppler]
 autores:
