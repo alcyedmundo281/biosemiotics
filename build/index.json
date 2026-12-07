@@ -1387,10 +1387,11 @@
    "id": "signo-arterial-periferico",
    "tipo": "signo",
    "titulo": "Evaluación arterial periférica con Doppler",
-   "estado": "revisado",
+   "estado": "publicado",
    "fecha_revision": "2026-12-07",
-   "ghost_id": null,
+   "ghost_id": "6b170f4e2dd1f300010b7bbc",
    "ghost_sha256": "a341e5607cbc3b78dbb1a65a199217533a4a45009e47622e54d2493ad8ae21ab",
+   "url": "https://www.biosemiotics.net/evaluacion-arterial-periferica-con-doppler/",
    "abstract": "El Doppler de las arterias pedia y tibial posterior complementa la palpación del pulso y permite comparar el flujo distal entre ambos pies. Una señal ausente o amortiguada se interpreta según la técnica, el inicio de los síntomas y el examen sensitivo y motor. Ante sospecha de isquemia aguda, la valoración vascular es inmediata. En síntomas de esfuerzo estables, el índice tobillo-brazo orienta el estudio.\n",
    "sistema": "vascular",
    "organo": "arteria-periferica",
@@ -1435,6 +1436,22 @@
      "orcid": "0000-0002-9742-375X"
     }
    ],
+   "medios": [
+    {
+     "tipo": "imagen",
+     "destacada": true,
+     "id": "wikimedia:2129ab Lower Limb Arteries Anterior Posterior.jpg",
+     "descripcion": "Vistas anterior y posterior de las arterias del miembro inferior, con la pedia y la tibial posterior señaladas",
+     "credito": "OpenStax College",
+     "fuente": "Wikimedia Commons",
+     "fuente_url": "https://commons.wikimedia.org/wiki/File:2129ab_Lower_Limb_Arteries_Anterior_Posterior.jpg",
+     "licencia_img": "CC BY 3.0",
+     "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+     "archivo_local": "assets/img/arterial-periferico-openstax.jpg"
+    }
+   ],
+   "n_loops": 0,
+   "n_imagenes": 1,
    "refs": [
     "gornik2024arteriopatia",
     "kim2020ondasdoppler"
