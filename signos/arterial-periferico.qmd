@@ -1,36 +1,83 @@
 ---
-estado: borrador
-fecha_revision: null
+estado: revisado
+fecha_revision: 2026-12-07
+revisado_por: Alcy Torres
 ghost_id: null
 id: signo-arterial-periferico
 tipo: signo
 titulo: Evaluación arterial periférica con Doppler
 url: ''
-organo: arteria-periferica
-ventana: null
-sonda: []
-nivel: avanzado
-significante: null
-significado: null
-decision: null
-umbral: ''
-se_basa_en:
-- doppler
-- tipos-de-sonda
-- cuantificacion-limites
-contrasta_con: []
-falsos_positivos: []
-medios: []
-refs: []
 sistema: vascular
-abstract: ''
-tags:
-- planificacion-editorial
-- extensiones
+organo: arteria-periferica
+ventana: dorso-del-pie-y-retromaleolar-medial
+sonda: [lineal]
+nivel: avanzado
+escenario: [consulta, urgencias]
+pregunta_clinica: '¿Se detecta flujo arterial distal en el pie sintomático y cómo se compara con el lado contrario?'
+abstract: >
+  El Doppler de las arterias pedia y tibial posterior complementa la
+  palpación del pulso y permite comparar el flujo distal entre ambos pies.
+  Una señal ausente o amortiguada se interpreta según la técnica, el inicio
+  de los síntomas y el examen sensitivo y motor. Ante sospecha de isquemia
+  aguda, la valoración vascular es inmediata. En síntomas de esfuerzo
+  estables, el índice tobillo-brazo orienta el estudio.
+significante: 'Señal Doppler distal no detectable o espectro amortiguado con ascenso sistólico lento, en una arteria identificada y tras comprobar la técnica'
+significado: 'Sospecha de flujo arterial distal comprometido que debe interpretarse con la cronología y el examen de la extremidad'
+decision: 'Activar la valoración vascular urgente si se sospecha isquemia aguda y orientar la evaluación de síntomas estables con el índice tobillo-brazo'
+umbral: 'Índice tobillo-brazo en reposo ≤0,90 anormal y >1,40 no compresible, según la guía ACC/AHA 2024'
+se_basa_en: [doppler, tipos-de-sonda, cuantificacion-limites]
+falsos_positivos:
+  - 'Ausencia aparente de flujo por ángulo casi perpendicular, escala o filtro mural demasiado altos'
+  - 'Pérdida aparente de señal en un segmento oculto por sombra de calcificación'
+  - 'Patrón monofásico de ascenso rápido tras esfuerzo, interpretado como estenosis sin considerar la vasodilatación'
+medios: []
+refs: [gornik2024arteriopatia, kim2020ondasdoppler]
+tags: [pocus, vascular, arterial-periferico, doppler]
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+    orcid: '0000-0002-9742-375X'
+fecha: 2026-12-07
+actualizado: 2026-12-07
+licencia: CC BY 4.0
 ---
 
-**Ficha de planificación editorial.** No contiene una redacción clínica revisada.
+## La pregunta clínica
 
-Desarrollar la evaluación arterial periférica y el alcance de la pregunta de isquemia y pulsos; sin incorporar umbrales o decisiones hasta verificar sus fuentes.
+En un adulto con dolor o frialdad en un pie, ¿se detecta flujo en las arterias distales? Antes de usar la sonda, establece cuándo empezaron los síntomas y compara temperatura, color, sensibilidad y fuerza. Un pie súbitamente doloroso y frío, sobre todo si hay pérdida de sensibilidad o debilidad nueva, exige activar de inmediato la evaluación vascular y el traslado cuando corresponda. El Doppler puede aportar información mientras se organiza la atención [gornik2024arteriopatia].
 
-No se han asignado referencias, umbrales, hallazgos, conductas ni datos de pacientes.
+## Por qué el examen físico no basta
+
+Un pulso difícil de palpar deja dudas sobre la señal arterial distal. La palpación pierde precisión en la isquemia aguda y el Doppler continuo portátil ayuda a valorar señales arteriales y venosas cuando está disponible. Con ecografía, el modo B y el Doppler color ayudan a ubicar el vaso, y el Doppler espectral permite describir cómo cambia el flujo durante el ciclo cardíaco [gornik2024arteriopatia] [kim2020ondasdoppler].
+
+## Cómo se obtiene la ventana
+
+1. Coloca al paciente en decúbito supino, con el pie relajado. Usa una sonda lineal y el preajuste vascular. Busca la arteria pedia en el dorso del pie y la tibial posterior detrás del maléolo medial. Localiza cada vaso en transversal y sigue su trayecto hasta obtener el eje largo.
+2. Ajusta profundidad, escala y ganancia de color al vaso. Si apenas aparece señal, baja la escala y el filtro mural, reajusta la ganancia y cambia la inclinación para mejorar el ángulo. Verifica la señal en Doppler pulsado con el volumen de muestra dentro de la luz.
+3. Compara las mismas arterias de ambos lados con ajustes semejantes. Registra lado, vaso, calidad de la ventana y forma del ascenso sistólico. Si vas a medir velocidades, aplica la corrección en dirección al flujo y usa un ángulo de hasta 60°. [Estándares de la IAC para estudio arterial periférico](https://intersocietal.org/wp-content/uploads/2025/04/IACVascularTestingStandards2025.pdf#page=34). [kim2020ondasdoppler]
+
+## El signo
+
+**Significante.** Un espectro distal amortiguado, con ascenso sistólico lento y onda monofásica, contrasta con la onda de ascenso rápido que suele verse en una arteria de la pierna en reposo. Describe también qué arterias se pudieron explorar y en cuáles no se obtuvo señal tras optimizar la técnica [kim2020ondasdoppler].
+
+**Significado.** Un ascenso lento y amortiguado puede indicar una obstrucción proximal al punto de muestreo. Una ventana distal permite documentar esa sospecha. Para localizar la lesión y graduarla se requiere un estudio vascular completo [kim2020ondasdoppler] [gornik2024arteriopatia].
+
+## La bifurcación
+
+- **Cambio súbito con sospecha de isquemia.** Activa la ruta vascular de urgencia. Comunica la hora de inicio, el examen sensitivo y motor y los hallazgos Doppler disponibles. Una señal arterial presente todavía puede coexistir con isquemia aguda. Evita que el barrido o el índice tobillo-brazo (ITB) demoren el traslado [gornik2024arteriopatia].
+- **Dolor de esfuerzo estable.** Si la historia sugiere arteriopatía periférica, obtén o solicita un ITB en reposo. En cada pierna, divide la mayor presión sistólica de la pedia o tibial posterior entre la mayor de las presiones braquiales de ambos brazos. Un ITB ≤0,90 es anormal. Si es >1,40, las arterias del tobillo se clasifican como no compresibles y conviene medir el índice dedo-brazo. Si el ITB en reposo es normal o limítrofe y persiste la sospecha por síntomas de esfuerzo, corresponde un ITB tras ejercicio [gornik2024arteriopatia].
+- **Dolor isquémico en reposo, úlcera que no cicatriza o gangrena.** Prioriza la valoración vascular por posible isquemia crónica que amenaza la extremidad. El ITB puede ser insuficiente en ese escenario y el equipo vascular puede complementar con presión del dedo u otras medidas de perfusión [gornik2024arteriopatia].
+
+## Dónde NO confiar
+
+- **Ausencia aparente de señal.** Un ángulo casi perpendicular, ajustes poco sensibles al flujo lento o la sombra del calcio pueden ocultar flujo. Si la limitación persiste, documenta el tramo como no valorable y conserva la prioridad que indica el examen clínico [kim2020ondasdoppler] [gornik2024arteriopatia].
+- **Una onda monofásica aislada.** La morfología depende del sitio y del estado fisiológico. Tras el ejercicio puede aparecer flujo diastólico anterógrado en una arteria sin estenosis. Interpreta el ascenso sistólico, el contexto de reposo y los trazados de otros vasos [kim2020ondasdoppler].
+- **Comparación bilateral aparentemente simétrica.** Una enfermedad bilateral puede reducir el contraste entre los pies. En síntomas estables, integra los hallazgos con la historia y la medición fisiológica indicada [gornik2024arteriopatia].
+
+## Practica esto
+
+En un taller supervisado, registra la pedia y la tibial posterior de ambos pies en reposo. Etiqueta lado y vaso. En un segmento con señal visible, cambia la inclinación de la sonda y después corrígela para ver cuánto cambia la señal con la técnica. Describe el ascenso sistólico y si el flujo cruza la línea de cero antes de interpretar el trazado [kim2020ondasdoppler].
+
+## Discusión abierta
+
+Si el pie está frío y el paciente empieza a perder fuerza, pero aún ves una señal en la tibial posterior, ¿qué comunicarías al equipo vascular y qué parte del estudio diferirías?
