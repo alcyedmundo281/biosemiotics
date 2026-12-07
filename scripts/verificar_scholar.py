@@ -15,7 +15,7 @@ from urllib.parse import urljoin, urlsplit
 from xml.etree import ElementTree
 
 from banco import cargar, seleccionar_publicables
-from bibtex_seriado import EncabezadoPublico, nombres_bibtex
+from bibtex_seriado import AUTOR, EncabezadoPublico, nombres_bibtex
 from indice import ISSN_SERIADO, TITULO_SERIADO
 from rutas import blindar_salida, resolver_raiz
 from verificar_publicacion import DOMINIO_PUBLICO, descargar
@@ -46,9 +46,11 @@ class Ficha:
     @classmethod
     def del_banco(cls, datos: dict[str, Any]) -> Ficha:
         autores = datos.get("autores")
+        autor_por_defecto = autores is None or autores == []
+        nombres = [AUTOR] if autor_por_defecto else nombres_bibtex(autores)
         dia = fecha_utc(datos["fecha_publicacion"])
         ficha = cls(datos["id"], datos["numero"], datos["titulo"], datos["url"],
-                    dia, nombres_bibtex(autores), autores is None or autores == [])
+                    dia, nombres, autor_por_defecto)
         partes = urlsplit(ficha.url)
         if (not ficha.url.startswith(DOMINIO_PUBLICO) or not partes.path.strip("/")
                 or partes.query or partes.fragment):
@@ -74,6 +76,8 @@ class Ficha:
         }
 
     def bloque(self) -> str:
+        if self.autor_por_defecto:
+            raise ValueError(f"{self.id}: declara autores explícitos antes de generar el bloque citation_*")
         metas = [
             f'<meta name="{nombre}" content="{escape(valor, quote=True)}">'
             for nombre, valores in self.etiquetas().items()
@@ -262,18 +266,19 @@ def main() -> int:
         seleccionadas = [ficha for ficha in fichas if args.id is None or ficha.id == args.id]
         if not seleccionadas or (args.id and len(seleccionadas) != 1):
             raise ValueError(f"no se encontró una ficha publicada única para {args.id or 'el banco'}")
-        for ficha in seleccionadas:
-            if ficha.autor_por_defecto:
-                print(f"AVISO: {ficha.id} sin autores explícitos; se usa {ficha.autores[0]}.",
-                      file=sys.stderr)
         if args.accion == "generar":
             ficha = seleccionadas[0]
+            bloque = ficha.bloque()
             if args.cotejar_publico:
                 errores = verificar_cabecera(ficha, leer_pagina(ficha.url))
                 if errores:
                     raise ValueError("\n".join(errores))
-            print(ficha.bloque(), "", ficha.linea_atlas(), sep="\n")
+            print(bloque, "", ficha.linea_atlas(), sep="\n")
         else:
+            for ficha in seleccionadas:
+                if ficha.autor_por_defecto:
+                    print(f"AVISO: {ficha.id} sin autores explícitos; se coteja con {ficha.autores[0]}.",
+                          file=sys.stderr)
             errores, cantidad = rastrear(fichas, seleccionadas)
             if errores:
                 raise ValueError("\n".join(errores))
