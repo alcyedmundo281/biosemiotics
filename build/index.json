@@ -1384,6 +1384,64 @@
    "n_refs": 10
   },
   {
+   "id": "signo-arterial-periferico",
+   "tipo": "signo",
+   "titulo": "Evaluación arterial periférica con Doppler",
+   "estado": "revisado",
+   "fecha_revision": "2026-12-07",
+   "ghost_id": null,
+   "ghost_sha256": "a341e5607cbc3b78dbb1a65a199217533a4a45009e47622e54d2493ad8ae21ab",
+   "abstract": "El Doppler de las arterias pedia y tibial posterior complementa la palpación del pulso y permite comparar el flujo distal entre ambos pies. Una señal ausente o amortiguada se interpreta según la técnica, el inicio de los síntomas y el examen sensitivo y motor. Ante sospecha de isquemia aguda, la valoración vascular es inmediata. En síntomas de esfuerzo estables, el índice tobillo-brazo orienta el estudio.\n",
+   "sistema": "vascular",
+   "organo": "arteria-periferica",
+   "nivel": "avanzado",
+   "ventana": "dorso-del-pie-y-retromaleolar-medial",
+   "pregunta_clinica": "¿Se detecta flujo arterial distal en el pie sintomático y cómo se compara con el lado contrario?",
+   "significante": "Señal Doppler distal no detectable o espectro amortiguado con ascenso sistólico lento, en una arteria identificada y tras comprobar la técnica",
+   "significado": "Sospecha de flujo arterial distal comprometido que debe interpretarse con la cronología y el examen de la extremidad",
+   "umbral": "Índice tobillo-brazo en reposo ≤0,90 anormal y >1,40 no compresible, según la guía ACC/AHA 2024",
+   "licencia": "CC BY 4.0",
+   "revisado_por": "Alcy Torres",
+   "fecha": "2026-12-07",
+   "actualizado": "2026-12-07",
+   "decision": "Activar la valoración vascular urgente si se sospecha isquemia aguda y orientar la evaluación de síntomas estables con el índice tobillo-brazo",
+   "sonda": [
+    "lineal"
+   ],
+   "escenario": [
+    "consulta",
+    "urgencias"
+   ],
+   "tags": [
+    "pocus",
+    "vascular",
+    "arterial-periferico",
+    "doppler"
+   ],
+   "falsos_positivos": [
+    "Ausencia aparente de flujo por ángulo casi perpendicular, escala o filtro mural demasiado altos",
+    "Pérdida aparente de señal en un segmento oculto por sombra de calcificación",
+    "Patrón monofásico de ascenso rápido tras esfuerzo, interpretado como estenosis sin considerar la vasodilatación"
+   ],
+   "se_basa_en": [
+    "doppler",
+    "tipos-de-sonda",
+    "cuantificacion-limites"
+   ],
+   "autores": [
+    {
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X"
+    }
+   ],
+   "refs": [
+    "gornik2024arteriopatia",
+    "kim2020ondasdoppler"
+   ],
+   "n_refs": 2
+  },
+  {
    "id": "signo-carotidas",
    "tipo": "signo",
    "titulo": "Carótidas: estenosis y grosor íntima-media",
