@@ -4114,10 +4114,11 @@
    "id": "signo-rastreo-ganglionar",
    "tipo": "signo",
    "titulo": "Rastreo ganglionar en POCUS: describir el ganglio y decidir el siguiente paso",
-   "estado": "revisado",
+   "estado": "publicado",
    "fecha_revision": "2026-12-12",
-   "ghost_id": null,
+   "ghost_id": "6b1de625b8935100019b9b2b",
    "ghost_sha256": "5a12c21e12428374245c7edd445b1b9d95a7f189b1df9753c5f3f14f3baf7b70",
+   "url": "https://www.biosemiotics.net/rastreo-ganglionar-en-pocus-describir-el-ganglio-y-decidir-el-siguiente-paso/",
    "abstract": "Una estructura ganglionar superficial se describe por su forma, corteza, hilio y vascularización. Estos hallazgos orientan la evaluación de una adenopatía, pero no establecen su causa. POCUS ayuda a documentar el bulto y decidir entre seguimiento clínico planificado y estudio especializado. Los vasos comprimidos pueden imitar ganglios; un aspecto conservado tampoco excluye malignidad ni sustituye el diagnóstico tisular cuando está indicado.\n",
    "sistema": "musculoesqueletico",
    "organo": "ganglio",
@@ -4165,6 +4166,22 @@
      "apellido": "Torres Guerrero"
     }
    ],
+   "medios": [
+    {
+     "tipo": "imagen",
+     "destacada": true,
+     "id": "wikimedia:Ultrasound showing left inguinal lymph node.jpg",
+     "descripcion": "Ecografía inguinal izquierda con un ganglio señalado y referencias a la arteria y la vena femorales comunes",
+     "credito": "Cerevisae",
+     "fuente": "Wikimedia Commons",
+     "fuente_url": "https://commons.wikimedia.org/wiki/File:Ultrasound_showing_left_inguinal_lymph_node.jpg",
+     "licencia_img": "CC BY-SA 4.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "archivo_local": "assets/img/rastreo-ganglionar-commons.jpg"
+    }
+   ],
+   "n_loops": 0,
+   "n_imagenes": 1,
    "refs": [
     "ahuja2008",
     "bialek2017",

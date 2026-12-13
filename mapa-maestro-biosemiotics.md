@@ -57,9 +57,9 @@ cuantitativos de la Oleada 3.
 ## 2. Estado actual (lo ya publicado)
 
 El banco contiene **68 entidades**: 21 conceptos, 45 signos y 2 casos.
-El índice contiene 64 entidades: 63 publicadas y rastreo ganglionar revisado, pendiente de publicación.
-Hay **4 borradores**: 3 signos y 1 caso, excluidos de las salidas públicas. Incluyen 3 fichas de planificación sin redacción clínica; rastreo ganglionar fue aprobado clínica y editorialmente por Alcy el 2026-12-12 y está revisado; el concepto de exploración no concluyente fue aprobado y publicado el 2026-11-03 con envío a 12 suscriptores.
-Hay 41 signos con URL pública. ONSD fue revisado y publicado el
+El índice contiene 64 entidades, todas publicadas.
+Hay **4 borradores**: 3 signos y 1 caso, excluidos de las salidas públicas. Incluyen 3 fichas de planificación sin redacción clínica. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
+Hay 42 signos con URL pública. ONSD fue revisado y publicado el
 2026-10-10, con envío por email a 12 suscriptores e imagen de Wikimedia Commons.
 Tiroides fue publicada el 2026-10-22 con imagen atribuida de Wikimedia Commons.
 Pancreatitis fue publicada el 2026-10-15 con envío por email a 12 suscriptores e imagen atribuida de Wikimedia Commons.
@@ -267,7 +267,7 @@ explícitamente adquisición dúplex, Doppler color y Doppler espectral.
 | [Tiroides (nódulos, bocio)](https://www.biosemiotics.net/tiroides-en-pocus-reconocer-el-hallazgo-y-orientar-el-siguiente-paso/) | endocrino | tiroides | intermedio | ✅ publicado el 2026-10-22 con imagen de Wikimedia Commons, CC BY-SA 3.0; adquisición con sonda lineal, nódulos y bocio en adultos; TI-RADS aparte; revisión clínica aprobada por Alcy el 2026-10-22 |
 | Carótidas (estenosis, GIM) | vascular | carotida | avanzado | ✅ [publicado el 2026-12-01](https://www.biosemiotics.net/carotidas-estenosis-y-grosor-intima-media/) con envío a 13 suscriptores e imagen de Wikimedia Commons en dominio público. Incluye adquisición dúplex, Doppler color y espectral. |
 | Arterial periférico | vascular | arteria-periferica | avanzado | ✅ [publicado el 2026-12-07](https://www.biosemiotics.net/evaluacion-arterial-periferica-con-doppler/) con envío a 13 suscriptores e imagen de Wikimedia Commons, CC BY 3.0. Doppler distal, sospecha de isquemia e índice tobillo-brazo. |
-| Rastreo ganglionar | musculoesqueletico | ganglio | intermedio | Revisado en [signo-rastreo-ganglionar](signos/rastreo-ganglionar.qmd); aprobación clínica y editorial de Alcy el 2026-12-12; pendiente de publicación |
+| Rastreo ganglionar | musculoesqueletico | ganglio | intermedio | ✅ [Publicado el 2026-12-12 en Bogotá](https://www.biosemiotics.net/rastreo-ganglionar-en-pocus-describir-el-ganglio-y-decidir-el-siguiente-paso/) como e64, volumen 1, con envío a 13 suscriptores e imagen de Wikimedia Commons, CC BY-SA 4.0. |
 | Colecistitis alitiásica | digestivo | vesicula | intermedio | Planificación en [signo-colecistitis-alitiasica](signos/colecistitis-alitiasica.qmd); unidad independiente |
 | Pólipos vesiculares | digestivo | vesicula | intermedio | Planificación en [signo-polipos-vesiculares](signos/polipos-vesiculares.qmd); unidad independiente |
 | Quiste ovárico | genitourinario | ovario | intermedio | Planificación en [signo-quiste-ovarico](signos/quiste-ovarico.qmd); dolor pélvico y enlace con ectópico |
@@ -309,24 +309,24 @@ Oleada 1 y las rutas avanzadas que reutilizarán esos conceptos.
    2026-10-06. El concepto base «POCUS en la embarazada: alcance, seguridad y límites»
    fue publicado el 2026-10-30; los bloques de embarazo temprano y de segundo y tercer trimestre y el caso de integración clínica están publicados (§6.1).
 7. **Después del bloque obstétrico:** continuar con las otras extensiones en su
-   orden (§6.2). Arterial periférico se publicó el 2026-12-07. El siguiente
-   tema es rastreo ganglionar.
+   orden (§6.2). Rastreo ganglionar se publicó el 2026-12-12 en Bogotá. El siguiente
+   tema es colecistitis alitiásica.
 
 ### La regla que no cambia
 Cada cifra, verificada contra PubMed antes de publicar. Cada signo, con su sección de límites ("dónde NO confiar"). El orden por oleada mantiene vivo el mensaje: *empezar es más fácil de lo que te dijeron.*
 
 ### Conteo
 - Banco actual: **68 entidades** (21 conceptos, 45 signos y 2 casos)
-- Signos publicados: **41 de 45**; 3 signos en borrador y 1 revisado; arterial periférico publicado; carótidas publicada; actividad cardíaca fetal, presentación fetal y líquido amniótico publicados; coartación aórtica publicada; tiroides publicada; vaina del nervio óptico publicada; pancreatitis publicada
+- Signos publicados: **42 de 45**; 3 signos en borrador; rastreo ganglionar publicado; arterial periférico publicado; carótidas publicada; actividad cardíaca fetal, presentación fetal y líquido amniótico publicados; coartación aórtica publicada; tiroides publicada; vaina del nervio óptico publicada; pancreatitis publicada
 - Conceptos esperando URL de Ghost: **0**
 - Conceptos en borrador: **0**; embarazo temprano no concluyente está publicado
 - Oleada 1 completada: **8 de 8 signos**
 - Oleada 2 **escrita completa: 8 de 8 signos** (8 publicados, 0 esperando URL). La fila «colección/absceso, hernia complicada» se desdobló en dos: son dos significantes y dos decisiones distintas
 - Conceptos base pendientes de las oleadas 1–3: **0** — Doppler y «Cuantificación y sus límites» escritos y validados. **La Oleada 3 está completa**
-- Concepto base POCUS en la embarazada: **publicado**. Permanecen **3 fichas de planificación** de signos, excluidas de las salidas públicas, y **rastreo ganglionar revisado**, pendiente de publicación. El bloque de embarazo temprano está publicado completo. Hay **63 fichas publicadas**, incluida la evaluación arterial periférica. La primera edición conserva sus **56 fichas hasta el 2026-11-13**.
+- Concepto base POCUS en la embarazada: **publicado**. Permanecen **3 fichas de planificación** de signos, excluidas de las salidas públicas. El bloque de embarazo temprano está publicado completo. Hay **64 fichas publicadas**, incluido rastreo ganglionar. La primera edición conserva sus **56 fichas hasta el 2026-11-13**.
 - FAST/eFAST **completo**: 4 ventanas nuevas (Morrison, esplenorrenal, Douglas, hemotórax) + el nodo integrador `protocolo-fast` como concepto de técnica; pericardio y neumotórax se reutilizan de la Oleada 1
 - El banco superó las **~48 entidades** proyectadas; coartación aórtica
-  cierra la Oleada 3. La secuencia editorial continúa con rastreo ganglionar en Extensiones.
+  cierra la Oleada 3. La secuencia editorial continúa con colecistitis alitiásica en Extensiones.
 
 Nota: FAST añade pocas fichas nuevas (Morrison, esplenorrenal, Douglas, hemotórax) porque reutiliza pericardio y neumotórax. El gradiente de FEVI añade 2 (lineales, Simpson) sobre el eyeball ya contado.
 
