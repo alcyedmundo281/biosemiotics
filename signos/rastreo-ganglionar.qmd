@@ -1,11 +1,14 @@
 ---
-estado: revisado
+estado: publicado
+numero: 64
+volumen: 1
+fecha_publicacion: "2026-12-13T02:12:56.000Z"
 fecha_revision: 2026-12-12
-ghost_id: null
+ghost_id: "6b1de625b8935100019b9b2b"
 id: signo-rastreo-ganglionar
 tipo: signo
 titulo: "Rastreo ganglionar en POCUS: describir el ganglio y decidir el siguiente paso"
-url: ''
+url: "https://www.biosemiotics.net/rastreo-ganglionar-en-pocus-describir-el-ganglio-y-decidir-el-siguiente-paso/"
 organo: ganglio
 sistema: musculoesqueletico
 nivel: intermedio
@@ -31,7 +34,17 @@ falsos_positivos:
   - "Enfermedad granulomatosa que imita una adenopatía neoplásica."
 variantes:
   - "Algunos ganglios submandibulares o parotídeos normales son redondeados."
-medios: []
+medios:
+  - tipo: imagen
+    destacada: true
+    id: "wikimedia:Ultrasound showing left inguinal lymph node.jpg"
+    descripcion: "Ecografía inguinal izquierda con un ganglio señalado y referencias a la arteria y la vena femorales comunes"
+    credito: "Cerevisae"
+    fuente: "Wikimedia Commons"
+    fuente_url: "https://commons.wikimedia.org/wiki/File:Ultrasound_showing_left_inguinal_lymph_node.jpg"
+    licencia_img: "CC BY-SA 4.0"
+    licencia_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    archivo_local: "assets/img/rastreo-ganglionar-commons.jpg"
 refs: [ahuja2008, bialek2017, pynnonen2017, lieu2025]
 descriptores: [ganglio, adenopatia, ecografia-superficial, doppler, pocus]
 tags: [rastreo-ganglionar, pocus, extensiones]
