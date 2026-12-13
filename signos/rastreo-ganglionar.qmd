@@ -1,11 +1,14 @@
 ---
-estado: revisado
+estado: publicado
+numero: 64
+volumen: 1
+fecha_publicacion: "2026-12-13T02:12:56.000Z"
 fecha_revision: 2026-12-12
-ghost_id: null
+ghost_id: "6b1de625b8935100019b9b2b"
 id: signo-rastreo-ganglionar
 tipo: signo
 titulo: "Rastreo ganglionar en POCUS: describir el ganglio y decidir el siguiente paso"
-url: ''
+url: "https://www.biosemiotics.net/rastreo-ganglionar-en-pocus-describir-el-ganglio-y-decidir-el-siguiente-paso/"
 organo: ganglio
 sistema: musculoesqueletico
 nivel: intermedio
