@@ -4111,6 +4111,69 @@
    "n_refs": 4
   },
   {
+   "id": "signo-rastreo-ganglionar",
+   "tipo": "signo",
+   "titulo": "Rastreo ganglionar en POCUS: describir el ganglio y decidir el siguiente paso",
+   "estado": "revisado",
+   "fecha_revision": "2026-12-12",
+   "ghost_id": null,
+   "ghost_sha256": "5a12c21e12428374245c7edd445b1b9d95a7f189b1df9753c5f3f14f3baf7b70",
+   "abstract": "Una estructura ganglionar superficial se describe por su forma, corteza, hilio y vascularización. Estos hallazgos orientan la evaluación de una adenopatía, pero no establecen su causa. POCUS ayuda a documentar el bulto y decidir entre seguimiento clínico planificado y estudio especializado. Los vasos comprimidos pueden imitar ganglios; un aspecto conservado tampoco excluye malignidad ni sustituye el diagnóstico tisular cuando está indicado.\n",
+   "sistema": "musculoesqueletico",
+   "organo": "ganglio",
+   "nivel": "intermedio",
+   "ventana": "regiones-ganglionares-superficiales-en-planos-ortogonales",
+   "pregunta_clinica": "¿El bulto parece ganglionar y qué falta para explicar su causa?",
+   "significante": "Estructura superficial delimitada, con forma, corteza, hilio y distribución vascular evaluables durante el barrido.",
+   "significado": "Posible tejido ganglionar cuya arquitectura orienta la sospecha, sin identificar por sí sola una etiología.",
+   "umbral": "No hay un diámetro ecográfico aislado que distinga universalmente benignidad de malignidad.",
+   "licencia": "CC-BY-4.0",
+   "decision": "Integrar la imagen con la evolución clínica; documentar seguimiento o derivar para estudio formal y eventual muestreo tisular.",
+   "sonda": [
+    "lineal"
+   ],
+   "escenario": [
+    "consulta"
+   ],
+   "descriptores": [
+    "ganglio",
+    "adenopatia",
+    "ecografia-superficial",
+    "doppler",
+    "pocus"
+   ],
+   "tags": [
+    "rastreo-ganglionar",
+    "pocus",
+    "extensiones"
+   ],
+   "falsos_positivos": [
+    "Segmento venoso comprimido que parece un ganglio sin hilio ni flujo.",
+    "Enfermedad granulomatosa que imita una adenopatía neoplásica."
+   ],
+   "se_basa_en": [
+    "tipos-de-sonda",
+    "frecuencia-profundidad",
+    "ecogenicidad",
+    "knobology-profundidad",
+    "knobology-ganancia",
+    "doppler"
+   ],
+   "autores": [
+    {
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero"
+    }
+   ],
+   "refs": [
+    "ahuja2008",
+    "bialek2017",
+    "pynnonen2017",
+    "lieu2025"
+   ],
+   "n_refs": 4
+  },
+  {
    "id": "signo-riñon-cronico",
    "tipo": "signo",
    "titulo": "Riñón crónico en ultrasonido: interpretar tamaño, ecogenicidad y cortical sin confundir cronicidad con irreversibilidad",

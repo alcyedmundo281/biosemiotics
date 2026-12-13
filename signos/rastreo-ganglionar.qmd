@@ -1,35 +1,140 @@
 ---
-estado: borrador
-fecha_revision: null
+estado: revisado
+fecha_revision: 2026-12-12
 ghost_id: null
 id: signo-rastreo-ganglionar
 tipo: signo
-titulo: Rastreo ganglionar en POCUS
+titulo: "Rastreo ganglionar en POCUS: describir el ganglio y decidir el siguiente paso"
 url: ''
 organo: ganglio
-ventana: null
-sonda: []
-nivel: intermedio
-significante: null
-significado: null
-decision: null
-umbral: ''
-se_basa_en:
-- tipos-de-sonda
-- ecogenicidad
-contrasta_con: []
-falsos_positivos: []
-medios: []
-refs: []
 sistema: musculoesqueletico
-abstract: ''
-tags:
-- planificacion-editorial
-- extensiones
+nivel: intermedio
+ventana: regiones-ganglionares-superficiales-en-planos-ortogonales
+sonda: [lineal]
+escenario: [consulta]
+pregunta_clinica: "¿El bulto parece ganglionar y qué falta para explicar su causa?"
+abstract: >
+  Una estructura ganglionar superficial se describe por su forma, corteza,
+  hilio y vascularización. Estos hallazgos orientan la evaluación de una
+  adenopatía, pero no establecen su causa. POCUS ayuda a documentar el bulto
+  y decidir entre seguimiento clínico planificado y estudio especializado.
+  Los vasos comprimidos pueden imitar ganglios; un aspecto conservado tampoco
+  excluye malignidad ni sustituye el diagnóstico tisular cuando está indicado.
+significante: "Estructura superficial delimitada, con forma, corteza, hilio y distribución vascular evaluables durante el barrido."
+significado: "Posible tejido ganglionar cuya arquitectura orienta la sospecha, sin identificar por sí sola una etiología."
+decision: "Integrar la imagen con la evolución clínica; documentar seguimiento o derivar para estudio formal y eventual muestreo tisular."
+umbral: "No hay un diámetro ecográfico aislado que distinga universalmente benignidad de malignidad."
+se_basa_en: [tipos-de-sonda, frecuencia-profundidad, ecogenicidad, knobology-profundidad, knobology-ganancia, doppler]
+contrasta_con: []
+falsos_positivos:
+  - "Segmento venoso comprimido que parece un ganglio sin hilio ni flujo."
+  - "Enfermedad granulomatosa que imita una adenopatía neoplásica."
+variantes:
+  - "Algunos ganglios submandibulares o parotídeos normales son redondeados."
+medios: []
+refs: [ahuja2008, bialek2017, pynnonen2017, lieu2025]
+descriptores: [ganglio, adenopatia, ecografia-superficial, doppler, pocus]
+tags: [rastreo-ganglionar, pocus, extensiones]
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+licencia: CC-BY-4.0
 ---
 
-**Ficha de planificación editorial.** No contiene una redacción clínica revisada.
+## La pregunta clínica
 
-Desarrollar adquisición con sonda lineal, descripción ganglionar y límites de interpretación; pendiente de evidencia y revisión clínica.
+Ante un adulto con un bulto superficial, empieza por **¿puedo reconocer una
+estructura ganglionar y describir qué requiere evaluación adicional?** Esta
+ficha aborda exploración focal de cuello, axila o ingle. No es un protocolo
+pediátrico ni de estadificación oncológica. Las decisiones específicas sobre
+masa cervical del adulto se identifican como tales.
 
-No se han asignado referencias, umbrales, hallazgos, conductas ni datos de pacientes.
+## Por qué el examen físico no basta
+
+Palpar orienta la localización; la ecografía añade arquitectura interna y
+vascularización [ahuja2008]. El informe debe distinguir lo observado, su
+interpretación y el siguiente paso. «Parece un ganglio» todavía deja abierta
+la pregunta por su causa.
+
+## Cómo se obtiene la ventana
+
+Usa sonda lineal, preset de partes blandas y la frecuencia más alta que permita
+ver la estructura completa. Ajusta profundidad, foco a la lesión y ganancia
+para distinguir sus componentes [lieu2025].
+
+1. Identifica el bulto junto al paciente y registra región y lado. Acomódalo
+   para explorar sin forzar una posición dolorosa.
+2. Barre toda la estructura en planos ortogonales. Usa gel suficiente y
+   contacto suave; una vena comprimida puede simular un ganglio. Sigue su
+   continuidad al reducir la presión [bialek2017].
+3. Guarda vistas representativas y medidas del eje largo y corto; describe
+   forma, corteza e hilio. Registra también las regiones no evaluadas
+   [ahuja2008].
+4. Añade Doppler color o de potencia para registrar la distribución vascular.
+   Evita mover la sonda durante la captura: el movimiento puede producir
+   señales que no representan flujo sanguíneo [lieu2025].
+
+## El signo
+
+**Significante:** forma oval o redondeada, corteza uniforme o con engrosamiento
+focal, hilio ecogénico visible o no identificable y flujo hilar, periférico o
+mixto. Registra áreas quísticas y focos calcificados cuando estén presentes.
+**Significado:** la combinación modifica la sospecha, sin resolver por sí sola
+la etiología [ahuja2008].
+
+La forma oval y el hilio visible son rasgos tranquilizadores, pero no una
+garantía. La redondez, el engrosamiento cortical focal, la pérdida de hilio o
+el flujo periférico merecen atención conjunta. Ni el tamaño ni un solo rasgo
+permiten separar universalmente ganglios reactivos y malignos [ahuja2008].
+
+## La bifurcación
+
+**Masa cervical del adulto con riesgo aumentado:** sin una causa infecciosa
+que la explique, una duración de **dos semanas o más sin fluctuación
+significativa**, o una duración incierta, exige ampliar el estudio. No esperes
+ese plazo si ya existen otros hallazgos sospechosos: fijación a tejidos,
+consistencia firme o ulceración cutánea también aumentan el riesgo. La guía
+recomienda TC o RM cervical con contraste y valoración dirigida; si persiste la incertidumbre,
+punción aspirativa con aguja fina antes que biopsia abierta como primer paso
+[pynnonen2017]. Esta secuencia no sustituye la elección especializada del
+muestreo si se sospecha linfoma.
+
+**Sin riesgo aumentado tras la evaluación clínica:** acuerda y documenta un
+seguimiento que compruebe resolución o alcance diagnóstico, con criterios de
+retorno. La imagen aislada no autoriza observación indefinida. No prescribas
+antibióticos de rutina para una masa cervical sin signos de infección
+bacteriana [pynnonen2017].
+
+**Hallazgo indeterminado o exploración insuficiente:** comunica la limitación
+y organiza evaluación formal. En axila e ingle no traslades automáticamente
+el criterio temporal de la guía cervical.
+
+## Dónde NO confiar
+
+- **Hilio conservado:** algunos linfomas imitan ganglios reactivos, incluso
+  con Doppler. La discordancia clínica obliga a continuar el estudio
+  [bialek2017].
+- **Áreas quísticas:** pueden corresponder a supuración o a cambios necróticos
+  de una neoplasia; la ecografía aislada no decide cuál [bialek2017]. Una masa
+  cervical quística del adulto con riesgo aumentado debe estudiarse hasta
+  obtener diagnóstico [pynnonen2017].
+- **Forma redonda:** también existe en ganglios normales submandibulares y
+  parotídeos [ahuja2008].
+- **Mala técnica:** la presión excesiva reduce la señal vascular; si no puedes
+  evaluar el flujo, decláralo [bialek2017].
+- **Alcance:** estas revisiones describen ecografía diagnóstica; no validan una
+  regla de descarte de cáncer mediante POCUS. Un barrido focal tampoco equivale
+  a evaluar todas las cadenas.
+
+## Practica esto
+
+Con supervisión, describe una estructura ganglionar en imágenes de práctica:
+localización, medidas, forma, corteza, hilio y flujo. Separa en el informe
+**lo observado → lo que sugiere → lo que falta decidir**. Revisa con tu tutor
+si las imágenes respaldan cada palabra; sustituye una conclusión excesiva por
+una limitación explícita.
+
+## Discusión abierta
+
+¿Qué dato de la historia te haría ampliar el estudio pese a ver un ganglio
+oval con hilio conservado, y cómo dejarías documentado el seguimiento?
