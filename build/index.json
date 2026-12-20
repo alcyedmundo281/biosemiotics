@@ -1,6 +1,38 @@
 {
  "fichas": [
   {
+   "id": "aprendizaje-pocus-cardiaco",
+   "tipo": "concepto",
+   "titulo": "¿Cómo sé si estoy mejorando en POCUS cardíaco?",
+   "estado": "revisado",
+   "fecha_revision": "2026-12-20",
+   "ghost_id": null,
+   "ghost_sha256": "e39d70fb097c7b3ca8c1de000ed85d3bdbe8e55e8064e58802e02a66fa671b5e",
+   "abstract": "En el eje corto, la cavidad ventricular se reduce y la pared se engrosa. ¿Hasta dónde llega esa impresión visual? Guardar el video y comparar lecturas permite elegir qué practicar en la próxima guardia. La mejoría tras una intervención deja abierta la pregunta sobre la función ventricular inicial.\n",
+   "nivel": "intermedio",
+   "licencia": "CC-BY-4.0",
+   "tags": [
+    "pocus",
+    "corazon",
+    "aprendizaje"
+   ],
+   "autores": [
+    {
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero"
+    }
+   ],
+   "refs": [
+    "via2014",
+    "gargani2023",
+    "albaroudi2022",
+    "gibson2020",
+    "cava2017",
+    "iaPocus2022"
+   ],
+   "n_refs": 6
+  },
+  {
    "id": "artefacto-refuerzo-posterior",
    "tipo": "concepto",
    "titulo": "Refuerzo acústico posterior: por qué el líquido ilumina el campo profundo",

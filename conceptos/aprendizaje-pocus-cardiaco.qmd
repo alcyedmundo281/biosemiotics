@@ -1,0 +1,86 @@
+---
+estado: revisado
+fecha_revision: 2026-12-20
+ghost_id: null
+id: aprendizaje-pocus-cardiaco
+tipo: concepto
+titulo: "¿Cómo sé si estoy mejorando en POCUS cardíaco?"
+url: ""
+abstract: >
+  En el eje corto, la cavidad ventricular se reduce y la pared se engrosa.
+  ¿Hasta dónde llega esa impresión visual? Guardar el video y comparar lecturas
+  permite elegir qué practicar en la próxima guardia. La mejoría tras una
+  intervención deja abierta la pregunta sobre la función ventricular inicial.
+dominio: tecnica
+nivel: intermedio
+capitulo: 4
+orden: 10
+tags: [pocus, corazon, aprendizaje]
+relacionado_con: [ventanas-cardiacas, signo-eyeball-ef, cuantificacion-limites, signo-lineas-b]
+prerequisito_de: []
+refs: [via2014, gargani2023, albaroudi2022, gibson2020, cava2017, iaPocus2022]
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+licencia: CC-BY-4.0
+---
+
+## La pregunta que queda al apagar el ecógrafo
+
+En la sala de hospitalización puedo dedicar quince o veinte minutos a una ecografía a pie de cama. El ecocardiograma formal a veces tarda semanas. Entre ambos momentos tengo que decidir qué hacer hoy. También quisiera saber qué hice bien y qué debería practicar mañana.
+
+Hay una manera sencilla de empezar. Antes de conocer la evolución, escribe una frase que otro médico pueda poner a prueba. «La función sistólica global del ventrículo izquierdo parece conservada. Me apoyo sobre todo en el eje corto. El eje largo me deja dudas».
+
+La última frase vale la pena. Le dice a quien revise el estudio exactamente dónde mirar.
+
+## ¿Qué viste para decir que se contrae bien?
+
+En el eje corto, fija la atención en un tramo de pared que puedas seguir durante todo el latido. ¿Se acerca al centro de la cavidad? ¿También aumenta su espesor? Vuelve a reproducir el video y mira la pared opuesta. Si los músculos papilares aparecen y desaparecen al inclinar la sonda, quizá estés comparando cortes a distinta altura.
+
+**El significante** es la reducción de la cavidad acompañada de engrosamiento sistólico en las paredes visibles. **El significado** es una impresión de contracción en ese plano. **La decisión** depende de la pregunta. Si necesitas conocer la función global, busca otra ventana que permita contrastar esa impresión. Si la decisión depende de un valor preciso de la fracción de eyección del ventrículo izquierdo (FEVI), solicita una evaluación cuantitativa adecuada.
+
+Hay una diferencia útil para el aprendizaje entre escribir «parece conservada» y predecir «FEVI mayor del 50 %». La segunda frase plantea una hipótesis que podrás contrastar con una medición. El porcentaje es aquí el límite elegido para el ejercicio. No lo has medido mirando el video.
+
+## El mismo video, dos lectores
+
+Pide a un colega con experiencia que vea la grabación original sin conocer tu conclusión ni el desenlace. Antes de preguntarle qué opina de la función ventricular, pregúntale si la toma le permite responder.
+
+- **Si ambos pierden la pared en el mismo momento**, ensaya la adquisición. Apoya la mano, recupera el nivel de los papilares y mantén la sonda quieta mientras grabas. Reserva el barrido para otro clip.
+- **Si ambos ven la pared y discrepan sobre la contracción**, ensaya la lectura. Detengan el video al final del llenado y en el momento de menor cavidad. Señalen el mismo segmento y comparen cuánto se desplaza y cuánto se engrosa.
+- **Si coinciden en la imagen y proponen conductas distintas**, revisen qué dato clínico pesó más para cada uno. Tal vez el desacuerdo se resuelva lejos del ecógrafo.
+
+Una segunda lectura puede hacerse días después sobre la misma grabación. Un ecocardiograma realizado semanas después estudia un corazón que pudo cambiar con la enfermedad y el tratamiento. Anota qué ocurrió entre ambos estudios.
+
+## ¿Qué significa coincidir con el experto?
+
+Albaroudi y colaboradores reunieron siete estudios con 786 exploraciones de estimación visual. Para distinguir función sistólica normal de anormal, el acuerdo con el experto alcanzó un kappa de 0,68. La sensibilidad agrupada fue del 89 % y la especificidad del 85 %.
+
+El kappa descuenta el acuerdo esperable por azar según la frecuencia con que cada lector usa las categorías. Dos lectores pueden coincidir y equivocarse juntos. Tampoco puedes convertir la sensibilidad del grupo en la probabilidad de haber acertado en tu paciente. Para eso importa, entre otras cosas, cuán probable parecía la disfunción antes de apoyar la sonda.
+
+Para conocer tu progreso, conserva también los intentos difíciles. Si solo revisas tus mejores videos, cada vez sabrás más sobre tu selección de imágenes y seguirás sin saber con qué frecuencia consigues responder en la guardia.
+
+## Dónde NO confiar
+
+Una vena cava inferior que parece estrecha puede salirse del plano durante la inspiración. Comprueba en transversal que sus paredes realmente se acercan. Incluso un colapso verdadero tiene capacidad limitada para predecir la respuesta a líquidos. La ausencia de líneas B describe las zonas pulmonares que exploraste. Esos datos por sí solos son insuficientes para indicar hidratación.
+
+Si después de administrar líquidos el paciente mejora, registra qué cambió y cuándo. Esa evolución importa para el cuidado del paciente. La predicción sobre su FEVI inicial sigue pendiente de verificación.
+
+## ¿Qué podrían aportar los píxeles?
+
+Imagina que un programa señala el instante en que la pared desaparece del plano. Podrías volver justo a ese latido con tu instructor. Para evaluar esa ayuda, pídele que marque por su cuenta cuándo deja de ver la pared y comprueba si ambos eligieron el mismo momento.
+
+Es una propuesta para investigar. Un patrón de brillo puede repetirse con cada latido aunque la contracción sea débil. Incluso el movimiento de la sonda modifica los píxeles. Crockett y colaboradores estudiaron qué ocurre al aplicar a videos de urgencias un modelo entrenado con ecocardiogramas formales. La calidad de la imagen afectó de manera distinta a las tareas evaluadas. Conviene validar cada uso por separado.
+
+## Practica esto
+
+En las próximas guardias elige una pregunta y mantén las mismas opciones de respuesta. Para función sistólica global puedes usar «parece conservada», «parece reducida» e «indeterminada». Registra el tiempo, la ventana que más te ayudó y qué te hizo dudar. Conserva los videos en el sistema clínico autorizado.
+
+Al revisar la serie, cuenta primero en cuántos intentos el colega pudo responder con tus imágenes. Después, entre los estudios que ambos pudieron interpretar, cuenta en cuántos coincidieron. Anota aparte las discrepancias con una referencia independiente cuando exista. Deja visibles los estudios sin verificar.
+
+Elige una sola maniobra a partir del error que más se repite. Practícala y vuelve a contar en pacientes de dificultad parecida. Si ahora consigues seguir la pared durante todo el latido en más exploraciones, ya puedes nombrar la habilidad que mejoró.
+
+Con muchas observaciones podríamos investigar un modelo oculto de Markov. La habilidad es lo que intentamos estimar. Lo que vemos en cada guardia son aciertos, discrepancias y tomas que no permiten responder. El modelo usaría la trayectoria previa y la dificultad de los casos para estimar si la habilidad cambia tras practicar. Para saber si ese esfuerzo merece la pena, habría que comprobar si predice el desempeño en la siguiente guardia mejor que los recuentos sencillos.
+
+## Discusión abierta
+
+Si mañana pudieras revisar un solo video con un ecocardiografista, ¿cuál llevarías? ¿El que te costó obtener, el que interpretaron distinto o aquel en que ambos vieron lo mismo y tomaron decisiones diferentes?

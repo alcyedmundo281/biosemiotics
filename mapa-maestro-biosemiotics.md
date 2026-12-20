@@ -56,8 +56,8 @@ cuantitativos de la Oleada 3.
 
 ## 2. Estado actual (lo ya publicado)
 
-El banco contiene **68 entidades**: 21 conceptos, 45 signos y 2 casos.
-El índice contiene 64 entidades, todas publicadas.
+El banco contiene **69 entidades**: 22 conceptos, 45 signos y 2 casos.
+El índice contiene 65 entidades, 64 publicadas y una revisada.
 Hay **4 borradores**: 3 signos y 1 caso, excluidos de las salidas públicas. Incluyen 3 fichas de planificación sin redacción clínica. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
 Hay 42 signos con URL pública. ONSD fue revisado y publicado el
 2026-10-10, con envío por email a 12 suscriptores e imagen de Wikimedia Commons.
@@ -274,6 +274,14 @@ explícitamente adquisición dúplex, Doppler color y Doppler espectral.
 
 ---
 
+### 6.3. Formación transversal de esta semana
+
+[¿Cómo sé si estoy mejorando en POCUS cardíaco?](conceptos/aprendizaje-pocus-cardiaco.qmd)
+es un concepto de técnica de nivel intermedio (capítulo 4, orden 10).
+Alcy aprobó la revisión clínica y editorial el 2026-12-20. Pendiente de publicación. Conecta ventanas cardíacas,
+función sistólica a ojo, cuantificación y líneas B. El siguiente signo
+de §6.2 sigue siendo colecistitis alitiásica.
+
 ## 7. Conceptos base que faltan (el "por qué")
 *Sustentan los signos de arriba. Sin ellos, el grafo tiene nodos huérfanos. Escríbelos en paralelo — son cortos.*
 
@@ -309,16 +317,16 @@ Oleada 1 y las rutas avanzadas que reutilizarán esos conceptos.
    2026-10-06. El concepto base «POCUS en la embarazada: alcance, seguridad y límites»
    fue publicado el 2026-10-30; los bloques de embarazo temprano y de segundo y tercer trimestre y el caso de integración clínica están publicados (§6.1).
 7. **Después del bloque obstétrico:** continuar con las otras extensiones en su
-   orden (§6.2). Rastreo ganglionar se publicó el 2026-12-12 en Bogotá. El siguiente
-   tema es colecistitis alitiásica.
+   orden (§6.2). Rastreo ganglionar se publicó el 2026-12-12 en Bogotá. Esta semana se intercala el concepto de aprendizaje (§6.3). El siguiente
+   signo es colecistitis alitiásica.
 
 ### La regla que no cambia
 Cada cifra, verificada contra PubMed antes de publicar. Cada signo, con su sección de límites ("dónde NO confiar"). El orden por oleada mantiene vivo el mensaje: *empezar es más fácil de lo que te dijeron.*
 
 ### Conteo
-- Banco actual: **68 entidades** (21 conceptos, 45 signos y 2 casos)
+- Banco actual: **69 entidades** (22 conceptos, 45 signos y 2 casos)
 - Signos publicados: **42 de 45**; 3 signos en borrador; rastreo ganglionar publicado; arterial periférico publicado; carótidas publicada; actividad cardíaca fetal, presentación fetal y líquido amniótico publicados; coartación aórtica publicada; tiroides publicada; vaina del nervio óptico publicada; pancreatitis publicada
-- Conceptos esperando URL de Ghost: **0**
+- Conceptos esperando URL de Ghost: **1**
 - Conceptos en borrador: **0**; embarazo temprano no concluyente está publicado
 - Oleada 1 completada: **8 de 8 signos**
 - Oleada 2 **escrita completa: 8 de 8 signos** (8 publicados, 0 esperando URL). La fila «colección/absceso, hernia complicada» se desdobló en dos: son dos significantes y dos decisiones distintas
