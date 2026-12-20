@@ -1,11 +1,14 @@
 ---
-estado: revisado
+estado: publicado
+numero: 65
+volumen: 1
+fecha_publicacion: "2026-12-20T19:47:04.000Z"
 fecha_revision: 2026-12-20
-ghost_id: null
+ghost_id: "6b28300412008900019f7398"
 id: aprendizaje-pocus-cardiaco
 tipo: concepto
 titulo: "¿Cómo sé si estoy mejorando en POCUS cardíaco?"
-url: ""
+url: "https://www.biosemiotics.net/como-se-si-estoy-mejorando-en-pocus-cardiaco/"
 abstract: >
   En el eje corto, la cavidad ventricular se reduce y la pared se engrosa.
   ¿Hasta dónde llega esa impresión visual? Guardar el video y comparar lecturas
