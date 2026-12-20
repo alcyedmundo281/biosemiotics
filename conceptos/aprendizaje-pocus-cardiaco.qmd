@@ -1,11 +1,14 @@
 ---
-estado: revisado
+estado: publicado
+numero: 65
+volumen: 1
+fecha_publicacion: "2026-12-20T19:47:04.000Z"
 fecha_revision: 2026-12-20
-ghost_id: null
+ghost_id: "6b28300412008900019f7398"
 id: aprendizaje-pocus-cardiaco
 tipo: concepto
 titulo: "¿Cómo sé si estoy mejorando en POCUS cardíaco?"
-url: ""
+url: "https://www.biosemiotics.net/como-se-si-estoy-mejorando-en-pocus-cardiaco/"
 abstract: >
   En el eje corto, la cavidad ventricular se reduce y la pared se engrosa.
   ¿Hasta dónde llega esa impresión visual? Guardar el video y comparar lecturas
@@ -19,6 +22,17 @@ tags: [pocus, corazon, aprendizaje]
 relacionado_con: [ventanas-cardiacas, signo-eyeball-ef, cuantificacion-limites, signo-lineas-b]
 prerequisito_de: []
 refs: [via2014, gargani2023, albaroudi2022, gibson2020, cava2017, iaPocus2022]
+medios:
+  - tipo: imagen
+    destacada: true
+    id: "wikimedia:Integrated Cardiovascular investigation onboard the ISS - training.jpg"
+    descripcion: "Durante una práctica de ecocardiografía, una operadora sostiene la sonda sobre el tórax y ajusta el ecógrafo mientras una instructora observa"
+    credito: "NASA/JSC"
+    fuente: "Wikimedia Commons"
+    fuente_url: "https://commons.wikimedia.org/wiki/File:Integrated_Cardiovascular_investigation_onboard_the_ISS_-_training.jpg"
+    licencia_img: "Dominio público en Estados Unidos"
+    licencia_url: "https://commons.wikimedia.org/wiki/File:Integrated_Cardiovascular_investigation_onboard_the_ISS_-_training.jpg"
+    archivo_local: "assets/img/aprendizaje-pocus-cardiaco.jpg"
 autores:
   - nombre: Alcy Edmundo
     apellido: Torres Guerrero

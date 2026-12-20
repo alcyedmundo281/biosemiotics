@@ -36,7 +36,9 @@ class MetadatosSeriadoTest(unittest.TestCase):
     def test_el_lote_historico_no_admite_retirar_una_publicada(self):
         from unittest.mock import patch
         actuales = cargar(ROOT)
-        historica = next(e for e in actuales if e.get('estado') == 'publicado')
+        # La primera ficha por orden de archivo puede ser posterior al lote histórico.
+        historica = next(e for e in actuales
+                         if e.get('estado') == 'publicado' and e.get('numero') == 1)
         alterados = [dict(e, estado='borrador') if e['id'] == historica['id'] else e
                      for e in actuales]
         with patch(__name__ + '.cargar', return_value=alterados):

@@ -4,10 +4,11 @@
    "id": "aprendizaje-pocus-cardiaco",
    "tipo": "concepto",
    "titulo": "¿Cómo sé si estoy mejorando en POCUS cardíaco?",
-   "estado": "revisado",
+   "estado": "publicado",
    "fecha_revision": "2026-12-20",
-   "ghost_id": null,
+   "ghost_id": "6b28300412008900019f7398",
    "ghost_sha256": "e39d70fb097c7b3ca8c1de000ed85d3bdbe8e55e8064e58802e02a66fa671b5e",
+   "url": "https://www.biosemiotics.net/como-se-si-estoy-mejorando-en-pocus-cardiaco/",
    "abstract": "En el eje corto, la cavidad ventricular se reduce y la pared se engrosa. ¿Hasta dónde llega esa impresión visual? Guardar el video y comparar lecturas permite elegir qué practicar en la próxima guardia. La mejoría tras una intervención deja abierta la pregunta sobre la función ventricular inicial.\n",
    "nivel": "intermedio",
    "licencia": "CC-BY-4.0",
@@ -22,6 +23,22 @@
      "apellido": "Torres Guerrero"
     }
    ],
+   "medios": [
+    {
+     "tipo": "imagen",
+     "destacada": true,
+     "id": "wikimedia:Integrated Cardiovascular investigation onboard the ISS - training.jpg",
+     "descripcion": "Durante una práctica de ecocardiografía, una operadora sostiene la sonda sobre el tórax y ajusta el ecógrafo mientras una instructora observa",
+     "credito": "NASA/JSC",
+     "fuente": "Wikimedia Commons",
+     "fuente_url": "https://commons.wikimedia.org/wiki/File:Integrated_Cardiovascular_investigation_onboard_the_ISS_-_training.jpg",
+     "licencia_img": "Dominio público en Estados Unidos",
+     "licencia_url": "https://commons.wikimedia.org/wiki/File:Integrated_Cardiovascular_investigation_onboard_the_ISS_-_training.jpg",
+     "archivo_local": "assets/img/aprendizaje-pocus-cardiaco.jpg"
+    }
+   ],
+   "n_loops": 0,
+   "n_imagenes": 1,
    "refs": [
     "via2014",
     "gargani2023",
