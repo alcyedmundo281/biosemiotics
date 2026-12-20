@@ -57,7 +57,7 @@ cuantitativos de la Oleada 3.
 ## 2. Estado actual (lo ya publicado)
 
 El banco contiene **69 entidades**: 22 conceptos, 45 signos y 2 casos.
-El índice contiene 65 entidades, 64 publicadas y una revisada.
+El índice contiene 65 entidades, todas publicadas.
 Hay **4 borradores**: 3 signos y 1 caso, excluidos de las salidas públicas. Incluyen 3 fichas de planificación sin redacción clínica. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
 Hay 42 signos con URL pública. ONSD fue revisado y publicado el
 2026-10-10, con envío por email a 12 suscriptores e imagen de Wikimedia Commons.
@@ -274,11 +274,11 @@ explícitamente adquisición dúplex, Doppler color y Doppler espectral.
 
 ---
 
-### 6.3. Formación transversal de esta semana
+### 6.3. Formación transversal en POCUS cardíaco
 
-[¿Cómo sé si estoy mejorando en POCUS cardíaco?](conceptos/aprendizaje-pocus-cardiaco.qmd)
+[¿Cómo sé si estoy mejorando en POCUS cardíaco?](https://www.biosemiotics.net/como-se-si-estoy-mejorando-en-pocus-cardiaco/)
 es un concepto de técnica de nivel intermedio (capítulo 4, orden 10).
-Alcy aprobó la revisión clínica y editorial el 2026-12-20. Pendiente de publicación. Conecta ventanas cardíacas,
+Alcy aprobó la revisión clínica y editorial el 2026-12-20. Ghost publicó la ficha e65 del volumen 1 el 2026-12-20 a las 19:47:04 UTC y la envió a 13 suscriptores. Conecta ventanas cardíacas,
 función sistólica a ojo, cuantificación y líneas B. El siguiente signo
 de §6.2 sigue siendo colecistitis alitiásica.
 
@@ -317,7 +317,7 @@ Oleada 1 y las rutas avanzadas que reutilizarán esos conceptos.
    2026-10-06. El concepto base «POCUS en la embarazada: alcance, seguridad y límites»
    fue publicado el 2026-10-30; los bloques de embarazo temprano y de segundo y tercer trimestre y el caso de integración clínica están publicados (§6.1).
 7. **Después del bloque obstétrico:** continuar con las otras extensiones en su
-   orden (§6.2). Rastreo ganglionar se publicó el 2026-12-12 en Bogotá. Esta semana se intercala el concepto de aprendizaje (§6.3). El siguiente
+   orden (§6.2). Rastreo ganglionar se publicó el 2026-12-12 en Bogotá. Se publicó el concepto de aprendizaje (§6.3). El siguiente
    signo es colecistitis alitiásica.
 
 ### La regla que no cambia
@@ -326,12 +326,12 @@ Cada cifra, verificada contra PubMed antes de publicar. Cada signo, con su secci
 ### Conteo
 - Banco actual: **69 entidades** (22 conceptos, 45 signos y 2 casos)
 - Signos publicados: **42 de 45**; 3 signos en borrador; rastreo ganglionar publicado; arterial periférico publicado; carótidas publicada; actividad cardíaca fetal, presentación fetal y líquido amniótico publicados; coartación aórtica publicada; tiroides publicada; vaina del nervio óptico publicada; pancreatitis publicada
-- Conceptos esperando URL de Ghost: **1**
+- Conceptos esperando URL de Ghost: **0**
 - Conceptos en borrador: **0**; embarazo temprano no concluyente está publicado
 - Oleada 1 completada: **8 de 8 signos**
 - Oleada 2 **escrita completa: 8 de 8 signos** (8 publicados, 0 esperando URL). La fila «colección/absceso, hernia complicada» se desdobló en dos: son dos significantes y dos decisiones distintas
 - Conceptos base pendientes de las oleadas 1–3: **0** — Doppler y «Cuantificación y sus límites» escritos y validados. **La Oleada 3 está completa**
-- Concepto base POCUS en la embarazada: **publicado**. Permanecen **3 fichas de planificación** de signos, excluidas de las salidas públicas. El bloque de embarazo temprano está publicado completo. Hay **64 fichas publicadas**, incluido rastreo ganglionar. La primera edición conserva sus **56 fichas hasta el 2026-11-13**.
+- Concepto base POCUS en la embarazada: **publicado**. Permanecen **3 fichas de planificación** de signos, excluidas de las salidas públicas. El bloque de embarazo temprano está publicado completo. Hay **65 fichas publicadas**, incluido rastreo ganglionar. La primera edición conserva sus **56 fichas hasta el 2026-11-13**.
 - FAST/eFAST **completo**: 4 ventanas nuevas (Morrison, esplenorrenal, Douglas, hemotórax) + el nodo integrador `protocolo-fast` como concepto de técnica; pericardio y neumotórax se reutilizan de la Oleada 1
 - El banco superó las **~48 entidades** proyectadas; coartación aórtica
   cierra la Oleada 3. La secuencia editorial continúa con colecistitis alitiásica en Extensiones.
