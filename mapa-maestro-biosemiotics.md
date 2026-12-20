@@ -57,8 +57,8 @@ cuantitativos de la Oleada 3.
 ## 2. Estado actual (lo ya publicado)
 
 El banco contiene **69 entidades**: 22 conceptos, 45 signos y 2 casos.
-El índice contiene 64 entidades, todas publicadas.
-Hay **5 borradores**: 1 concepto, 3 signos y 1 caso, excluidos de las salidas públicas. Incluyen 3 fichas de planificación sin redacción clínica. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
+El índice contiene 65 entidades, 64 publicadas y una revisada.
+Hay **4 borradores**: 3 signos y 1 caso, excluidos de las salidas públicas. Incluyen 3 fichas de planificación sin redacción clínica. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
 Hay 42 signos con URL pública. ONSD fue revisado y publicado el
 2026-10-10, con envío por email a 12 suscriptores e imagen de Wikimedia Commons.
 Tiroides fue publicada el 2026-10-22 con imagen atribuida de Wikimedia Commons.
@@ -278,7 +278,7 @@ explícitamente adquisición dúplex, Doppler color y Doppler espectral.
 
 [¿Cómo sé si estoy mejorando en POCUS cardíaco?](conceptos/aprendizaje-pocus-cardiaco.qmd)
 es un concepto de técnica de nivel intermedio (capítulo 4, orden 10).
-Borrador para revisión clínica y editorial. Conecta ventanas cardíacas,
+Alcy aprobó la revisión clínica y editorial el 2026-12-20. Pendiente de publicación. Conecta ventanas cardíacas,
 función sistólica a ojo, cuantificación y líneas B. El siguiente signo
 de §6.2 sigue siendo colecistitis alitiásica.
 
@@ -326,8 +326,8 @@ Cada cifra, verificada contra PubMed antes de publicar. Cada signo, con su secci
 ### Conteo
 - Banco actual: **69 entidades** (22 conceptos, 45 signos y 2 casos)
 - Signos publicados: **42 de 45**; 3 signos en borrador; rastreo ganglionar publicado; arterial periférico publicado; carótidas publicada; actividad cardíaca fetal, presentación fetal y líquido amniótico publicados; coartación aórtica publicada; tiroides publicada; vaina del nervio óptico publicada; pancreatitis publicada
-- Conceptos esperando URL de Ghost: **0**
-- Conceptos en borrador: **1**; embarazo temprano no concluyente está publicado
+- Conceptos esperando URL de Ghost: **1**
+- Conceptos en borrador: **0**; embarazo temprano no concluyente está publicado
 - Oleada 1 completada: **8 de 8 signos**
 - Oleada 2 **escrita completa: 8 de 8 signos** (8 publicados, 0 esperando URL). La fila «colección/absceso, hernia complicada» se desdobló en dos: son dos significantes y dos decisiones distintas
 - Conceptos base pendientes de las oleadas 1–3: **0** — Doppler y «Cuantificación y sus límites» escritos y validados. **La Oleada 3 está completa**
