@@ -89,6 +89,11 @@ def preparar(entidad, bibliografia, ruta):
     if not cita.endswith(("?", "!")):
         cita += "."
     cita += f" {TITULO_SERIADO}. {anio};{f.volumen}:{folio}."
+    doi_articulo = entidad.get("doi_articulo")
+    if doi_articulo:
+        if not re.fullmatch(r"10\.5281/zenodo\.[0-9]+", doi_articulo):
+            raise ValueError("DOI de Zenodo inválido")
+        cita += " DOI " + doi_articulo
     campos = dict(titulo=tex(f.titulo), autor=tex(nombre), orcid=orcid, revision=nota, anio=anio,
                   vol=f.volumen, folio=folio, fecha=qmd.fecha_larga(f.dia.isoformat()),
                   revista=tex(TITULO_SERIADO), issn=ISSN_SERIADO, url=tex(f.url),

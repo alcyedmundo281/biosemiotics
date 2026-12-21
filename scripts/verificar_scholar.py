@@ -42,6 +42,7 @@ class Ficha:
     dia: date
     autores: list[str]
     autor_por_defecto: bool
+    doi_articulo: str = ""
 
     @classmethod
     def del_banco(cls, datos: dict[str, Any]) -> Ficha:
@@ -50,7 +51,7 @@ class Ficha:
         nombres = [AUTOR] if autor_por_defecto else nombres_bibtex(autores)
         dia = fecha_utc(datos["fecha_publicacion"])
         ficha = cls(datos["id"], datos["numero"], datos["titulo"], datos["url"],
-                    dia, nombres, autor_por_defecto)
+                    dia, nombres, autor_por_defecto, datos.get("doi_articulo", ""))
         partes = urlsplit(ficha.url)
         if (not ficha.url.startswith(DOMINIO_PUBLICO) or not partes.path.strip("/")
                 or partes.query or partes.fragment):
@@ -73,6 +74,7 @@ class Ficha:
             "citation_issn": [ISSN_SERIADO],
             "citation_volume": [str(self.volumen)],
             "citation_language": ["es"],
+            **({"citation_doi": [self.doi_articulo]} if self.doi_articulo else {}),
         }
 
     def bloque(self) -> str:
