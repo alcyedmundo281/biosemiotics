@@ -152,6 +152,7 @@ def renderizar(
             "pages": f"e{numero}",
             "issn": ISSN_SERIADO,
             "url": ficha["url"],
+            **({"doi": ficha["doi_articulo"]} if ficha.get("doi_articulo") else {}),
         }
         lineas = [f"@article{{biosemiotica{anio}e{numero},"]
         lineas.append(",\n".join(f"  {campo:<7} = {{{valor}}}" for campo, valor in campos.items()))

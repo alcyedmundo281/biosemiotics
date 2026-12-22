@@ -1,6 +1,7 @@
 ---
 estado: publicado
 numero: 2
+doi_articulo: "10.5281/zenodo.25469611"
 fecha_publicacion: "2026-07-17T23:35:51.000+00:00"
 fecha_revision: null
 ghost_id: 6a5ab6f68539bf00012ae967

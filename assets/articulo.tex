@@ -1,0 +1,60 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=25mm,bottom=24mm,headheight=16pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{Libertinus Serif}
+\setsansfont{Libertinus Sans}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage{graphicx,xcolor,fancyhdr,titlesec,needspace,microtype}
+\usepackage{xurl,hyperref}
+\definecolor{tinta}{HTML}{102E42}
+\definecolor{mar}{HTML}{006B70}
+\definecolor{gris}{HTML}{425D68}
+\hypersetup{colorlinks,urlcolor=mar,linkcolor=mar,pdftitle={@@titulo@@},
+ pdfauthor={@@autor@@},pdfsubject={@@revista@@ · @@anio@@ · @@folio@@},pdfkeywords={@@claves@@}}
+\urlstyle{same}
+\setlength\parindent{0pt}
+\setlength\parskip{5pt plus 1pt}
+\setcounter{secnumdepth}{0}
+\setlength\emergencystretch{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\color{mar}\large\bfseries biosemiotics\enspace{\normalfont\sffamily\footnotesize — atlas de POCUS para el médico de primer contacto}}
+\fancyhead[R]{\sffamily\small\color{gris}@@anio@@\quad Vol. @@vol@@\quad\textbf{@@folio@@}}
+\fancyfoot[L]{\sffamily\small\color{gris}\href{@@url@@}{Edición en línea}\quad · \quad Uso educativo\quad · \quad ISSN @@issn@@ (en línea)}
+\fancyfoot[R]{\sffamily\small\color{mar}@@folio@@\quad / \quad\thepage}
+\renewcommand{\headrulewidth}{0.6pt}
+\titleformat{\section}{\sffamily\bfseries\Large\color{mar}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{tinta}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{10pt}{2pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\raggedbottom
+\clubpenalty=10000 \widowpenalty=10000
+\begin{document}
+\color{tinta}
+{\sffamily\small\color{mar}@@tipo@@\quad / \quad @@fecha@@\par}
+{\raggedright\fontsize{24}{26}\selectfont\bfseries @@titulo@@\par}
+{\sffamily\bfseries @@autor@@\par}
+{\sffamily\small @@orcid@@@@revision@@\par}
+\vspace{3pt}
+\begin{minipage}[t]{.55\linewidth}\vspace{0pt}
+{\sffamily\bfseries\color{mar}RESUMEN\par}\vspace{4pt}
+@@resumen@@\par\medskip
+{\small\sffamily\color{gris}@@terminos@@\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{.405\linewidth}\vspace{0pt}
+\centering\includegraphics[width=\linewidth,height=45mm,keepaspectratio]{@@imagen@@}\par
+\raggedright\footnotesize\sffamily\color{gris}@@pie@@\par
+\end{minipage}
+\par\medskip{\color{mar}\hrule}\medskip
+\input{cuerpo.tex}
+\Needspace{13\baselineskip}
+{\small\sffamily\color{gris}
+\textbf{Cómo citar}\quad @@cita@@\par
+\url{@@url@@}\par
+Texto bajo \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. La imagen conserva su licencia.
+\href{https://www.biosemiotics.net/ia/}{Declaración de uso de IA}.\par}
+\Needspace{14\baselineskip}
+\section{Referencias bibliográficas}
+{\small\raggedright\setlength\parskip{7pt}
+@@referencias@@}
+\end{document}
