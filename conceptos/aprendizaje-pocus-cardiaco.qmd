@@ -1,6 +1,7 @@
 ---
 estado: publicado
 numero: 65
+doi_articulo: "10.5281/zenodo.25469095"
 volumen: 1
 fecha_publicacion: "2026-12-20T19:47:04.000Z"
 fecha_revision: 2026-12-20

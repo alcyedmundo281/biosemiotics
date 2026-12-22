@@ -26,6 +26,8 @@ class ArticuloTest(unittest.TestCase):
                     orden = articulo.preparar(e, self.bib, Path(tmp))
                 fuente = (Path(tmp) / "articulo.tex").read_text(encoding="utf8")
                 self.assertNotIn("@@", fuente)
+                if e["numero"] == 65:
+                    self.assertIn("DOI 10.5281/zenodo.25469095", fuente)
                 self.assertIn(articulo.tex(" ".join(e["abstract"].split())), fuente)
                 self.assertIn(articulo.tex(e["url"]), fuente)
                 self.assertIn("e" + str(e["numero"]), fuente)
