@@ -1780,6 +1780,102 @@
    "n_refs": 9
   },
   {
+   "id": "signo-colecistitis-alitiasica",
+   "tipo": "signo",
+   "titulo": "Colecistitis alitiásica en POCUS: ¿cuándo sospecharla sin ver cálculos?",
+   "estado": "revisado",
+   "fecha_revision": "2026-12-22",
+   "ghost_id": null,
+   "ghost_sha256": "59f8d05daef6ad195ee11968b55e46ca2aecc15f4d6c34d8314f9d79a85aa170",
+   "titulo_en": "Acute acalculous cholecystitis on point-of-care ultrasound: when to suspect it",
+   "version": "1.0",
+   "abstract": "En el adulto crítico con deterioro sin foco claro, una vesícula distendida con pared engrosada y líquido perivesicular puede orientar hacia colecistitis alitiásica. El ayuno y el edema sistémico producen imágenes similares. Explora el cuello en dos planos y documenta las limitaciones. Si la sospecha persiste, solicita evaluación urgente aunque el estudio inicial sea negativo.\n",
+   "sistema": "digestivo",
+   "organo": "vesicula",
+   "nivel": "intermedio",
+   "ventana": "subcostal-intercostal-derecha",
+   "pregunta_clinica": "¿Puede la vesícula explicar el deterioro de este adulto crítico aunque no vea cálculos?",
+   "significante": "Vesícula distendida con engrosamiento o estratificación de la pared y líquido adyacente, sin cálculos visibles en los segmentos explorados.",
+   "significado": "El conjunto puede reflejar inflamación vesicular asociada a estasis e hipoperfusión. El edema sistémico puede imitarlo.",
+   "umbral": "Una pared anterior mayor de 3 mm en una vesícula bien distendida apoya la sospecha en contexto. Ningún espesor aislado confirma el diagnóstico.",
+   "licencia": "CC-BY-4.0",
+   "fecha": "2026-12-22",
+   "actualizado": "2026-12-22",
+   "decision": "Si el paciente se deteriora y sospechas un foco vesicular, solicita valoración quirúrgica e imagen complementaria urgentes. Una ventana limitada deja la pregunta abierta.",
+   "sonda": [
+    "convexa"
+   ],
+   "escenario": [
+    "urgencias",
+    "hospitalizacion",
+    "uci"
+   ],
+   "descriptores": [
+    "colecistitis-alitiasica",
+    "vesicula",
+    "barro-biliar",
+    "pared-vesicular",
+    "pocus"
+   ],
+   "mesh": [
+    "Acalculous Cholecystitis",
+    "Gallbladder",
+    "Ultrasonography",
+    "Critical Illness"
+   ],
+   "falsos_positivos": [
+    "Distensión y barro por ayuno prolongado o nutrición parenteral.",
+    "Edema parietal por congestión venosa, hepatopatía o hipoalbuminemia.",
+    "Ascitis que rodea la vesícula y parece líquido inflamatorio localizado.",
+    "Medición oblicua o vesícula contraída que aparenta una pared gruesa."
+   ],
+   "se_basa_en": [
+    "ecogenicidad",
+    "tipos-de-sonda",
+    "artefacto-sombra-acustica",
+    "knobology-ganancia"
+   ],
+   "contrasta_con": [
+    "signo-colelitiasis",
+    "signo-colecistitis-aguda"
+   ],
+   "autores": [
+    {
+     "nombre": "Alcy Edmundo Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Universidad Central del Ecuador",
+     "credit": [
+      "conceptualizacion",
+      "redaccion",
+      "supervision"
+     ]
+    }
+   ],
+   "medios": [
+    {
+     "tipo": "imagen",
+     "destacada": true,
+     "id": "wikimedia:Ultrasound_of_gall_bladder_with_sludge.jpg",
+     "descripcion": "Ejemplo de contraste. Barro biliar en una vesícula con pared de grosor normal",
+     "credito": "Cerevisae",
+     "fuente": "Wikimedia Commons",
+     "fuente_url": "https://commons.wikimedia.org/wiki/File:Ultrasound_of_gall_bladder_with_sludge.jpg",
+     "licencia_img": "CC BY-SA 4.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "archivo_local": "assets/img/barro-biliar-pared-normal.jpg"
+    }
+   ],
+   "n_loops": 0,
+   "n_imagenes": 1,
+   "refs": [
+    "morgan2025aac",
+    "phipps2025aac",
+    "bonomo2024biliar",
+    "teefey1991"
+   ],
+   "n_refs": 4
+  },
+  {
    "id": "signo-coledocolitiasis",
    "tipo": "signo",
    "titulo": "Coledocolitiasis: cuando el signo es el conducto, no la piedra",
