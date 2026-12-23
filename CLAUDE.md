@@ -414,8 +414,8 @@ mantener idéntico. Si la skill y este manual difieren, gana este manual.
 Una misma sesión conserva los dos roles del ciclo, pero nunca los mezcla en un
 mismo paso ni en un mismo commit:
 
-- **Publicador:** opera Ghost y registra imagen, licencia, URL definitiva y
-  salidas editoriales.
+- **Publicador:** opera Ghost y registra imagen, licencia, URL definitiva,
+  DOI de versión y salidas editoriales.
 - **Proveedor:** valida la fuente, regenera índice, mapa y metadatos derivados.
 
 La separación es operativa, no personal: cada rol usa su propia rama y su PR
@@ -431,12 +431,12 @@ compilación y Git cuando la tarea solicitada sea publicar un artículo.
 El publicador puede usar la sesión autorizada de Ghost y, sobre una ficha `.qmd`
 **ya creada, revisada y validada durante la fase proveedora**, modificar `url`,
 `estado`, `ghost_id`, `numero`, `volumen` y `fecha_publicacion` para registrar
-la publicación real, además de `medios`;
+la publicación real, además de `medios` y, en el paso académico, `doi_articulo`;
 puede añadir el archivo licenciado a `assets/img/`, ejecutar
 `build.py`, verificar el libro con `libro.py` y entregar esos cambios en
 una rama/PR de publicación.
 
-No puede crear fichas, modificar el cuerpo editorial, `refs`, PMID, DOI o
+No puede crear fichas, modificar el cuerpo editorial, `refs`, PMID, DOI bibliográficos, DOI de la obra o
 Crossref, ni ejecutar `indice.py` o modificar `build/index.json`. Tampoco
 actualiza el mapa maestro ni purga la caché: esas acciones pertenecen al flujo
 separado del **proveedor del índice**.
@@ -549,7 +549,9 @@ python scripts/auditar_pegado_ghost.py \
    ramas/checkouts; el comando bloquea registros simultáneos del mismo checkout.
    Conserva la designación al retirar una ficha. Actualizar un post existente
    conserva sus campos y no pasa por este asignador de primeras publicaciones.
-   No cambies ningún otro campo salvo `medios`.
+   En este registro solo se admite además ajustar `medios`.
+   Completa la edición académica descrita abajo antes de congelar el padre.
+   Registra por separado únicamente el DOI de versión en `doi_articulo`.
 2. Ejecuta `build.py` y `libro.py`, y valida que `build/quarto/libro.tex` use exactamente el
    `archivo_local` subido a Ghost y compila LuaLaTeX si está disponible. La
    misma imagen debe poder entrar en el EPUB. **No ejecutes `indice.py` ni
@@ -570,6 +572,85 @@ verifica PMID/Crossref; la fase publicadora nunca toca esos campos. El rol
 publicador aporta lo que no existe antes de Ghost —URL e imagen finales— y el
 rol proveedor lo propaga después a los derivados.
 
+#### Edición académica por ficha nueva
+
+**Alcance.** Aplica este flujo a las próximas publicaciones, una ficha por vez.
+No migres el archivo histórico en bloque. Conserva e2, e17, e45 y e65 y el
+control e3 en observación durante las cuatro semanas desde el 22 de diciembre
+de 2026. Consulta Scholar en modo lectura. No edites esas fichas, sus PDF,
+depósitos ni metadatos, ni solicites nuevos rastreos de ellas. El informe
+del 18 de enero de 2027 no autoriza cambios posteriores. Evita `--piloto`.
+
+**Orden.** Ghost aporta la URL y fecha reales tras el envío inicial. Registra
+primero la designación con el paso 1. Después, el publicador completa A–D
+y los pasos a–g de abajo antes del traspaso al proveedor. Confirma el alcance
+autorizado para cada escritura externa, incluida la publicación definitiva
+en Zenodo y el despliegue en Pages. No repitas una autorización vigente.
+Si se interrumpe el proceso, anota ID, URL, versión y último paso comprobado
+y reanuda desde ahí. Nunca guardes credenciales en el repositorio o el PR.
+
+**A. Conciliar antes de depositar.** Sustituye `ID` por el identificador del
+banco y `N` por el número publicado, sin la letra e. Contrasta el QMD con
+Ghost, incluido el texto completo, resumen, decisiones, límites, referencias,
+autoría, imagen y licencias. Si difieren clínicamente, devuelve la ficha
+al proveedor para revisión antes de distribuirla. Genera una prueba con
+`python scripts/articulo.py --id ID` y revisa `build/articulos/eN-ID.pdf`.
+El generador exige una ficha publicada con autor explícito, texto
+CC BY 4.0 e imagen local acreditada. No anticipes número, URL ni fecha
+para adjuntar el PDF al correo inicial.
+
+**B. Zenodo y PDF definitivo.** Busca primero el título, autor, URL y DOI
+en registros y borradores. Reanuda el depósito existente si lo hay.
+Para un artículo nuevo sin DOI crea un borrador con acceso final público de tipo *Journal
+article* y [reserva el DOI](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/).
+Si ya tiene DOI externo, evita duplicarlo y revisa su compatibilidad con
+el generador, que admite DOI de Zenodo. Para una revisión de un PDF
+publicado usa *New version* en el mismo registro y conserva el historial.
+
+- Coteja título, autores y ORCID verificados, fecha original UTC de Ghost,
+  revista, ISSN 3144-7813, volumen, localizador eN, idioma español, resumen,
+  palabras clave, versión, URL canónica y licencia. Respeta las licencias
+  particulares de los medios. No reutilices el depósito del libro.
+- Copia el **DOI de la versión** sin prefijo URL en `doi_articulo` del QMD.
+  Distingue el DOI de concepto, `doi` y los DOI de `refs`. El registro
+  inicial de Ghost no escribe este campo. Ejecuta de nuevo
+  `python scripts/articulo.py --id ID`. Revisa todas las páginas, texto
+  extraíble, cita, DOI, créditos y bibliografía. Anota páginas y huella
+  con `Get-FileHash build/articulos/eN-ID.pdf -Algorithm SHA256`.
+- Sube solo el PDF definitivo y comprueba nombre, tamaño y suma de control
+  en el borrador (usa MD5 local si Zenodo muestra MD5). Publica con la
+  autorización correspondiente. Una reserva todavía no confirma el registro.
+
+**C. DataCite.** Zenodo registra el DOI al publicar el depósito. Generar
+un PDF o alojarlo en Pages por sí solo no lo registra. Abre
+`https://doi.org/DOI` y comprueba que resuelve a la versión pública correcta.
+Consulta `https://api.datacite.org/dois/DOI` sustituyendo DOI por el valor
+completo. Verifica `data.attributes.state` igual a `findable`, título,
+creadores, año y URL del registro. Si falta propagación, informa «pendiente»
+y vuelve a consultar sin reservar otro DOI. Si hay diferencias, concilia
+los metadatos antes de difundir el enlace. [Estados de DataCite](https://support.datacite.org/docs/doi-states).
+
+**D. GitHub Pages.** Genera primero los fragmentos del paso a con
+`python scripts/verificar_scholar.py generar --id ID --cotejar-publico`.
+Reserva la actualización de Ghost hasta verificar el despliegue. Prepara el despliegue desde la última `origin/gh-pages`
+con un índice Git temporal separado del checkout principal. Revisa el diff
+antes de subir sin forzar. Conserva `CNAME`, HTTPS, verificación de Google,
+`.nojekyll` y las demás fichas. Limita el cambio a los siguientes archivos.
+
+- `eN/eN.pdf`, copia byte por byte del archivo depositado. No recompiles
+  entre destinos ni agregues PDF al historial de `main`.
+- `eN/index.html`, una página por artículo con título, autores, fecha,
+  revista, ISSN, volumen, eN, DOI, resumen completo visible, licencia y
+  enlaces HTML a Ghost y al PDF. Usa como canónica la propia página
+  `https://atlas.biosemiotics.net/eN/`. Reutiliza el bloque de citas
+  generado en el paso a y añade solo aquí
+  `<meta name="citation_pdf_url" content="https://atlas.biosemiotics.net/eN/eN.pdf">`.
+  [Directrices de Scholar](https://scholar.google.com/intl/en/scholar/inclusion.html).
+- Agrega la ficha una sola vez a `index.html` y su URL a `sitemap.xml`.
+  Comprueba el despliegue sin sesión, HTTP 200, HTTPS, acceso de rastreadores,
+  enlace desde la portada, tipo `application/pdf` y SHA-256 del PDF descargado
+  igual al original. Si falla la entrega, corrige Pages antes de enlazarlo.
+
 #### Scholar, Atlas, Search Console y ORCID por ficha nueva
 
 Este flujo empieza después de publicar en Ghost y registrar la designación
@@ -585,13 +666,12 @@ explícita de Alcy antes de **cada** modificación en Ghost, cada solicitud
 en Search Console y la importación en ORCID. La lectura de HTML y la
 generación local solo preparan la revisión.
 
-a. **Post Header.** Ejecuta
-   `python scripts/verificar_scholar.py generar --id ID --cotejar-publico`.
+a. **Post Header.** Usa los fragmentos generados en D para esta versión.
    En **Post Settings → Code Injection → Post Header** pega el primer
    fragmento y guarda con **Update**. Conserva el contenido previo y añade
    o sustituye solo el bloque entre `<!-- citation:start -->` y
    `<!-- citation:end -->`. Si hay marcadores ambiguos, revisa el contenido
-   antes de editar. Las siete etiquetas son las siguientes.
+   antes de editar. Comprueba los siete campos básicos y el DOI cuando esté registrado.
 
    | Etiqueta | Valor |
    | --- | --- |
@@ -602,6 +682,15 @@ a. **Post Header.** Ejecuta
    | `citation_issn` | 3144-7813 |
    | `citation_volume` | Año UTC de publicación menos 2025 |
    | `citation_language` | es |
+   | `citation_doi` | `doi_articulo` de la versión publicada, si existe |
+
+   En Ghost Starter incluye al inicio un único enlace «Descargar artículo
+   en PDF» a la URL estable de Pages con eN y el número real de páginas.
+   En Post Footer enlaza la ficha académica «PDF académico y DOI · eN».
+   Conserva el pie de imagen y el código ajeno. Actualiza enlaces existentes
+   en su sitio mediante **Update** sin reenviar el boletín. Comprueba ambos
+   enlaces y la ausencia de DOI obsoletos en el HTML público. Mantén
+   `citation_pdf_url` en el dominio del PDF.
 
 b. **Autoría.** Comprueba las etiquetas de autor y el byline visible. Las etiquetas
    salen de `autores` en el orden del banco, en formato `Apellido, Nombre`.
@@ -618,7 +707,7 @@ c. **Atlas.** Inserta el segundo fragmento en el `<ol>` de la tarjeta HTML
    Guarda con **Update** tras la aprobación de ese cambio.
 d. **HTML público.** Ejecuta
    `python scripts/verificar_scholar.py verificar --id ID`. Comprueba el
-   único bloque y sus siete campos, el h1 frente a `citation_title` y el
+   único bloque y sus campos esperados, incluido el DOI si consta, el h1 frente a `citation_title` y el
    banco, el día UTC de `article:published_time`, el enlace único y ordenado
    en Atlas y la ausencia de `citation_*` en la portada y las páginas
    estáticas del sitemap. Verifica que Atlas siga accesible desde la portada.
@@ -628,7 +717,10 @@ d. **HTML público.** Ejecuta
 e. **Search Console.** En la propiedad `https://www.biosemiotics.net/`,
    inspecciona la URL canónica y solicita indexación después de que Alcy
    apruebe la solicitud. Si cambió Atlas, prepara también su solicitud y
-   espera aprobación. Usa la sesión de Google ya abierta. Si no hay sesión,
+   espera aprobación. En la propiedad `https://atlas.biosemiotics.net/`
+   inspecciona también la página eN y solicita su indexación autorizada.
+   Distingue solicitud aceptada, indexación en Google y aparición en Scholar.
+   Usa la sesión de Google ya abierta. Si no hay sesión,
    detente y avisa a Alcy. Hay un cupo diario (referencia operativa de unas
    diez solicitudes). Registra el resultado de cada solicitud. Google
    decide cuándo rastrea e indexa. [Guía de Google](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
@@ -639,10 +731,17 @@ f. **ORCID.** Genera un archivo de una sola entrada con
    `--id` para seleccionar solo su entrada.
    Comprueba la clave `biosemiotica2026e{n}` para 2026 (año UTC real para
    otros volúmenes), la raya U+2014 del nombre del seriado, ISSN, volumen,
-   localizador `e{n}` y URL. Presenta la entrada a Alcy y espera su
-   aprobación antes de importarla.
+   localizador `e{n}`, URL de Ghost y DOI de versión. Busca por título,
+   URL y DOI actual y anterior en ORCID. Con aprobación, importa el BibTeX
+   solo si falta la obra. Si existe y es editable, actualiza su cita y el
+   identificador DOI con relación Self y URL del resolver. Si la controla
+   otra fuente, informa la discrepancia y evita duplicados. Verifica el
+   resultado guardado y su visibilidad sin cambiar la privacidad.
    [Guía de ORCID](https://support.orcid.org/hc/en-us/articles/360006894794-Importing-works-from-a-BibTeX-file).
-g. **Informe.** Registra una línea por paso (a–g), con el resultado
+g. **Informe.** Adjunta URL y versión de Zenodo, DOI, estado DataCite,
+   enlaces de Pages y Ghost, páginas y SHA-256, commit del despliegue,
+   resultado de ORCID y Search Console por URL. Indica pendientes.
+   Registra una línea por paso (A–D y a–g), con el resultado
    observado, las aprobaciones pendientes y el aviso de autor por defecto
    cuando corresponda.
 
@@ -666,7 +765,7 @@ python -m mypy --strict --follow-imports=silent scripts/verificar_scholar.py scr
 Para que el buscador nunca quede mostrando «(sin publicar)» después de que el
 artículo ya está vivo, los dos PR se apilan:
 
-1. El PR padre del publicador contiene URL, `medios`, imagen y LuaLaTeX, pero
+1. El PR padre del publicador contiene URL, `medios`, `doi_articulo`, imagen y LuaLaTeX, pero
    no `build/index.json`; permanece en borrador.
 2. La misma sesión, ahora declarada en rol proveedor, crea una rama desde la
    rama del publicador, ejecuta

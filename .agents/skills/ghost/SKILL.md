@@ -146,13 +146,56 @@ introduzcas credenciales ni resuelvas 2FA.
    desde `main` antes de cada publicación nueva y conserva las designaciones
    incluso al retirar una ficha: no se reutilizan números.
    Al actualizar un post existente, conserva su designación; este comando es
-   solo para la primera publicación. Nada del cuerpo, `refs`, PMID ni DOI.
-3. `python scripts/build.py` y `python scripts/libro.py --salida build/libro.pdf --solo-publicados`.
+   solo para la primera publicación. El asignador conserva cuerpo, `refs`,
+   PMID y DOI. Registra después el DOI de artículo en el paso 3.
+3. Completa la edición académica de la sección siguiente antes de congelar el PR.
+4. `python scripts/build.py` y `python scripts/libro.py --salida build/libro.pdf --solo-publicados`.
    **No** ejecutes `indice.py` ni toques `build/index.json` en este rol.
-4. Abre el **PR padre en borrador** y luego cambia al rol proveedor para el PR
+5. Abre el **PR padre en borrador** y luego cambia al rol proveedor para el PR
    hijo de regeneración, según `CLAUDE.md` §2–3.
 
+### Edición académica de la ficha nueva
+
+Sigue «Edición académica por ficha nueva» y «Scholar, Atlas, Search Console
+y ORCID» de `CLAUDE.md`. Usa solo el ID publicado. Durante el experimento
+deja e2, e17, e45, e65 y e3 (control) en modo lectura, sin reindexar ni
+usar `--piloto`. Comprueba las autorizaciones externas y reanuda desde el
+último paso verificado si ya hay un depósito o despliegue.
+
+- [ ] Contrasta el QMD completo con Ghost. Genera la prueba mediante
+  `python scripts/articulo.py --id ID`. Devuelve discrepancias editoriales
+  al proveedor.
+- [ ] Busca duplicados en Zenodo. Coteja autoría, ORCID, revista, fecha,
+  eN, licencia y resumen. Reserva el DOI de versión en el borrador.
+  Para corregir un PDF publicado usa *New version* del mismo registro.
+- [ ] Escribe solo `doi_articulo` en el QMD para este paso. Regenera con
+  el mismo comando, revisa el PDF y registra páginas y SHA-256. Sube el
+  definitivo, coteja la huella y publica el depósito autorizado.
+- [ ] Verifica el destino en doi.org y los metadatos y estado `findable`
+  en DataCite. Si está pendiente, consérvalo como pendiente sin duplicar.
+- [ ] Genera los fragmentos de citas y Atlas con
+  `python scripts/verificar_scholar.py generar --id ID --cotejar-publico`.
+  Publica los mismos bytes en `gh-pages` junto con la página eN, su
+  enlace en portada y el sitemap. Comprueba HTTPS, HTTP 200, SHA-256,
+  resumen, `citation_doi` y `citation_pdf_url` en el Atlas académico.
+- [ ] En Ghost usa los fragmentos verificados.
+  Actualiza el bloque del encabezado, enlace PDF con páginas, enlace
+  académico del pie y lista «Todas las fichas» del Atlas. Evita duplicados
+  y usa **Update** sin otro correo. Verifica con
+  `python scripts/verificar_scholar.py verificar --id ID`.
+- [ ] Solicita la indexación autorizada de las URL de Ghost y Pages en
+  sus propiedades de Search Console. Comprueba Scholar por separado.
+- [ ] Genera `python scripts/bibtex_seriado.py --id ID --salida build/biosemiotica-ficha.bib`.
+  En ORCID busca antes de importar. Actualiza DOI, URL del DOI y BibTeX
+  en la obra existente o importa una sola entrada si falta. Verifica.
+- [ ] Retoma los pasos 4 y 5 de «Después de publicar». El proveedor
+  regenera el índice en el PR hijo una vez congelado el DOI del padre.
+
 ## Informe final
+
+Incluye versión, DOI, URL de Zenodo, resultado de DataCite, enlaces HTML y
+PDF de Pages, páginas, SHA-256, commit de despliegue, comprobaciones de
+Ghost, Search Console y ORCID y cualquier paso pendiente.
 
 `id`, título, URL pública, `ghost_id`, estado de Ghost (`Published and sent`),
 fecha/hora, **audiencia y número de destinatarios del email**, tags, excerpt,
