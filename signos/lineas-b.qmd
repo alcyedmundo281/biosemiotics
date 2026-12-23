@@ -1,39 +1,39 @@
 ---
 estado: publicado
 numero: 2
-doi_articulo: "10.5281/zenodo.25469611"
+doi_articulo: "10.5281/zenodo.25547024"
 fecha_publicacion: "2026-07-17T23:35:51.000+00:00"
 fecha_revision: null
 ghost_id: 6a5ab6f68539bf00012ae967
 id: signo-lineas-b
 tipo: signo
 titulo: "Líneas B en ultrasonido pulmonar: del artefacto a la decisión clínica"
-titulo_en: "B-lines (wet lung)"
+titulo_en: "B-lines in lung ultrasound: from artifact to clinical decision"
 url: "https://www.biosemiotics.net/lineas-b-ultrasonido-pulmonar/"
 doi: null
-version: "1.0"
+version: "2.0"
 
 abstract: >
-  Artefactos verticales hiperecoicos, en cola de cometa, que nacen en la línea
-  pleural, borran las líneas A y se mueven con la respiración. Indican
-  engrosamiento del intersticio por líquido. Difusas y bilaterales orientan a
-  edema cardiogénico y justifican diuresis; un perfil A seco la contraindica.
-  Falso positivo en fibrosis, neumonía, SDRA y contusión.
+  Las líneas B son artefactos verticales de origen pleural que pueden reflejar
+  pérdida parcial de aireación. Un patrón difuso y bilateral con pleura regular
+  apoya la hipótesis de edema cardiogénico si hay datos de congestión. También
+  aparecen en fibrosis, neumonía, SDRA y contusión. Ni el perfil A ni el B
+  bastan por sí solos para indicar o descartar el uso de diuréticos.
 
 sistema: respiratorio
 organo: pulmon
 nivel: principiante
 ventana: intercostal
 sonda: [lineal, sectorial, convexa]
-pregunta_clinica: "¿Este paciente con disnea está húmedo o seco?"
+pregunta_clinica: "En este paciente con disnea, ¿qué tan probable es el edema pulmonar cardiogénico?"
 escenario: [urgencias, consulta, hospitalizacion, uci]
 descriptores: [lineas-b, sindrome-intersticial, edema-pulmonar, disnea, cola-de-cometa]
 mesh: [Ultrasonography, Pulmonary Edema, Dyspnea, Lung]
 
-significante: "Artefactos verticales hiperecoicos, en cola de cometa, que nacen en la línea pleural, borran las líneas A y se mueven con la respiración."
-significado: "Engrosamiento del intersticio por líquido. Síndrome intersticial."
-decision: "Difusas y bilaterales → edema cardiogénico → diurético."
-umbral: "≥3 líneas B por espacio intercostal = espacio positivo."
+significante: "Artefactos verticales hiperecoicos que nacen en la línea pleural, alcanzan el fondo y borran las líneas A en su trayecto. Si hay deslizamiento, suelen acompañarlo."
+significado: "Las líneas B múltiples pueden reflejar pérdida parcial de aireación subpleural de diversas causas."
+decision: "Integra el patrón con la congestión clínica, la presión arterial y la perfusión. Ningún perfil pulmonar aislado indica ni contraindica el uso de diuréticos."
+umbral: "Tres o más líneas B en un espacio intercostal es un criterio tradicional de zona positiva. El recuento depende de la técnica y del protocolo."
 falsos_positivos: ["Fibrosis pulmonar", "Neumonía", "SDRA", "Contusión pulmonar"]
 se_basa_en: [artefacto-reverberacion, ecogenicidad, tipos-de-sonda]
 contrasta_con: [signo-perfil-a]
@@ -65,76 +65,198 @@ medios:
 
 refs: [lichtenstein2008, volpicelli2012, volpicelli2026, demi2023, gargani2023]
 fecha: 2026-07-14
-actualizado: 2026-07-14
+actualizado: 2026-12-22
 licencia: CC-BY-4.0
 ---
 
 ## La pregunta clínica
 
-Un paciente llega con disnea. Los signos vitales no son catastróficos. Auscultas
-y no estás seguro. ¿Está húmedo —el intersticio inundado de líquido— o está seco,
-y lo que oyes es broncoespasmo?
-
-De esa pregunta cuelga el tratamiento. Y el estetoscopio, con doscientos años
-encima, no la responde con fiabilidad.
+Un paciente llega con disnea. La auscultación es equívoca, la radiografía aún no está disponible y la pregunta parece binaria: **¿está húmedo o seco?**
 
 ## Por qué el examen físico no basta
 
-Los crepitantes son poco sensibles y poco específicos en el paciente con edema
-temprano. El paciente obeso, el que no colabora, el ruido de la sala: todo
-degrada la auscultación. Y el error tiene precio en las dos direcciones —diuretizar
-al seco lo deshidrata; no diuretizar al húmedo lo ahoga.
+Si la auscultación deja dudas, pregunta qué distribución de los hallazgos apoyaría el edema cardiogénico y qué datos obligarían a buscar otra causa.
+
+El ultrasonido pulmonar puede responder rápido, pero solo si evitamos una trampa: convertir una imagen llamativa en un diagnóstico automático. Las líneas B no son “edema” escrito en la pantalla. Son un signo de que el pulmón subpleural ha perdido parte de su aireación o ha aumentado su densidad. La causa todavía debe ser interpretada.
+
+> **Idea central:** una línea B es un signo. Un conjunto de líneas B forma un patrón. Solo el patrón, situado en un paciente concreto, puede cambiar una decisión.
+
+### La lectura biosemiótica
+
+El enfoque puede resumirse en cuatro preguntas:
+
+- **Significante**. ¿Qué veo? Artefactos verticales que nacen en la pleura y alcanzan el fondo de la imagen.
+- **Significado**. ¿A qué cambio pulmonar remiten? Aumento de densidad o pérdida parcial de aireación subpleural.
+- **Contexto**. ¿Cómo están distribuidos y qué acompaña al signo? Patrón focal o difuso, simétrico o parcheado, pleura regular o irregular, consolidaciones y derrame.
+- **Decisión**. ¿Qué cambia en este paciente? Aumenta o disminuye la probabilidad de una causa y orienta pruebas, tratamiento o seguimiento.
+
+La ecografía pulmonar no “fotografía” el parénquima aireado. Lee la interacción entre ultrasonido, pared torácica, pleura, aire y tejido. Por eso el artefacto no es ruido: **es el lenguaje de la interfaz aire-tejido**.
 
 ## Cómo se obtiene la ventana
 
-Sonda sobre un espacio intercostal, en la línea medioclavicular. Sirve cualquiera
-de las tres: lineal, sectorial o convexa.
+### Posición y recorrido
 
-Lo primero que buscas no es el signo: es **la línea pleural**, esa banda brillante
-que se desliza entre dos costillas. Si la encuentras, ya llegaste. Todo lo demás
-cuelga de ahí.
+Explora ambos hemitórax. En el paciente crítico puede hacerse en decúbito supino o semisentado. Si la situación lo permite, añade las regiones laterales y posteriores. Un barrido anterior aislado puede perder enfermedad dependiente o focal.
+
+Para una evaluación rápida de disnea puede emplearse un protocolo de 6 u 8 zonas. Para cuantificación o seguimiento, usa siempre el mismo protocolo, la misma posición y ajustes comparables.
+
+### Sonda
+
+- **Convexa:** buena visión global y útil para la mayoría de los adultos.
+- **Sectorial:** cabe bien entre las costillas y facilita integrar pulmón y corazón.
+- **Lineal:** ofrece gran detalle de la pleura, pero menor profundidad y un campo más estrecho.
+
+La cantidad visible de líneas B depende parcialmente del ancho del haz y de la huella de la sonda. No compares conteos obtenidos con técnicas muy diferentes como si fueran idénticos.
+
+### Ajustes prácticos
+
+- Coloca un foco único a la altura de la línea pleural.
+- Desactiva, si el equipo lo permite, la imagen armónica y el *spatial compound*, porque pueden modificar los artefactos.
+- Con sonda convexa, una profundidad cercana a 10–12 cm suele ser suficiente en un adulto promedio, aumenta si el hábito corporal lo exige.
+- Ajusta la ganancia para que el campo lejano sea visible sin saturar la imagen.
+- Mantén el haz lo más perpendicular posible a la pleura.
+- Identifica primero el **signo del murciélago**: dos sombras costales con la línea pleural entre ellas.
+
+Si no puedes demostrar con claridad la línea pleural, todavía no estás en condiciones de interpretar líneas B.
 
 ## El signo
 
-**Significante.** Artefactos verticales hiperecoicos, en cola de cometa, que nacen
-en la línea pleural, borran las líneas A y se mueven con la respiración.
+### Qué es una línea B
 
-**Significado.** Engrosamiento del intersticio por líquido. Síndrome intersticial.
+Una línea B típica reúne estas características:
 
-Tres o más por espacio intercostal hacen positivo ese espacio. La distribución
-importa tanto como el conteo: difusas y bilaterales apuntan a edema; focales, a un
-proceso local.
+1. Es **vertical e hiperecoica**.
+2. Se origina en la **línea pleural**.
+3. Alcanza el **fondo de la pantalla** sin desvanecerse de manera apreciable, siempre que la profundidad y la ganancia sean adecuadas.
+4. **Borra las líneas A** en su trayecto.
+5. Cuando existe deslizamiento pulmonar, suele moverse de forma sincrónica con la respiración.
+
+La base anatómica y física exacta de todos los artefactos verticales todavía no está completamente resuelta. Es más seguro describirlos como la expresión ultrasónica de una alteración subpleural que aumenta las interfaces entre aire y tejido o líquido, en lugar de atribuirlos siempre a un septo interlobulillar engrosado.
+
+### Lo que una línea B no dice
+
+Una línea B no identifica por sí sola:
+
+- la etiología;
+- el estado intravascular;
+- la presión de llenado cardíaco;
+- la necesidad de diurético;
+- la gravedad global del paciente.
+
+Las líneas B múltiples pueden reflejar pérdida de aireación regional. Una o dos líneas aisladas en una base también pueden observarse en personas sanas.
+
+### Del hallazgo aislado al patrón
+
+El criterio tradicional considera positiva una zona con **tres o más líneas B** en un espacio intercostal. Es una regla útil para aprender, pero el diagnóstico no debe descansar en una sola ventana.
+
+Describe al menos cinco dimensiones:
+
+1. **Cantidad:** aisladas, múltiples o confluentes.
+2. **Extensión:** número de zonas afectadas.
+3. **Distribución:** focal o difusa, unilateral o bilateral, homogénea o parcheada.
+4. **Pleura:** regular y deslizante o engrosada, irregular y fragmentada.
+5. **Hallazgos asociados:** consolidaciones subpleurales, broncogramas, derrame pleural y patrón cardíaco.
+
+Cuando las líneas confluyen y ocupan gran parte de la ventana se produce un patrón de “pulmón blanco”, que expresa pérdida más intensa de aireación. La progresión desde líneas separadas hasta confluentes es más útil para seguimiento cuando se aplica una técnica constante.
+
+### Patrones que orientan la causa
+
+- **Difuso cardiogénico**. Líneas B múltiples, bilaterales y relativamente homogéneas, pleura habitualmente regular, posible derrame, datos cardíacos de congestión. Edema pulmonar hidrostático.
+- **Inflamatorio/SDRA**. Distribución heterogénea, áreas respetadas, pleura irregular, pequeñas consolidaciones subpleurales. Lesión pulmonar inflamatoria o no cardiogénica.
+- **Focal**. Líneas B limitadas a una región, pleura localmente anormal o consolidación adyacente. Neumonía, atelectasia periférica, contusión u otro proceso local.
+- **Intersticial crónico**. Predominio basal o posterior, distribución no homogénea, pleura engrosada o irregular. Enfermedad pulmonar intersticial/fibrosis.
+- **Aislado**. Una o dos líneas en una ventana, especialmente dependiente, sin otros hallazgos. Puede ser una variante sin significado patológico.
+
+Estas asociaciones cambian probabilidades. No sustituyen el diagnóstico diferencial. La misma imagen puede tener significados distintos en una persona con insuficiencia cardíaca conocida, en otra con fiebre y tos o en un paciente recién traumatizado.
 
 ## La bifurcación
 
-**Líneas B difusas y bilaterales** → edema cardiogénico → diurético.
+### Perfil B frente a perfil A
 
-**Perfil A seco** → NO diuretizar. Busca otra causa: broncoespasmo, EPOC, TEP.
+Un perfil B con deslizamiento pulmonar y líneas B múltiples, anteriores y bilaterales apoya la hipótesis de edema cardiogénico si la pleura es regular y hay datos clínicos de congestión.
 
-Treinta segundos de ecografía cierran una duda que la clínica dejaba abierta.
+El **perfil A** muestra líneas horizontales repetidas bajo una línea pleural con deslizamiento. En un paciente con disnea aguda, un patrón A anterior bilateral hace menos probable un edema pulmonar cardiogénico significativo y obliga a buscar otras causas, como enfermedad obstructiva o tromboembolia pulmonar.
+
+Sin embargo, “perfil A” no equivale automáticamente a “paciente seco”. Describe aireación en las regiones examinadas, no el volumen circulante total. Tampoco excluye una lesión focal posterior ni toda forma temprana de congestión.
+
+**Ni el perfil B por sí solo indica diuresis ni el perfil A la contraindica.** Antes de decidir si usar diuréticos, valora la congestión, la presión arterial, la perfusión y otras causas de disnea. Si el patrón es atípico o contradice la clínica, revisa las ventanas y amplía el diagnóstico diferencial.
+
+### Un algoritmo de interpretación a pie de cama
+
+1. **Formula la pregunta.** ¿Buscas la causa de disnea, cuantificas pérdida de aireación o monitorizas descongestión?
+2. **Confirma la ventana.** Identifica costillas, línea pleural y deslizamiento.
+3. **Verifica el signo.** Diferencia líneas B de artefactos cortos, inmóviles o nacidos en tejido subcutáneo.
+4. **Explora bilateralmente.** No concluyas desde un solo espacio intercostal.
+5. **Caracteriza el patrón.** Cantidad, zonas, simetría, homogeneidad, pleura, consolidaciones y derrame.
+6. **Integra el contexto.** Historia, presión arterial, perfusión, examen, electrocardiograma, biomarcadores y ecografía cardíaca cuando estén indicados.
+7. **Decide y reevalúa.** Si se inicia tratamiento, el cambio seriado de las líneas B puede apoyar la evaluación de respuesta, usando la misma técnica.
 
 ## Dónde NO confiar
 
-Las líneas B dicen "hay líquido en el intersticio". **No dicen por qué.**
+### Fibrosis pulmonar
 
-- **Fibrosis pulmonar** — líneas B crónicas, con pleura irregular. No las diuretices.
-- **Neumonía** — líneas B focales alrededor de la consolidación.
-- **SDRA** — distribución parcheada, con áreas respetadas.
-- **Contusión pulmonar** — en el trauma.
-- **Ventana mala** — poca ganancia o profundidad excesiva simulan un pulmón seco.
+Puede producir numerosas líneas B, a menudo con pleura irregular y predominio basal o posterior. El patrón crónico no desaparecerá con diuresis.
 
-Si el patrón no calza con la clínica, **la clínica manda.** El signo es una entrada
-de información, no un veredicto.
+### Neumonía
+
+Las líneas B suelen ser focales o asimétricas, asociadas a irregularidad pleural o consolidación subpleural. La fiebre, los síntomas infecciosos y los broncogramas cambian el significado del signo.
+
+### SDRA
+
+Puede generar líneas B difusas, pero habitualmente heterogéneas, con áreas respetadas, pleura anormal y consolidaciones. El ultrasonido pulmonar por sí solo no establece el origen cardiogénico o no cardiogénico del edema.
+
+### Contusión pulmonar
+
+En trauma, un patrón focal de líneas B cerca de la zona de impacto puede representar lesión del parénquima y no sobrecarga hidrostática.
+
+### Regiones dependientes
+
+Una o dos líneas B aisladas en bases pulmonares pueden observarse sin enfermedad clínicamente relevante. La cantidad y la distribución importan más que la mera presencia.
+
+### Errores técnicos frecuentes
+
+- **Profundidad excesiva:** una línea verdadera puede parecer que se atenúa antes del fondo.
+- **Ganancia insuficiente:** oculta artefactos verticales y simula un pulmón más aireado.
+- **Ganancia excesiva:** satura el campo y dificulta separar líneas discretas.
+- **Imagen compuesta o armónicos activados:** modifican el aspecto y el conteo.
+- **Haz oblicuo:** degrada la pleura y la reproducibilidad.
+- **Confundir E-lines:** nacen en tejido subcutáneo, por ejemplo en enfisema subcutáneo, no en la línea pleural.
+- **Confundir artefactos cortos:** las llamadas líneas Z no alcanzan el fondo ni borran las líneas A.
+- **Usar una imagen fija:** el clip respiratorio permite confirmar el origen y la dinámica del artefacto.
+
+### Cómo documentarlo
+
+Un informe útil no dice solamente “líneas B positivas”. Debe registrar técnica, distribución y contexto.
+
+> Ultrasonido pulmonar: protocolo de 8 zonas, paciente semisentado, sonda convexa. Deslizamiento pulmonar presente bilateralmente. Líneas B múltiples (≥3 por ventana) en 3/4 zonas de cada hemitórax, de distribución relativamente homogénea, con pleura regular. Pequeño derrame pleural bilateral. Sin consolidaciones subpleurales.
+
+> Impresión: patrón intersticial difuso bilateral compatible con congestión pulmonar en el contexto clínico. Correlacionar con evaluación cardíaca y hemodinámica.
+
+Si el objetivo es seguimiento, añade el número de zonas positivas o el puntaje empleado y conserva el mismo protocolo en estudios posteriores.
 
 ## Practica esto
 
-Esta semana escanea cinco tórax sanos. No busques patología: busca **la línea
-pleural**. Solo eso. Cuando la encuentres sin pensar, las líneas B se te van a
-aparecer solas.
+Antes de buscar enfermedad, aprende el pulmón normal:
 
-Sube tu loop al hilo del mes y te digo qué corregir.
+1. Escanea cinco personas sin síntomas respiratorios.
+2. Identifica el signo del murciélago, la línea pleural, el deslizamiento y las líneas A.
+3. Repite con sonda convexa y lineal para observar cómo cambia el artefacto.
+4. Guarda clips, no solo imágenes fijas.
+5. En pacientes con líneas B, describe el patrón antes de conocer el diagnóstico final y compáralo después.
+
+La competencia no consiste en “ver rayas”. Consiste en reconocer qué parte de la imagen proviene de la física, qué parte del pulmón y qué parte de nuestra interpretación.
+
+### Puntos para llevar
+
+- Las líneas B son artefactos verticales originados en la pleura y asociados con pérdida parcial de aireación o aumento de densidad subpleural.
+- Tres o más por espacio intercostal es un umbral tradicional de zona positiva, no un diagnóstico etiológico.
+- La distribución, la pleura y los hallazgos asociados separan un signo de un patrón clínicamente útil.
+- Un patrón múltiple, difuso y bilateral con pleura regular apoya edema cardiogénico cuando el contexto concuerda.
+- Fibrosis, neumonía, SDRA y contusión también producen líneas B.
+- El perfil A describe aireación en las zonas examinadas. Por sí solo, no demuestra euvolemia.
+- El cambio seriado, obtenido con técnica constante, suele ser más informativo que un conteo aislado.
+- Interpreta siempre las líneas B junto con la historia clínica y la exploración.
 
 ## Discusión abierta
 
-¿Cuál es tu umbral de líneas B por espacio para actuar? ¿En qué paciente NO le
-creíste al signo, y tuviste razón?
+¿En qué paciente cambió tu interpretación de las líneas B al explorar las regiones posteriores o integrar los hallazgos cardíacos? ¿Cómo documentaste la respuesta al tratamiento?
