@@ -4,35 +4,187 @@ fecha_revision: null
 ghost_id: null
 id: signo-colecistitis-alitiasica
 tipo: signo
-titulo: Colecistitis alitiásica en POCUS
+titulo: "Colecistitis alitiásica en POCUS: ¿cuándo sospecharla sin ver cálculos?"
+titulo_en: "Acute acalculous cholecystitis on point-of-care ultrasound: when to suspect it"
 url: ''
-organo: vesicula
-ventana: null
-sonda: []
-nivel: intermedio
-significante: null
-significado: null
-decision: null
-umbral: ''
-se_basa_en:
-- ecogenicidad
-- tipos-de-sonda
-contrasta_con: []
-falsos_positivos: []
-medios: []
-refs: []
+doi: null
+version: "1.0"
+abstract: >
+  En el adulto crítico con deterioro sin foco claro, una vesícula distendida
+  con pared engrosada y líquido perivesicular puede orientar hacia colecistitis
+  alitiásica. El ayuno y el edema sistémico producen imágenes similares.
+  Explora el cuello en dos planos y documenta las limitaciones. Si la sospecha
+  persiste, solicita evaluación urgente aunque el estudio inicial sea negativo.
+
 sistema: digestivo
-relacionado_con:
-- signo-colecistitis-aguda
-- signo-colelitiasis
-abstract: ''
-tags:
-- planificacion-editorial
-- extensiones
+organo: vesicula
+nivel: intermedio
+ventana: subcostal-intercostal-derecha
+sonda: [convexa]
+pregunta_clinica: "¿Puede la vesícula explicar el deterioro de este adulto crítico aunque no vea cálculos?"
+escenario: [urgencias, hospitalizacion, uci]
+descriptores: [colecistitis-alitiasica, vesicula, barro-biliar, pared-vesicular, pocus]
+mesh: ["Acalculous Cholecystitis", Gallbladder, Ultrasonography, Critical Illness]
+
+significante: "Vesícula distendida con engrosamiento o estratificación de la pared y líquido adyacente, sin cálculos visibles en los segmentos explorados."
+significado: "El conjunto puede reflejar inflamación vesicular asociada a estasis e hipoperfusión. El edema sistémico puede imitarlo."
+decision: "Si el paciente se deteriora y sospechas un foco vesicular, solicita valoración quirúrgica e imagen complementaria urgentes. Una ventana limitada deja la pregunta abierta."
+umbral: "Una pared anterior mayor de 3 mm en una vesícula bien distendida apoya la sospecha en contexto. Ningún espesor aislado confirma el diagnóstico."
+se_basa_en: [ecogenicidad, tipos-de-sonda, artefacto-sombra-acustica, knobology-ganancia]
+contrasta_con: [signo-colelitiasis, signo-colecistitis-aguda]
+relacionado_con: [signo-coledocolitiasis]
+falsos_positivos:
+  - "Distensión y barro por ayuno prolongado o nutrición parenteral."
+  - "Edema parietal por congestión venosa, hepatopatía o hipoalbuminemia."
+  - "Ascitis que rodea la vesícula y parece líquido inflamatorio localizado."
+  - "Medición oblicua o vesícula contraída que aparenta una pared gruesa."
+
+autores:
+  - nombre: "Alcy Edmundo Torres Guerrero"
+    orcid: "0000-0002-9742-375X"
+    afiliacion: "Universidad Central del Ecuador"
+    credit: [conceptualizacion, redaccion, supervision]
+
+medios:
+  - tipo: imagen
+    destacada: true
+    id: "wikimedia:Ultrasound_of_gall_bladder_with_sludge.jpg"
+    descripcion: "Ejemplo de contraste. Barro biliar en una vesícula con pared de grosor normal"
+    credito: "Cerevisae"
+    fuente: "Wikimedia Commons"
+    fuente_url: "https://commons.wikimedia.org/wiki/File:Ultrasound_of_gall_bladder_with_sludge.jpg"
+    licencia_img: "CC BY-SA 4.0"
+    licencia_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    archivo_local: "assets/img/barro-biliar-pared-normal.jpg"
+
+refs: [morgan2025aac, phipps2025aac, bonomo2024biliar, teefey1991]
+fecha: 2026-12-22
+actualizado: 2026-12-22
+licencia: CC-BY-4.0
 ---
 
-**Ficha de planificación editorial.** No contiene una redacción clínica revisada.
+## La pregunta clínica
 
-Unidad separada de pólipos vesiculares: desarrollar la pregunta de colecistitis alitiásica, sus límites y relación con las fichas biliares existentes.
+Un adulto lleva varios días en cuidados intensivos después de una cirugía mayor.
+Está sedado, aparece fiebre y aumenta el soporte vasopresor. Al explorar el
+hipocondrio derecho encuentras una vesícula grande con ecos en su interior.
+No ves cálculos. ¿Qué dato te haría llamar a cirugía mientras sigues buscando
+el foco?
 
-No se han asignado referencias, umbrales, hallazgos, conductas ni datos de pacientes.
+Empieza por separar dos preguntas. ¿Lograste ver la vesícula completa?
+Y, en las zonas que viste, ¿hay signos de lesión de la pared que el estado
+general del paciente no explique bien?
+
+## Por qué el examen físico no basta
+
+La sedación y la analgesia dificultan localizar el dolor. Si el paciente
+no puede señalar dónde le duele, registra el Murphy ecográfico como
+**no valorable**. La ausencia de una reacción a la presión aporta poco en
+esas condiciones.
+
+La vesícula puede inflamarse sin un cálculo que obstruya el cuello. En la
+enfermedad crítica, la perfusión insuficiente puede lesionar la pared y la
+estasis favorece que la bilis se espese. El problema al interpretar la imagen
+es que muchos pacientes en ayuno también tienen bilis espesa y una vesícula
+grande sin inflamación aguda [morgan2025aac].
+
+## Cómo se obtiene la ventana
+
+1. Usa una sonda convexa y el ajuste abdominal. Empieza en decúbito supino,
+   bajo el reborde costal derecho. Usa el hígado como ventana. Si las costillas
+   ocultan el cuello, prueba un espacio intercostal derecho.
+2. Ajusta la profundidad hasta incluir la pared posterior y el tejido vecino.
+   Coloca el foco a la altura de la vesícula. Baja la ganancia si aparecen
+   ecos difusos también dentro de los vasos.
+3. Obtén el eje largo y barre de un borde al otro. Gira la sonda para obtener
+   el eje corto y recorre fondo, cuerpo y cuello. Guarda un clip de cada
+   recorrido. Un fondo despejado permite describir el fondo. El cuello puede
+   seguir oculto.
+4. En una vesícula distendida, amplía la pared anterior junto al hígado.
+   Mide perpendicularmente desde la interfaz hepática hasta la luz. Repite
+   en otro plano si el haz la cruza en diagonal.
+5. Si el estado del paciente lo permite, gira al paciente hacia su lado
+   izquierdo. Observa si el contenido se redistribuye y busca una sombra
+   posterior detrás de cualquier foco brillante. Evita movilizar a un
+   paciente inestable solo para completar la maniobra.
+
+## El signo
+
+**Contenido.** En la imagen de esta ficha, la flecha señala barro biliar y
+los calibradores muestran una pared de 0,23 cm, equivalente a 2,3 mm. Es
+un ejemplo de contraste. El barro suele acumularse en la porción dependiente
+y carecer de sombra acústica limpia. Un foco brillante que proyecta sombra
+obliga a reconsiderar una litiasis, incluso si permanece fijo en el cuello.
+
+**Pared.** Una pared anterior de más de 3 mm en una vesícula bien distendida
+merece atención [phipps2025aac]. Comprueba si está estratificada y si conserva un contorno
+continuo. Revisa si el engrosamiento persiste al corregir el ángulo del haz.
+
+**Entorno.** Sigue el líquido que bordea la vesícula. ¿Queda localizado junto
+a la pared o se continúa con ascitis alrededor del hígado? La combinación de
+cambios parietales, distensión y líquido localizado pesa más si coincide con
+un deterioro clínico y aparece respecto de una exploración previa comparable.
+
+## La bifurcación
+
+**Si predomina el barro con pared fina**, documenta el hallazgo y continúa
+la búsqueda del foco. El barro aislado no justifica un drenaje vesicular.
+Si el deterioro persiste, mantén la vesícula entre las causas posibles.
+
+**Si hay cambios de la pared y del entorno con deterioro sin explicación**,
+comunica la sospecha de foco vesicular al equipo tratante y a cirugía de
+forma urgente. En un paciente inestable, coordina la reanimación, el manejo
+de la sepsis y la valoración para control del foco en paralelo. La elección
+entre cirugía y drenaje requiere valorar el riesgo, las complicaciones y los
+recursos disponibles con el equipo especialista.
+
+**Si la ventana es incompleta o el POCUS parece normal y la sospecha sigue
+alta**, solicita ecografía diagnóstica urgente. En adultos no embarazados
+con ecografía equívoca y sospecha persistente, la guía IDSA de 2024 sugiere
+tomografía abdominal, preferentemente con contraste intravenoso si procede
+y el traslado es seguro. La recomendación se refiere a colecistitis aguda
+en general y la certeza de la evidencia es muy baja. La tomografía también
+puede mostrar complicaciones u otro foco. Si ambos estudios son equívocos,
+discute con radiología si una resonancia con colangiografía o una
+gammagrafía hepatobiliar cambiaría la conducta [bonomo2024biliar].
+
+## Dónde NO confiar
+
+- **Cuello oculto por gas.** Informa qué segmento quedó sin evaluar. Un
+  cálculo impactado puede quedar fuera del barrido.
+- **Edema generalizado.** La congestión venosa, la hepatopatía y la
+  hipoalbuminemia pueden engrosar la pared. Incluso las capas alternantes
+  de la pared aparecen en causas extravesiculares [teefey1991].
+- **Ayuno prolongado o nutrición parenteral.** La distensión y el barro
+  son frecuentes. Busca cambios de la pared, del entorno y de la clínica.
+- **Estudio temprano.** La revisión de Phipps y colaboradores encontró
+  resultados muy variables entre los estudios de ecografía. Evita asignar
+  una probabilidad fija a un POCUS negativo. Repetir el barrido puede
+  documentar evolución mientras se organiza el estudio definitivo [phipps2025aac].
+- **Posible complicación.** Una membrana desprendida en la luz, gas en la
+  pared o una discontinuidad focal con colección adyacente exigen evaluación
+  urgente. Esperar un nuevo control puede retrasar el tratamiento.
+
+## Practica esto
+
+Revisa la imagen de portada y cubre con la mano las anotaciones del segundo
+panel. Describe primero el contenido y luego la pared. Destapa la medición
+y explica por qué esos dos datos dejan abierta la causa de una fiebre.
+
+En tu próxima exploración supervisada, guarda dos barridos y pide a otro
+lector que identifique el cuello. Si no coinciden, repitan la adquisición y
+anoten qué ventana permitió verlo mejor.
+
+Un informe útil para una exploración limitada podría decir lo siguiente.
+
+> Vesícula distendida con barro dependiente. Pared anterior fina en el cuerpo.
+> Cuello oculto por gas. Sin cálculos visibles en los segmentos evaluados.
+> Murphy no valorable por sedación. Estudio incompleto para excluir litiasis
+> del cuello o inflamación temprana. Se solicita ecografía diagnóstica urgente
+> por persistencia del deterioro.
+
+## Discusión abierta
+
+En un paciente con ascitis, fiebre y barro biliar, ¿qué cambio respecto al
+estudio de ayer te haría priorizar la vesícula como foco? ¿Qué parte del
+barrido guardarías para que el equipo de guardia pueda comprobarlo?
