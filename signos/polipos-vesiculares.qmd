@@ -1,37 +1,118 @@
 ---
-estado: borrador
-fecha_revision: null
+estado: revisado
+fecha_revision: 2026-12-25
 ghost_id: null
 id: signo-polipos-vesiculares
 tipo: signo
-titulo: Pólipos vesiculares en POCUS
-url: ''
-organo: vesicula
-ventana: null
-sonda: []
-nivel: intermedio
-significante: null
-significado: null
-decision: null
-umbral: ''
-se_basa_en:
-- ecogenicidad
-- tipos-de-sonda
-contrasta_con: []
-falsos_positivos: []
-medios: []
-refs: []
+titulo: "Pólipos vesiculares en POCUS: ¿qué cambia al girar al paciente?"
+titulo_en: "Gallbladder polyps on point-of-care ultrasound: what changes with patient position?"
+url: ""
+abstract: >
+  Una imagen que sobresale de la pared vesicular, permanece fija al cambiar
+  de posición y carece de sombra acústica sugiere una lesión polipoide.
+  El barro espeso puede imitarla. Documenta la inserción en dos planos y
+  solicita ecografía diagnóstica para confirmar el hallazgo y medirlo antes
+  de decidir si requiere seguimiento.
 sistema: digestivo
-relacionado_con:
-- signo-colelitiasis
-abstract: ''
-tags:
-- planificacion-editorial
-- extensiones
+organo: vesicula
+ventana: subcostal-intercostal-derecha
+sonda: [convexa]
+nivel: intermedio
+pregunta_clinica: "¿La imagen nace de la pared o es contenido de la vesícula?"
+escenario: [consulta, urgencias]
+descriptores: [polipos-vesiculares, vesicula, barro-biliar, pocus]
+mesh: [Gallbladder, Polyps, Ultrasonography]
+significante: "Proyección hacia la luz que conserva su inserción al girar al paciente, sin sombra acústica posterior."
+significado: "Posible lesión polipoide de la pared vesicular. El barro adherido puede producir la misma imagen."
+decision: "Documenta la base y solicita ecografía diagnóstica para confirmar y caracterizar la lesión antes de indicar vigilancia."
+umbral: ""
+se_basa_en: [ecogenicidad, tipos-de-sonda, artefacto-sombra-acustica]
+contrasta_con: [signo-colelitiasis]
+relacionado_con: [signo-colecistitis-alitiasica]
+falsos_positivos:
+  - "Barro biliar compacto que permanece adherido a la pared."
+  - "Pliegue de la pared visto en un corte oblicuo."
+  - "Adenomiomatosis focal con artefacto en cola de cometa."
+autores:
+  - nombre: "Alcy Edmundo Torres Guerrero"
+    orcid: "0000-0002-9742-375X"
+    afiliacion: "Universidad Central del Ecuador"
+    credit: [conceptualizacion, redaccion, supervision]
+fecha: 2026-12-25
+actualizado: 2026-12-25
+licencia: CC-BY-4.0
+medios: []
+refs: [foley2022polipos, desio2023siumb]
 ---
 
-**Ficha de planificación editorial.** No contiene una redacción clínica revisada.
+## La pregunta clínica
 
-Unidad separada de colecistitis alitiásica: definir la descripción del hallazgo y los límites de la evaluación, con referencias antes de proponer criterios o seguimiento.
+Durante un barrido por dolor en el hipocondrio derecho encuentras una
+prominencia brillante en el fondo vesicular. Al girar al paciente, la
+prominencia sigue en pantalla. ¿Sigue unida al mismo punto de la pared?
 
-No se han asignado referencias, umbrales, hallazgos, conductas ni datos de pacientes.
+## Por qué el examen físico no basta
+
+La palpación puede reproducir el dolor, pero no distingue una lesión de
+la pared de un depósito de bilis espesa. Los pólipos por sí solos rara vez
+explican el dolor. Mantén abierta la búsqueda de su causa.
+
+## Cómo se obtiene la ventana
+
+Con la sonda convexa bajo el reborde costal derecho, usa el hígado como
+ventana. Si las costillas ocultan el fondo, prueba un espacio intercostal.
+Recorre la vesícula desde el cuello hasta el fondo. Centra la prominencia
+y gira la sonda para ver dónde se une a la pared en el plano perpendicular.
+
+Guarda un clip en decúbito supino. Si el paciente lo tolera, gíralo sobre
+el lado izquierdo. Espera a que el contenido se redistribuya y vuelve a
+buscar el mismo segmento. Compara la base de la imagen con una referencia
+anatómica cercana, como el cuello. La propia vesícula también se desplaza.
+
+## El signo
+
+Una proyección que sobresale hacia la luz, conserva su punto de inserción
+y deja pasar el sonido sin sombra posterior sugiere una lesión polipoide.
+Describe si la base es ancha o si se distingue un pedículo. La apariencia
+ecográfica por sí sola no establece el tipo histológico.
+
+## La bifurcación
+
+- **Se desplaza hacia la zona declive.** Piensa en contenido libre. Una
+  sombra posterior nítida orienta hacia un cálculo. Si el material cambia
+  de forma y se deposita en una capa, considera barro biliar.
+- **Permanece fija y sin sombra.** Registra la localización y la base.
+  Solicita ecografía diagnóstica para confirmar la lesión, medir su diámetro
+  máximo y evaluar la pared adyacente. Con esos datos y los factores de
+  riesgo del paciente se decide si corresponde vigilancia o derivación.
+- **Ves una masa irregular que interrumpe la pared.** Solicita evaluación
+  especializada prioritaria. El seguimiento rutinario de un pólipo incidental
+  no es adecuado para ese hallazgo.
+
+## Dónde NO confiar
+
+El barro compacto puede permanecer inmóvil. Una señal vascular interna
+reproducible al Doppler color favorece tejido, pero la ausencia de señal
+no demuestra que sea barro. Si aparece una cola de cometa detrás de la
+prominencia, considera un pseudopólipo, como en la adenomiomatosis focal.
+
+Un pliegue cortado de través puede parecer redondo. Sigue su contorno
+durante el barrido. Si la vesícula está contraída y no logras separar
+las paredes, informa la limitación y evita asignar un intervalo de control
+a partir de una medida incierta.
+
+## Practica esto
+
+Revisa los dos clips sin mirar las etiquetas de posición. Señala la base
+en cada uno. ¿Puedes demostrar que se trata del mismo segmento? Si solo
+guardaste un plano, ensaya una descripción que haga visible esa duda.
+
+> Prominencia ecogénica en el fondo vesicular sin sombra posterior.
+> No se pudo comprobar la movilidad ni definir la base en el plano
+> transversal. Hallazgo indeterminado. Se solicita ecografía diagnóstica.
+
+## Discusión abierta
+
+La prominencia permanece fija, pero al girar al paciente parte de su
+contorno se aplana. ¿Qué guardarías para que quien reciba el estudio
+pueda distinguir una lesión mural de barro adherido?

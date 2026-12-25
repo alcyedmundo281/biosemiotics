@@ -4184,6 +4184,76 @@
    "n_refs": 3
   },
   {
+   "id": "signo-polipos-vesiculares",
+   "tipo": "signo",
+   "titulo": "Pólipos vesiculares en POCUS: ¿qué cambia al girar al paciente?",
+   "estado": "revisado",
+   "fecha_revision": "2026-12-25",
+   "ghost_id": null,
+   "ghost_sha256": "ff993a3325f1bdf63bbaba84ebcb11e7f73420b85c13607a521e46330f07401d",
+   "titulo_en": "Gallbladder polyps on point-of-care ultrasound: what changes with patient position?",
+   "abstract": "Una imagen que sobresale de la pared vesicular, permanece fija al cambiar de posición y carece de sombra acústica sugiere una lesión polipoide. El barro espeso puede imitarla. Documenta la inserción en dos planos y solicita ecografía diagnóstica para confirmar el hallazgo y medirlo antes de decidir si requiere seguimiento.\n",
+   "sistema": "digestivo",
+   "organo": "vesicula",
+   "nivel": "intermedio",
+   "ventana": "subcostal-intercostal-derecha",
+   "pregunta_clinica": "¿La imagen nace de la pared o es contenido de la vesícula?",
+   "significante": "Proyección hacia la luz que conserva su inserción al girar al paciente, sin sombra acústica posterior.",
+   "significado": "Posible lesión polipoide de la pared vesicular. El barro adherido puede producir la misma imagen.",
+   "licencia": "CC-BY-4.0",
+   "fecha": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "decision": "Documenta la base y solicita ecografía diagnóstica para confirmar y caracterizar la lesión antes de indicar vigilancia.",
+   "sonda": [
+    "convexa"
+   ],
+   "escenario": [
+    "consulta",
+    "urgencias"
+   ],
+   "descriptores": [
+    "polipos-vesiculares",
+    "vesicula",
+    "barro-biliar",
+    "pocus"
+   ],
+   "mesh": [
+    "Gallbladder",
+    "Polyps",
+    "Ultrasonography"
+   ],
+   "falsos_positivos": [
+    "Barro biliar compacto que permanece adherido a la pared.",
+    "Pliegue de la pared visto en un corte oblicuo.",
+    "Adenomiomatosis focal con artefacto en cola de cometa."
+   ],
+   "se_basa_en": [
+    "ecogenicidad",
+    "tipos-de-sonda",
+    "artefacto-sombra-acustica"
+   ],
+   "contrasta_con": [
+    "signo-colelitiasis"
+   ],
+   "autores": [
+    {
+     "nombre": "Alcy Edmundo Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Universidad Central del Ecuador",
+     "credit": [
+      "conceptualizacion",
+      "redaccion",
+      "supervision"
+     ]
+    }
+   ],
+   "refs": [
+    "foley2022polipos",
+    "desio2023siumb"
+   ],
+   "n_refs": 2
+  },
+  {
    "id": "signo-presentacion-fetal",
    "tipo": "signo",
    "titulo": "Presentación fetal en POCUS",
