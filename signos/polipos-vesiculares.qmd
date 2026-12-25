@@ -1,12 +1,16 @@
 ---
-estado: revisado
+estado: publicado
+numero: 67
+doi_articulo: "10.5281/zenodo.25643056"
+volumen: 1
+fecha_publicacion: "2026-12-25T23:27:38.000Z"
 fecha_revision: 2026-12-25
-ghost_id: null
+ghost_id: "6b2efaec12008900019f7424"
 id: signo-polipos-vesiculares
 tipo: signo
 titulo: "Pólipos vesiculares en POCUS: ¿qué cambia al girar al paciente?"
 titulo_en: "Gallbladder polyps on point-of-care ultrasound: what changes with patient position?"
-url: ""
+url: "https://www.biosemiotics.net/polipos-vesiculares-en-pocus-que-cambia-al-girar-al-paciente/"
 abstract: >
   Una imagen que sobresale de la pared vesicular, permanece fija al cambiar
   de posición y carece de sombra acústica sugiere una lesión polipoide.
@@ -41,7 +45,17 @@ autores:
 fecha: 2026-12-25
 actualizado: 2026-12-25
 licencia: CC-BY-4.0
-medios: []
+medios:
+  - tipo: imagen
+    destacada: true
+    id: "wikimedia:Ultrasound_of_gall_bladder_wall_polyps.jpg"
+    descripcion: "Ecografía de la vesícula en dos cortes. En el panel derecho se señalan dos proyecciones ecogénicas de la pared sin sombra acústica posterior"
+    credito: "Cerevisae"
+    fuente: "Wikimedia Commons"
+    fuente_url: "https://commons.wikimedia.org/wiki/File:Ultrasound_of_gall_bladder_wall_polyps.jpg"
+    licencia_img: "CC BY-SA 4.0"
+    licencia_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    archivo_local: "assets/img/polipos-vesiculares.jpg"
 refs: [foley2022polipos, desio2023siumb]
 ---
 
