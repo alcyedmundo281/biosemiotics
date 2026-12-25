@@ -4,34 +4,151 @@ fecha_revision: null
 ghost_id: null
 id: signo-quiste-ovarico
 tipo: signo
-titulo: Quiste ovárico en POCUS
-url: ''
-organo: ovario
-ventana: null
-sonda: []
-nivel: intermedio
-significante: null
-significado: null
-decision: null
-umbral: ''
-se_basa_en:
-- ecogenicidad
-- tipos-de-sonda
-contrasta_con: []
-falsos_positivos: []
-medios: []
-refs: []
+titulo: "Quiste ovárico en POCUS: ¿qué hago si parece simple y el dolor es intenso?"
+titulo_en: "Ovarian cysts on point-of-care ultrasound: what if the cyst looks simple but the pain is severe?"
+url: ""
+abstract: >
+  Ante dolor pélvico agudo, una imagen anecoica de pared fina y lisa con
+  refuerzo posterior sugiere un quiste de aspecto simple. Comprueba si nace
+  del ovario y busca líquido libre. Si el dolor es súbito y unilateral con
+  vómitos, solicita valoración ginecológica urgente por posible torsión,
+  incluso si detectas flujo ovárico. La vía transabdominal puede ocultar
+  detalles de la pared.
 sistema: genitourinario
-relacionado_con:
-- signo-embarazo-ectopico
-abstract: ''
-tags:
-- planificacion-editorial
-- extensiones
+organo: ovario
+ventana: suprapubica-transabdominal
+sonda: [convexa]
+nivel: intermedio
+pregunta_clinica: "¿Puedo situar la imagen quística en el ovario y hay motivos para una valoración urgente?"
+escenario: [urgencias, consulta]
+descriptores: [quiste-ovarico, dolor-pelvico, torsion-anexial, liquido-libre, pocus]
+mesh: ["Ovarian Cysts", "Pelvic Pain", "Ovarian Torsion", Ultrasonography]
+significante: "Cavidad redonda u oval, anecoica, de pared fina y lisa, con refuerzo posterior y sin tabiques ni nódulos visibles en los planos explorados."
+significado: "El patrón sugiere contenido líquido simple. Atribuirlo al ovario requiere demostrar su relación con el tejido ovárico."
+decision: "Valora estabilidad y posibilidad de embarazo. Ante sospecha de torsión o hemorragia, activa la atención urgente aunque la cavidad parezca simple. Si el origen es incierto, solicita ecografía pélvica diagnóstica."
+umbral: ""
+se_basa_en: [ecogenicidad, tipos-de-sonda, artefacto-refuerzo-posterior]
+contrasta_con: []
+relacionado_con: [signo-embarazo-ectopico, embarazo-temprano-no-concluyente]
+falsos_positivos:
+  - "Folículo fisiológico interpretado como quiste patológico."
+  - "Quiste paraovárico adyacente a un ovario que se ve separado."
+  - "Hidrosálpinx que parece redondo en un corte transversal y tubular al seguirlo."
+  - "Vejiga parcialmente incluida en un corte oblicuo."
+medios: []
+refs: [acr2024pelvis, dupuis2015anexos, dick2025pelvis, garde2023torsion, mullany2023]
+licencia: CC-BY-4.0
 ---
 
-**Ficha de planificación editorial.** No contiene una redacción clínica revisada.
+## La pregunta clínica
 
-Desarrollar la pregunta en dolor pélvico, la adquisición transabdominal y los límites; enlazar embarazo ectópico sin duplicar su ficha.
+Imagina que una paciente en edad reproductiva consulta por dolor súbito en la pelvis
+derecha y vómitos. En la pantalla ves una cavidad negra de bordes lisos
+junto al útero. La paciente pregunta si el dolor se debe al quiste.
 
-No se han asignado referencias, umbrales, hallazgos, conductas ni datos de pacientes.
+Antes de responder, separa dos preguntas. ¿Puedes demostrar que la cavidad
+está en el ovario? ¿Qué causa del dolor sería peligroso pasar por alto?
+
+## Por qué el examen físico no basta
+
+El dolor a la palpación puede orientar hacia un lado, pero una torsión
+anexial, la rotura de un quiste y un embarazo ectópico pueden doler en el
+mismo sitio. También puede haber un folículo normal junto a una apendicitis.
+
+Valora primero el estado hemodinámico. Si hay posibilidad de embarazo,
+solicita una prueba desde el inicio. Si hay inestabilidad o signos de
+irritación peritoneal, activa la atención de urgencia mientras evalúas a
+la paciente. Completar el barrido puede esperar.
+
+## Cómo se obtiene la ventana
+
+Explica la exploración y pide permiso. Con la paciente en decúbito supino,
+coloca la sonda convexa justo por encima del pubis. Una vejiga moderadamente
+llena facilita la ventana. Si sospechas una urgencia, evita demorar la
+atención para que se llene.
+
+1. **Encuentra el útero.** En longitudinal, con la marca hacia la cabeza,
+   identifica la vejiga y busca el útero detrás de ella. Sigue el útero
+   desde el cuello hasta el fondo y explora el espacio posterior en busca
+   de líquido libre.
+2. **Busca ambos ovarios.** Gira al plano transversal con la marca hacia
+   la derecha de la paciente. Desde el fondo uterino, barre hacia cada lado.
+   Usa los vasos ilíacos como referencia y busca tejido ovárico con pequeños
+   folículos. La posición del ovario varía.
+3. **Sigue el borde de la cavidad.** Recorre la imagen de extremo a extremo
+   en dos planos perpendiculares. Busca tejido ovárico que abrace parte de
+   la pared. Intenta ver el ovario del mismo lado separado de la cavidad.
+   Si lo logras, reconsidera el origen ovárico.
+4. **Guarda la relación anatómica.** Registra el lado, los planos, las
+   dimensiones que puedas medir con bordes definidos y el aspecto del líquido
+   libre si lo hay. Conserva un clip que incluya el tejido vecino.
+
+## El signo
+
+Una cavidad de aspecto simple es redonda u oval, de pared fina y lisa.
+Su interior es anecoico y no se distinguen tabiques ni nódulos. Detrás
+de ella el tejido se ve más brillante que a la misma profundidad a ambos
+lados. Ese refuerzo posterior aparece porque el líquido atenúa poco el
+haz de ultrasonido.
+
+**El refuerzo habla del contenido. El tejido que rodea la cavidad orienta
+sobre su origen.** Si ves la cavidad pero no identificas el ovario, informa
+«imagen quística anexial de origen indeterminado». La palabra «simple»
+describe la apariencia de la cavidad. Todavía queda por explicar el dolor.
+
+## La bifurcación
+
+- **Dolor unilateral súbito o intermitente con náuseas o vómitos.** Ante
+  sospecha de torsión, solicita valoración ginecológica urgente. Busca
+  asimetría, aumento de tamaño del ovario, edema y folículos desplazados
+  hacia la periferia. Puedes detectar flujo arterial aun con torsión.
+  No esperes a que desaparezca para derivar.
+- **Síncope, hipotensión o deterioro con líquido libre.** Inicia la
+  estabilización y activa la valoración quirúrgica o ginecológica urgente
+  por posible hemoperitoneo. El líquido con ecos aumenta la sospecha de
+  sangre, pero la imagen por sí sola no identifica la fuente.
+- **Prueba de embarazo positiva y dolor.** Un cuerpo lúteo puede verse
+  como una imagen quística ovárica. Encontrarlo no localiza la gestación.
+  Si no confirmas un embarazo intrauterino, solicita evaluación urgente
+  según la ruta de [embarazo ectópico](https://www.biosemiotics.net/embarazo-ectopico-el-utero-vacio-no-es-el-signo/).
+- **Paciente estable, sin datos de alarma y con prueba negativa.** Revisa
+  otras causas del dolor. Si persiste la sospecha ginecológica, completa
+  el estudio con ecografía pélvica diagnóstica, incluida la vía transvaginal
+  cuando proceda y con consentimiento, y Doppler. Si decides manejo
+  ambulatorio, acuerda la reevaluación e indica volver de inmediato por
+  dolor creciente, vómitos persistentes, desmayo, fiebre o sangrado abundante.
+
+## Dónde NO confiar
+
+Si el gas o la profundidad impiden ver toda la pared, puedes perder un
+nódulo pequeño. Si ves ecos internos, tabiques o un componente sólido,
+describe el hallazgo y solicita caracterización diagnóstica. Si no ves
+el ovario, deja constancia de esa limitación. Un ovario no visualizado
+no puede darse por normal.
+
+Una pequeña cantidad de líquido pélvico puede ser fisiológica. A la inversa,
+tras una rotura la cavidad puede colapsarse y resultar difícil de ver.
+Evita atribuir el dolor a una rotura solo porque coinciden líquido y quiste.
+
+El POCUS transabdominal aislado no excluye torsión ni embarazo ectópico.
+Tampoco basta para clasificar el riesgo de malignidad o fijar controles
+por tamaño en una paciente con dolor agudo. Esta ficha se limita a la
+edad reproductiva.
+
+## Practica esto
+
+Vuelve a la paciente del inicio. La prueba de embarazo es negativa. Ves
+flujo arterial a la derecha, pero no consigues delimitar todo el ovario.
+¿Qué dato pesa más en tu decisión? Ensaya una entrega breve al equipo
+que recibe a la paciente.
+
+> Dolor pélvico derecho de inicio súbito con vómitos. Imagen quística
+> anexial derecha de pared fina en el segmento visible. Ovario derecho
+> parcialmente visualizado, con señal arterial. Persiste la sospecha
+> clínica de torsión. Solicito valoración ginecológica urgente.
+
+## Discusión abierta
+
+Al repetir el barrido identificas el ovario derecho separado de la imagen
+quística. ¿Qué cambiarías en el informe? Si la paciente sigue con dolor
+intenso y vómitos, ¿qué mantendrías en tu decisión?
