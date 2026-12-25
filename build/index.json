@@ -4187,11 +4187,12 @@
    "id": "signo-polipos-vesiculares",
    "tipo": "signo",
    "titulo": "Pólipos vesiculares en POCUS: ¿qué cambia al girar al paciente?",
-   "estado": "revisado",
+   "estado": "publicado",
    "fecha_revision": "2026-12-25",
-   "ghost_id": null,
+   "ghost_id": "6b2efaec12008900019f7424",
    "ghost_sha256": "ff993a3325f1bdf63bbaba84ebcb11e7f73420b85c13607a521e46330f07401d",
    "titulo_en": "Gallbladder polyps on point-of-care ultrasound: what changes with patient position?",
+   "url": "https://www.biosemiotics.net/polipos-vesiculares-en-pocus-que-cambia-al-girar-al-paciente/",
    "abstract": "Una imagen que sobresale de la pared vesicular, permanece fija al cambiar de posición y carece de sombra acústica sugiere una lesión polipoide. El barro espeso puede imitarla. Documenta la inserción en dos planos y solicita ecografía diagnóstica para confirmar el hallazgo y medirlo antes de decidir si requiere seguimiento.\n",
    "sistema": "digestivo",
    "organo": "vesicula",
@@ -4247,6 +4248,22 @@
      ]
     }
    ],
+   "medios": [
+    {
+     "tipo": "imagen",
+     "destacada": true,
+     "id": "wikimedia:Ultrasound_of_gall_bladder_wall_polyps.jpg",
+     "descripcion": "Ecografía de la vesícula en dos cortes. En el panel derecho se señalan dos proyecciones ecogénicas de la pared sin sombra acústica posterior",
+     "credito": "Cerevisae",
+     "fuente": "Wikimedia Commons",
+     "fuente_url": "https://commons.wikimedia.org/wiki/File:Ultrasound_of_gall_bladder_wall_polyps.jpg",
+     "licencia_img": "CC BY-SA 4.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "archivo_local": "assets/img/polipos-vesiculares.jpg"
+    }
+   ],
+   "n_loops": 0,
+   "n_imagenes": 1,
    "refs": [
     "foley2022polipos",
     "desio2023siumb"
