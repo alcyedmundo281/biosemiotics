@@ -5104,19 +5104,21 @@
    "id": "caso-01-disnea",
    "tipo": "caso",
    "titulo": "Disnea en POCUS: ¿bastan las líneas B para iniciar un diurético?",
-   "estado": "revisado",
+   "estado": "publicado",
    "fecha_revision": "2026-12-26",
-   "ghost_id": null,
+   "ghost_id": "6b2fbd6612008900019f748a",
    "ghost_sha256": "7a21e01e03f9c57cf9609901b588ba72ed7965be808e8980613cc936b418e13e",
    "titulo_en": "Dyspnea on POCUS: are B-lines enough to start a diuretic?",
+   "url": "https://www.biosemiotics.net/disnea-en-pocus-bastan-las-lineas-b-para-iniciar-un-diuretico/",
    "abstract": "Una paciente con disnea y ortopnea presenta múltiples líneas B difusas en ambos pulmones. El patrón sugiere pérdida de aireación y, junto con la ingurgitación yugular y el aumento de peso, apoya iniciar un diurético por probable congestión cardiogénica. La fibrosis y la neumonía también pueden producir líneas B. ¿Qué cambiaría si encontráramos un perfil A?\n",
    "sistema": "respiratorio",
    "organo": "pulmon",
    "nivel": "principiante",
    "pregunta_clinica": "¿Hay evidencia suficiente de congestión cardiogénica para iniciar un diurético en esta paciente con disnea?",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "sintetico": true,
    "revisado_por": "Alcy Torres",
+   "fecha": "2026-12-26",
    "decision": "Las líneas B difusas bilaterales junto con signos clínicos de sobrecarga apoyan iniciar un diurético. Un perfil A discordante obliga a revisar la hipótesis.",
    "descriptores": [
     "disnea",
@@ -5142,7 +5144,14 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Universidad Central del Ecuador",
+     "credit": [
+      "conceptualizacion",
+      "redaccion",
+      "supervision"
+     ]
     }
    ],
    "medios": [
