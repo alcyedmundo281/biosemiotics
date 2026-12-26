@@ -1,6 +1,7 @@
 ---
-estado: borrador
-fecha_revision: null
+estado: revisado
+fecha_revision: 2026-12-26
+revisado_por: Alcy Torres
 ghost_id: null
 id: caso-01-disnea
 tipo: caso
@@ -28,13 +29,24 @@ video_archivo: ''
 sintetico: true
 composite: false
 consentimiento: no_aplica
-medios: []
+medios:
+  - tipo: imagen
+    destacada: true
+    id: "wikimedia:B lines on a lung ultrasound of a patient with fibrosis.jpg"
+    descripcion: "Líneas B en una ecografía pulmonar de un paciente con fibrosis. Imagen independiente del caso sintético."
+    credito: "Benoit Veillette"
+    fuente: "Wikimedia Commons"
+    licencia_img: "CC BY-SA 4.0"
+    fuente_url: "https://commons.wikimedia.org/wiki/File:B_lines_on_a_lung_ultrasound_of_a_patient_with_fibrosis.jpg"
+    licencia_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    archivo_local: "assets/img/lineas-b.jpg"
+tags: [pocus, pulmon, disnea, caso-clinico]
 doi: null
 refs: [lichtenstein2008, volpicelli2012, gargani2023, mcdonagh2021]
-licencia: CC-BY-4.0
+licencia: CC BY 4.0
 ---
 
-**Caso sintético con fines docentes.** La viñeta es ficticia y no corresponde a un paciente real. Las imágenes de Wikimedia Commons, cuando se incluyan, son ilustraciones independientes y no estudios del paciente ficticio. Cada una conserva su crédito y licencia.
+**Caso sintético con fines docentes.** La viñeta es ficticia y no corresponde a un paciente real. La ecografía de Wikimedia Commons ilustra las líneas B en una persona con fibrosis y es independiente de la viñeta.
 
 ## Viñeta clínica
 
