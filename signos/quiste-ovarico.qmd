@@ -1,12 +1,16 @@
 ---
-estado: revisado
+estado: publicado
+numero: 68
+doi_articulo: "10.5281/zenodo.25648794"
+volumen: 1
+fecha_publicacion: "2026-12-26T05:48:08.000Z"
 fecha_revision: 2026-12-25
-ghost_id: null
+ghost_id: "6b2f544812008900019f7457"
 id: signo-quiste-ovarico
 tipo: signo
 titulo: "Quiste ovárico en POCUS: ¿qué hago si parece simple y el dolor es intenso?"
 titulo_en: "Ovarian cysts on point-of-care ultrasound: what if the cyst looks simple but the pain is severe?"
-url: ""
+url: "https://www.biosemiotics.net/quiste-ovarico-en-pocus-que-hago-si-parece-simple-y-el-dolor-es-intenso/"
 abstract: >
   Ante dolor pélvico agudo, una imagen anecoica de pared fina y lisa con
   refuerzo posterior sugiere un quiste de aspecto simple. Comprueba si nace
@@ -42,7 +46,17 @@ autores:
     credit: [conceptualizacion, redaccion, supervision]
 fecha: 2026-12-25
 actualizado: 2026-12-25
-medios: []
+medios:
+  - tipo: imagen
+    destacada: true
+    id: "wikimedia:LargeLeftOvCyst5cm.png"
+    descripcion: "Ejemplo independiente del caso clínico. Corte sagital del ovario izquierdo con una cavidad predominantemente anecoica"
+    credito: "James Heilman, MD"
+    fuente: "Wikimedia Commons"
+    fuente_url: "https://commons.wikimedia.org/wiki/File:LargeLeftOvCyst5cm.png"
+    licencia_img: "CC BY-SA 4.0"
+    licencia_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    archivo_local: "assets/img/quiste-ovarico-izquierdo.png"
 refs: [acr2024pelvis, dupuis2015anexos, dick2025pelvis, garde2023torsion, mullany2023]
 licencia: CC-BY-4.0
 ---
