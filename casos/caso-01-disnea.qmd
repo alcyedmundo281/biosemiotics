@@ -1,8 +1,12 @@
 ---
-estado: revisado
+estado: publicado
+numero: 69
+doi_articulo: "10.5281/zenodo.25658429"
+volumen: 1
+fecha_publicacion: "2026-12-26T13:45:26.000Z"
 fecha_revision: 2026-12-26
 revisado_por: Alcy Torres
-ghost_id: null
+ghost_id: "6b2fbd6612008900019f748a"
 id: caso-01-disnea
 tipo: caso
 titulo: "Disnea en POCUS: ¿bastan las líneas B para iniciar un diurético?"
@@ -13,8 +17,8 @@ abstract: >
   la ingurgitación yugular y el aumento de peso, apoya iniciar un diurético
   por probable congestión cardiogénica. La fibrosis y la neumonía también
   pueden producir líneas B. ¿Qué cambiaría si encontráramos un perfil A?
-url: ""
-fecha: null
+url: "https://www.biosemiotics.net/disnea-en-pocus-bastan-las-lineas-b-para-iniciar-un-diuretico/"
+fecha: 2026-12-26
 organo: pulmon
 sistema: respiratorio
 signos: [signo-lineas-b, signo-perfil-a]
@@ -29,6 +33,11 @@ video_archivo: ''
 sintetico: true
 composite: false
 consentimiento: no_aplica
+autores:
+  - nombre: "Alcy Edmundo Torres Guerrero"
+    orcid: "0000-0002-9742-375X"
+    afiliacion: "Universidad Central del Ecuador"
+    credit: [conceptualizacion, redaccion, supervision]
 medios:
   - tipo: imagen
     destacada: true
@@ -43,7 +52,7 @@ medios:
 tags: [pocus, pulmon, disnea, caso-clinico]
 doi: null
 refs: [lichtenstein2008, volpicelli2012, gargani2023, mcdonagh2021]
-licencia: CC BY 4.0
+licencia: CC-BY-4.0
 ---
 
 **Caso sintético con fines docentes.** La viñeta es ficticia y no corresponde a un paciente real. La ecografía de Wikimedia Commons ilustra las líneas B en una persona con fibrosis y es independiente de la viñeta.
