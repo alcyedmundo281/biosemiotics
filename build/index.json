@@ -4347,11 +4347,12 @@
    "id": "signo-quiste-ovarico",
    "tipo": "signo",
    "titulo": "Quiste ovárico en POCUS: ¿qué hago si parece simple y el dolor es intenso?",
-   "estado": "revisado",
+   "estado": "publicado",
    "fecha_revision": "2026-12-25",
-   "ghost_id": null,
+   "ghost_id": "6b2f544812008900019f7457",
    "ghost_sha256": "c7927f7c42abfc6df858d932b451edc0c490c9c94ae0656b64ed3994b08501d0",
    "titulo_en": "Ovarian cysts on point-of-care ultrasound: what if the cyst looks simple but the pain is severe?",
+   "url": "https://www.biosemiotics.net/quiste-ovarico-en-pocus-que-hago-si-parece-simple-y-el-dolor-es-intenso/",
    "abstract": "Ante dolor pélvico agudo, una imagen anecoica de pared fina y lisa con refuerzo posterior sugiere un quiste de aspecto simple. Comprueba si nace del ovario y busca líquido libre. Si el dolor es súbito y unilateral con vómitos, solicita valoración ginecológica urgente por posible torsión, incluso si detectas flujo ovárico. La vía transabdominal puede ocultar detalles de la pared.\n",
    "sistema": "genitourinario",
    "organo": "ovario",
@@ -4407,6 +4408,22 @@
      ]
     }
    ],
+   "medios": [
+    {
+     "tipo": "imagen",
+     "destacada": true,
+     "id": "wikimedia:LargeLeftOvCyst5cm.png",
+     "descripcion": "Ejemplo independiente del caso clínico. Corte sagital del ovario izquierdo con una cavidad predominantemente anecoica",
+     "credito": "James Heilman, MD",
+     "fuente": "Wikimedia Commons",
+     "fuente_url": "https://commons.wikimedia.org/wiki/File:LargeLeftOvCyst5cm.png",
+     "licencia_img": "CC BY-SA 4.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "archivo_local": "assets/img/quiste-ovarico-izquierdo.png"
+    }
+   ],
+   "n_loops": 0,
+   "n_imagenes": 1,
    "refs": [
     "acr2024pelvis",
     "dupuis2015anexos",
