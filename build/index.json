@@ -2080,11 +2080,12 @@
    "id": "signo-consolidacion-pulmonar",
    "tipo": "signo",
    "titulo": "Consolidación pulmonar en POCUS: ¿por qué el pulmón se parece al hígado?",
-   "estado": "revisado",
+   "estado": "publicado",
    "fecha_revision": "2026-12-26",
-   "ghost_id": null,
+   "ghost_id": "6b3005e212008900019f74c9",
    "ghost_sha256": "927a9ddc86490fd5668fbca34188c4c11a75ed7673a3e429fb05c0eea4da27c1",
    "titulo_en": "Pulmonary consolidation on point-of-care ultrasound: why does the lung look like the liver?",
+   "url": "https://www.biosemiotics.net/consolidacion-pulmonar-en-pocus-por-que-el-pulmon-se-parece-al-higado/",
    "abstract": "Una zona de aspecto hepático por encima del diafragma puede corresponder a pulmón que ha perdido aireación. Localiza el diafragma, busca el borde con el pulmón aireado y cambia de ventana para descartar una imagen en espejo. Si el patrón persiste, interpreta la consolidación según la clínica. La atelectasia puede parecerse a una neumonía y las lesiones profundas pueden quedar ocultas.\n",
    "sistema": "respiratorio",
    "organo": "pulmon",
@@ -2095,6 +2096,7 @@
    "significado": "Pérdida marcada de aireación en el pulmón accesible al haz. El patrón tiene varias causas posibles.",
    "licencia": "CC-BY-4.0",
    "revisado_por": "Alcy Torres",
+   "fecha": "2026-12-26",
    "decision": "Confirma la localización torácica, distingue tejido y líquido, e integra el hallazgo con la clínica antes de atribuirlo a infección. Si la ventana es insuficiente y persiste la sospecha, amplía la evaluación.",
    "sonda": [
     "convexa",
@@ -2139,7 +2141,14 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Universidad Central del Ecuador",
+     "credit": [
+      "conceptualizacion",
+      "redaccion",
+      "supervision"
+     ]
     }
    ],
    "medios": [
