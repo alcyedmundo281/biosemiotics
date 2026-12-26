@@ -1,0 +1,166 @@
+---
+estado: revisado
+fecha_revision: 2026-12-26
+revisado_por: Alcy Torres
+ghost_id: null
+id: signo-consolidacion-pulmonar
+tipo: signo
+titulo: "Consolidación pulmonar en POCUS: ¿por qué el pulmón se parece al hígado?"
+titulo_en: "Pulmonary consolidation on point-of-care ultrasound: why does the lung look like the liver?"
+url: ""
+fecha: null
+doi: null
+abstract: >
+  Una zona de aspecto hepático por encima del diafragma puede corresponder
+  a pulmón que ha perdido aireación. Localiza el diafragma, busca el borde
+  con el pulmón aireado y cambia de ventana para descartar una imagen en
+  espejo. Si el patrón persiste, interpreta la consolidación según la clínica.
+  La atelectasia puede parecerse a una neumonía y las lesiones profundas
+  pueden quedar ocultas.
+sistema: respiratorio
+organo: pulmon
+nivel: principiante
+ventana: intercostal
+sonda: [convexa, sectorial]
+escenario: [consulta, urgencias, hospitalizacion]
+pregunta_clinica: "¿La imagen de aspecto hepático en la base derecha corresponde a pulmón consolidado?"
+descriptores: [consolidacion-pulmonar, hepatizacion, neumonia, atelectasia, ecografia-pulmonar]
+mesh: [Ultrasonography, Lung, Pneumonia, Pulmonary Atelectasis]
+significante: "Área subpleural de textura granular parecida al hígado, a veces con puntos o ramas brillantes y un borde profundo irregular."
+significado: "Pérdida marcada de aireación en el pulmón accesible al haz. El patrón tiene varias causas posibles."
+decision: "Confirma la localización torácica, distingue tejido y líquido, e integra el hallazgo con la clínica antes de atribuirlo a infección. Si la ventana es insuficiente y persiste la sospecha, amplía la evaluación."
+umbral: ""
+se_basa_en: [ecogenicidad, artefacto-reverberacion, tipos-de-sonda]
+contrasta_con: [signo-derrame-pleural, signo-lineas-b]
+falsos_positivos:
+  - "Hígado o bazo interpretados como pulmón al perder de vista el diafragma."
+  - "Artefacto en espejo del hígado por encima del diafragma."
+  - "Derrame pleural con ecos internos confundido con tejido pulmonar."
+medios:
+  - tipo: imagen
+    destacada: true
+    id: "wikimedia:Prospective-application-of-clinician-performed-lung-ultrasonography-during-the-2009-H1N1-influenza-2036-7902-4-16-S3.ogv"
+    descripcion: "Consolidación pulmonar subpleural con pequeños focos brillantes en una vista anterior derecha"
+    credito: "Tsung J, Kessler D y Shah V (fotograma del segundo 4)"
+    fuente: "Wikimedia Commons"
+    fuente_url: "https://commons.wikimedia.org/wiki/File:Prospective-application-of-clinician-performed-lung-ultrasonography-during-the-2009-H1N1-influenza-2036-7902-4-16-S3.ogv"
+    licencia_img: "CC BY 2.0"
+    licencia_url: "https://creativecommons.org/licenses/by/2.0/"
+    archivo_local: "assets/img/consolidacion-pulmonar.png"
+refs: [blanco2016, demi2023, buda2020pulmon, volpicelli2026]
+tags: [pocus, pulmon, consolidacion-pulmonar]
+licencia: CC-BY-4.0
+---
+
+## La pregunta clínica
+
+Un adulto consulta por fiebre, tos y dolor al inspirar. En la base derecha
+oyes menos entrada de aire. Apoyas la sonda en el costado y encuentras algo
+inesperado. A ambos lados de una línea curva y brillante parece haber hígado.
+
+**¿Estás viendo pulmón consolidado o una segunda imagen del mismo hígado?**
+
+Antes de buscar la causa de la fiebre, sigue esa línea. Es el diafragma.
+Si pierdes su trayecto, también pierdes la referencia que separa el tórax
+del abdomen. [blanco2016]
+
+## Por qué el examen físico no basta
+
+La disminución del murmullo vesicular orienta el barrido hacia la base
+derecha. Allí puede haber líquido pleural, pulmón con poca aireación o
+ambos a la vez. La ecografía permite ver cómo se relacionan entre sí y
+con el diafragma. [buda2020pulmon]
+
+Si hay dificultad respiratoria grave o inestabilidad, prioriza la
+estabilización y la atención urgente. Haz el barrido solo si puedes
+integrarlo en esa atención sin retrasarla.
+
+## Cómo se obtiene la ventana
+
+1. Si el paciente lo tolera, explóralo sentado. Si debe permanecer acostado,
+   busca la ventana posterolateral que puedas alcanzar con seguridad.
+2. Apoya una sonda convexa en el costado derecho, con la marca hacia la
+   cabeza. Empieza por el hígado. Ajusta la profundidad hasta ver el
+   diafragma y espacio suficiente al otro lado de la curva.
+3. Desplaza la sonda hacia la cabeza, espacio por espacio. Sigue el
+   diafragma durante la respiración. Inclina la sonda entre las costillas
+   para que sus sombras dejen libre la zona de interés.
+4. Si aparece tejido en el lado torácico, vuelve a buscarlo desde un
+   espacio vecino y en un segundo plano. Compara con la otra base, donde
+   el bazo sirve de referencia. Completa el barrido pulmonar según la
+   pregunta clínica. [demi2023] [volpicelli2026]
+
+## El signo
+
+En el pulmón bien aireado, la diferencia entre el tejido y el aire refleja
+gran parte del haz. Por debajo de la línea pleural ves sobre todo artefactos.
+Cuando una región periférica pierde suficiente aire, el haz puede recorrer
+el tejido y mostrar su estructura interna. [demi2023]
+
+Esa textura granular parecida a la del hígado se llama **hepatización**.
+En su interior pueden verse puntos o ramas brillantes que corresponden a
+aire en los bronquios. Es el broncograma aéreo. Donde el tejido se encuentra
+con pulmón todavía aireado, el borde puede verse irregular, como desgarrado.
+Si la consolidación ocupa todo un lóbulo, ese borde puede faltar. [buda2020pulmon] [demi2023]
+
+En la ventana de este paciente, cambia el ángulo. Si reconoces en el tórax
+la misma rama vascular que ves en el hígado, a una distancia simétrica del
+diafragma, sospecha un **artefacto en espejo**. Busca otra ventana antes
+de informar una lesión. [blanco2016]
+
+## La bifurcación
+
+**Si ves tejido con estructura propia**, lo confirmas en otra vista y
+reconoces su transición hacia el pulmón aireado, describe una consolidación
+periférica y su localización. En este paciente, la fiebre y la tos hacen
+plausible una neumonía. Valora la gravedad, la oxigenación y las demás
+causas posibles para decidir si necesita evaluación hospitalaria o estudios
+adicionales. [buda2020pulmon] [volpicelli2026]
+
+**Si ves una colección que separa la pared del pulmón**, busca el límite
+del pulmón dentro del líquido. Puede haber un
+[derrame pleural](https://www.biosemiotics.net/derrame-pleural-ultrasonido/)
+con pulmón comprimido en su interior. Describe ambos componentes. En un
+paciente febril, la presencia de líquido asociado merece valorar una
+complicación pleural. [buda2020pulmon]
+
+**Si solo ves [líneas B](https://www.biosemiotics.net/lineas-b-ultrasonido-pulmonar/)
+focales**, continúa el barrido alrededor de esa zona. Para informar un
+patrón tisular necesitas ver el tejido. [demi2023]
+
+## Dónde NO confiar
+
+- **Una imagen convincente puede ser abdominal.** Si no consigues seguir
+  el diafragma o persiste la duda sobre una imagen en espejo, registra
+  la ventana como limitada. [blanco2016]
+- **El líquido puede tener ecos.** Un derrame complejo puede parecer
+  tejido. Revisa sus límites en varios planos antes de clasificarlo.
+  [buda2020pulmon]
+- **La causa sigue abierta.** La atelectasia, la contusión y el infarto
+  pulmonar también pueden producir consolidación. Una imagen fija del
+  broncograma no muestra cómo se desplaza el aire al respirar.
+  [buda2020pulmon] [volpicelli2026]
+- **Una ventana negativa tiene alcance local.** El pulmón aireado puede
+  ocultar una lesión profunda. Si persiste la sospecha clínica, amplía
+  la evaluación con la imagen torácica indicada según la gravedad y los
+  recursos disponibles. [demi2023]
+
+## Practica esto
+
+Con un tutor, compara un barrido basal con imagen en espejo y otro con
+consolidación. Detén cada vídeo y señala el diafragma, el hígado y el
+tejido que crees ver en el tórax. Reanuda el vídeo y sigue una rama
+brillante al cambiar el ángulo. ¿Se repite debajo del diafragma?
+
+Ensaya un informe breve para la segunda secuencia. Por ejemplo, si el
+barrido lo demuestra, «En la base derecha se identifica un área subpleural
+de patrón tisular con broncograma aéreo en dos planos. No se observa
+líquido pleural en las ventanas exploradas».
+
+## Discusión abierta
+
+En el [caso de disnea](https://www.biosemiotics.net/disnea-en-pocus-bastan-las-lineas-b-para-iniciar-un-diuretico/)
+las líneas B se distribuían por ambos pulmones. Si en cambio encontraras
+una sola zona de aspecto hepático junto a un derrame, ¿qué buscarías en
+el siguiente ciclo respiratorio para distinguir una neumonía de una
+atelectasia por compresión?
