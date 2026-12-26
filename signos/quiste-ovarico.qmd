@@ -42,7 +42,17 @@ autores:
     credit: [conceptualizacion, redaccion, supervision]
 fecha: 2026-12-25
 actualizado: 2026-12-25
-medios: []
+medios:
+  - tipo: imagen
+    destacada: true
+    id: "wikimedia:LargeLeftOvCyst5cm.png"
+    descripcion: "Ejemplo independiente del caso clínico. Corte sagital del ovario izquierdo con una cavidad predominantemente anecoica"
+    credito: "James Heilman, MD"
+    fuente: "Wikimedia Commons"
+    fuente_url: "https://commons.wikimedia.org/wiki/File:LargeLeftOvCyst5cm.png"
+    licencia_img: "CC BY-SA 4.0"
+    licencia_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    archivo_local: "assets/img/quiste-ovarico-izquierdo.png"
 refs: [acr2024pelvis, dupuis2015anexos, dick2025pelvis, garde2023torsion, mullany2023]
 licencia: CC-BY-4.0
 ---
