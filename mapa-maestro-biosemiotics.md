@@ -56,7 +56,7 @@ cuantitativos de la Oleada 3.
 
 ## 2. Estado actual (lo ya publicado)
 
-El banco contiene **69 entidades**: 22 conceptos, 45 signos y 2 casos.
+El banco contiene **70 entidades** (22 conceptos, 46 signos y 2 casos). La consolidación pulmonar está en borrador.
 El índice contiene 69 entidades, todas publicadas.
 Los dos casos están publicados. Alcy aprobó el [caso de disnea](https://www.biosemiotics.net/disnea-en-pocus-bastan-las-lineas-b-para-iniciar-un-diuretico/) el 2026-12-26. Ghost lo publicó como e69 a las 08:45:26 en Bogotá y lo envió a 13 suscriptores. [DOI de e69](https://doi.org/10.5281/zenodo.25658429). Alcy aprobó la ficha de quiste ovárico el 2026-12-25. Ghost la publicó el 2026-12-26 a las 00:48:08 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de pólipos vesiculares el 2026-12-25. Ghost la publicó ese día a las 18:27:38 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de colecistitis alitiásica el 2026-12-22. Ghost la publicó el 2026-12-22 a las 21:33:24 en Bogotá y la envió a 13 suscriptores. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
 Hay 45 signos con URL pública. ONSD fue revisado y publicado el
@@ -184,10 +184,10 @@ El lector entra por el eyeball y el mismo nodo lo lleva, cuando madura, hasta Si
 ## 6. EXTENSIONES — otros territorios
 *El núcleo de las oleadas 1–3 está completo. Las extensiones amplían el recorrido para el médico de primer contacto.*
 
-### 6.1. POCUS obstétrico — siguiente bloque prioritario
+### 6.1. POCUS obstétrico — bloque publicado
 
 **Decisión de Alcy (2026-10-06):** priorizar la evaluación
-POCUS de la embarazada. El próximo artículo será **POCUS en la embarazada:
+POCUS de la embarazada. El bloque comenzó con **POCUS en la embarazada:
 alcance, seguridad y límites**, antes de las fichas de hallazgos.
 
 El recorrido mantiene el alcance **transabdominal y de primer contacto**.
@@ -257,7 +257,7 @@ y `conceptos`; no implican que una competencia clínica ya haya sido adquirida.
 
 ### 6.2. Otras extensiones — después del bloque obstétrico
 
-Se conserva el orden relativo de los temas pendientes. El capítulo de carótidas incluye
+Se conserva el orden de las extensiones ya publicadas. El capítulo de carótidas incluye
 explícitamente adquisición dúplex, Doppler color y Doppler espectral.
 
 | signo | sistema | organo | nivel | notas |
@@ -282,8 +282,53 @@ Alcy aprobó la revisión clínica y editorial el 2026-12-20. Ghost publicó la 
 función sistólica a ojo, cuantificación y líneas B. Quiste ovárico completa los signos
 de §6.2.
 
-## 7. Conceptos base que faltan (el "por qué")
-*Sustentan los signos de arriba. Sin ellos, el grafo tiene nodos huérfanos. Escríbelos en paralelo — son cortos.*
+### 6.4. Oleada 4 — integración clínica y ampliación por sistemas
+
+La oleada comienza después del caso de disnea (e69). Está dirigida al médico
+de primer contacto. Alterna signos, conceptos y casos sintéticos para practicar
+una decisión clínica por ficha. Los números son **provisionales**. El registro
+de publicación asigna el número definitivo al publicar en Ghost.
+
+| Orden previsto | Tema | Tipo | Sistema y órgano de referencia | Nivel |
+|---|---|---|---|---|
+| e70 | [Consolidación pulmonar en POCUS](signos/consolidacion-pulmonar.qmd) · borrador para revisión clínica | Signo | respiratorio · pulmon | principiante |
+| e71 | Broncograma aéreo dinámico y estático | Signo | respiratorio · pulmon | intermedio |
+| e72 | Neumonía o atelectasia ante una consolidación basal | Caso | respiratorio · pulmon | intermedio |
+| e73 | Ascitis en POCUS | Signo | digestivo · higado (ventana perihepática) | principiante |
+| e74 | Esteatosis hepática | Signo | digestivo · higado | principiante |
+| e75 | Hallazgos ecográficos sugestivos de cirrosis | Signo | digestivo · higado | intermedio |
+| e76 | El paciente con abdomen distendido | Caso | digestivo · higado, intestino | intermedio |
+| e77 | Peristaltismo y dinámica intestinal | Concepto | Fisiología intestinal | principiante |
+| e78 | Obstrucción intestinal | Signo | digestivo · intestino | intermedio |
+| e79 | Neumoperitoneo | Signo | digestivo · intestino (aire libre extraluminal) | intermedio |
+| e80 | Cólico renal y litiasis urinaria | Signo | genitourinario · riñon, ureter | principiante |
+| e81 | Residuo vesical posmiccional | Signo | genitourinario · vejiga | principiante |
+| e82 | El paciente con oliguria | Caso | genitourinario · riñon, vejiga | intermedio |
+| e83 | Evaluación multiorgánica del shock | Concepto | Protocolo de técnica | intermedio |
+| e84 | El paciente hipotenso de causa incierta | Caso | multiorgano | intermedio |
+
+**Dependencias y alcance**
+
+- e70 parte de ecogenicidad, reverberación y tipos de sonda. Contrasta el
+  patrón tisular con el derrame y las líneas B. e71 estudia el movimiento
+  del aire bronquial. e72 integra los dos hallazgos y sus límites.
+- e73–e76 conectan líquido libre, parénquima hepático y exploración abdominal.
+  e77 precede a e78. Para e79, revisar también los artefactos del aire libre.
+- e80–e82 reutilizan hidronefrosis y globo vesical. e83 precede a e84 y
+  reúne ventanas cardíacas, pulmonares y abdominales.
+- Las referencias anatómicas orientan la planificación. Al crear cada fuente,
+  validar la taxonomía, elegir el órgano principal y comprobar los conceptos
+  previos. Si falta un concepto, publicarlo antes del signo y ajustar el orden.
+  Los protocolos se registran como conceptos de técnica sin sistema ni órgano.
+
+La oleada suma nueve signos, dos conceptos y cuatro casos. Al completarla
+habrá 84 publicaciones si se mantiene esta secuencia. La meta orientativa
+de 100 fichas contempla 27 conceptos, 61 signos y 12 casos. Quedan para
+priorización posterior los bloques musculoesquelético, cardiovascular,
+pediátrico, endocrinológico y de procedimientos.
+
+## 7. Conceptos base de las oleadas anteriores
+Estos conceptos ya publicados sustentan las primeras oleadas. La cuarta oleada añade los conceptos previstos en §6.4.
 
 - **POCUS en la embarazada: alcance, seguridad y límites** → concepto de técnica publicado el 2026-10-30 (`conceptos/pocus-embarazada.qmd`), con revisión clínica aprobada y envío a 12 suscriptores; requisito previo del bloque obstétrico.
 - **Doppler** (color, espectral, pulsado) → sustenta E/e', VTI, VExUS, carótidas, vascular ✓ publicado
@@ -313,19 +358,21 @@ Oleada 1 y las rutas avanzadas que reutilizarán esos conceptos.
    con imagen atribuida de Wikimedia Commons. Coartación aórtica fue
    publicada el 2026-10-05 con imagen de Wikimedia Commons, CC BY 3.0,
    tras la revisión clínica aprobada por Alcy el 2026-10-03.
-6. **Siguiente prioridad: POCUS obstétrico**, por decisión de Alcy del
+6. **POCUS obstétrico completado**, por decisión de Alcy del
    2026-10-06. El concepto base «POCUS en la embarazada: alcance, seguridad y límites»
    fue publicado el 2026-10-30; los bloques de embarazo temprano y de segundo y tercer trimestre y el caso de integración clínica están publicados (§6.1).
 7. **Después del bloque obstétrico:** continuar con las otras extensiones en su
    orden (§6.2). Rastreo ganglionar se publicó el 2026-12-12 en Bogotá. Se publicó el concepto de aprendizaje (§6.3). Quiste ovárico
    se publicó como e68 el 2026-12-26.
 
+8. **Oleada 4 (§6.4).** Iniciar con consolidación pulmonar, continuar con broncograma aéreo y cerrar el bloque respiratorio con un caso sintético. Mantener los borradores fuera del índice público.
+
 ### La regla que no cambia
 Cada cifra, verificada contra PubMed antes de publicar. Cada signo, con su sección de límites ("dónde NO confiar"). El orden por oleada mantiene vivo el mensaje: *empezar es más fácil de lo que te dijeron.*
 
 ### Conteo
-- Banco actual: **69 entidades** (22 conceptos, 45 signos y 2 casos)
-- Signos publicados: **45 de 45**. Se publicaron quiste ovárico y pólipos vesiculares. Rastreo ganglionar publicado; arterial periférico publicado; carótidas publicada; actividad cardíaca fetal, presentación fetal y líquido amniótico publicados; coartación aórtica publicada; tiroides publicada; vaina del nervio óptico publicada; pancreatitis publicada
+- Banco actual: **70 entidades** (22 conceptos, 46 signos y 2 casos)
+- Signos publicados: **45 de 46**. Se publicaron quiste ovárico y pólipos vesiculares. Rastreo ganglionar publicado; arterial periférico publicado; carótidas publicada; actividad cardíaca fetal, presentación fetal y líquido amniótico publicados; coartación aórtica publicada; tiroides publicada; vaina del nervio óptico publicada; pancreatitis publicada
 - Conceptos esperando URL de Ghost: **0**
 - Conceptos en borrador: **0**; embarazo temprano no concluyente está publicado
 - Oleada 1 completada: **8 de 8 signos**
@@ -334,7 +381,7 @@ Cada cifra, verificada contra PubMed antes de publicar. Cada signo, con su secci
 - Concepto base POCUS en la embarazada: **publicado**. El bloque de embarazo temprano está publicado completo. Hay **69 fichas publicadas**, incluidos ambos casos clínicos. La primera edición conserva sus **56 fichas hasta el 2026-11-13**.
 - FAST/eFAST **completo**: 4 ventanas nuevas (Morrison, esplenorrenal, Douglas, hemotórax) + el nodo integrador `protocolo-fast` como concepto de técnica; pericardio y neumotórax se reutilizan de la Oleada 1
 - El banco superó las **~48 entidades** proyectadas; coartación aórtica
-  cierra la Oleada 3. Con quiste ovárico se completaron los 45 signos del banco.
+  cierra la Oleada 3. Con quiste ovárico se completaron los 45 signos anteriores a la cuarta oleada.
 
 Nota: FAST añade pocas fichas nuevas (Morrison, esplenorrenal, Douglas, hemotórax) porque reutiliza pericardio y neumotórax. El gradiente de FEVI añade 2 (lineales, Simpson) sobre el eyeball ya contado.
 
