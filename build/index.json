@@ -4344,6 +4344,79 @@
    "n_refs": 4
   },
   {
+   "id": "signo-quiste-ovarico",
+   "tipo": "signo",
+   "titulo": "Quiste ovárico en POCUS: ¿qué hago si parece simple y el dolor es intenso?",
+   "estado": "revisado",
+   "fecha_revision": "2026-12-25",
+   "ghost_id": null,
+   "ghost_sha256": "c7927f7c42abfc6df858d932b451edc0c490c9c94ae0656b64ed3994b08501d0",
+   "titulo_en": "Ovarian cysts on point-of-care ultrasound: what if the cyst looks simple but the pain is severe?",
+   "abstract": "Ante dolor pélvico agudo, una imagen anecoica de pared fina y lisa con refuerzo posterior sugiere un quiste de aspecto simple. Comprueba si nace del ovario y busca líquido libre. Si el dolor es súbito y unilateral con vómitos, solicita valoración ginecológica urgente por posible torsión, incluso si detectas flujo ovárico. La vía transabdominal puede ocultar detalles de la pared.\n",
+   "sistema": "genitourinario",
+   "organo": "ovario",
+   "nivel": "intermedio",
+   "ventana": "suprapubica-transabdominal",
+   "pregunta_clinica": "¿Puedo situar la imagen quística en el ovario y hay motivos para una valoración urgente?",
+   "significante": "Cavidad redonda u oval, anecoica, de pared fina y lisa, con refuerzo posterior y sin tabiques ni nódulos visibles en los planos explorados.",
+   "significado": "El patrón sugiere contenido líquido simple. Atribuirlo al ovario requiere demostrar su relación con el tejido ovárico.",
+   "licencia": "CC-BY-4.0",
+   "fecha": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "decision": "Valora estabilidad y posibilidad de embarazo. Ante sospecha de torsión o hemorragia, activa la atención urgente aunque la cavidad parezca simple. Si el origen es incierto, solicita ecografía pélvica diagnóstica.",
+   "sonda": [
+    "convexa"
+   ],
+   "escenario": [
+    "urgencias",
+    "consulta"
+   ],
+   "descriptores": [
+    "quiste-ovarico",
+    "dolor-pelvico",
+    "torsion-anexial",
+    "liquido-libre",
+    "pocus"
+   ],
+   "mesh": [
+    "Ovarian Cysts",
+    "Pelvic Pain",
+    "Ovarian Torsion",
+    "Ultrasonography"
+   ],
+   "falsos_positivos": [
+    "Folículo fisiológico interpretado como quiste patológico.",
+    "Quiste paraovárico adyacente a un ovario que se ve separado.",
+    "Hidrosálpinx que parece redondo en un corte transversal y tubular al seguirlo.",
+    "Vejiga parcialmente incluida en un corte oblicuo."
+   ],
+   "se_basa_en": [
+    "ecogenicidad",
+    "tipos-de-sonda",
+    "artefacto-refuerzo-posterior"
+   ],
+   "autores": [
+    {
+     "nombre": "Alcy Edmundo Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Universidad Central del Ecuador",
+     "credit": [
+      "conceptualizacion",
+      "redaccion",
+      "supervision"
+     ]
+    }
+   ],
+   "refs": [
+    "acr2024pelvis",
+    "dupuis2015anexos",
+    "dick2025pelvis",
+    "garde2023torsion",
+    "mullany2023"
+   ],
+   "n_refs": 5
+  },
+  {
    "id": "signo-rastreo-ganglionar",
    "tipo": "signo",
    "titulo": "Rastreo ganglionar en POCUS: describir el ganglio y decidir el siguiente paso",

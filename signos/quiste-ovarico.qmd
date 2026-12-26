@@ -1,6 +1,6 @@
 ---
-estado: borrador
-fecha_revision: null
+estado: revisado
+fecha_revision: 2026-12-25
 ghost_id: null
 id: signo-quiste-ovarico
 tipo: signo
@@ -35,6 +35,13 @@ falsos_positivos:
   - "Quiste paraovárico adyacente a un ovario que se ve separado."
   - "Hidrosálpinx que parece redondo en un corte transversal y tubular al seguirlo."
   - "Vejiga parcialmente incluida en un corte oblicuo."
+autores:
+  - nombre: "Alcy Edmundo Torres Guerrero"
+    orcid: "0000-0002-9742-375X"
+    afiliacion: "Universidad Central del Ecuador"
+    credit: [conceptualizacion, redaccion, supervision]
+fecha: 2026-12-25
+actualizado: 2026-12-25
 medios: []
 refs: [acr2024pelvis, dupuis2015anexos, dick2025pelvis, garde2023torsion, mullany2023]
 licencia: CC-BY-4.0
