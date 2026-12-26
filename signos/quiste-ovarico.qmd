@@ -1,12 +1,16 @@
 ---
-estado: revisado
+estado: publicado
+numero: 68
+doi_articulo: "10.5281/zenodo.25648794"
+volumen: 1
+fecha_publicacion: "2026-12-26T05:48:08.000Z"
 fecha_revision: 2026-12-25
-ghost_id: null
+ghost_id: "6b2f544812008900019f7457"
 id: signo-quiste-ovarico
 tipo: signo
 titulo: "Quiste ovárico en POCUS: ¿qué hago si parece simple y el dolor es intenso?"
 titulo_en: "Ovarian cysts on point-of-care ultrasound: what if the cyst looks simple but the pain is severe?"
-url: ""
+url: "https://www.biosemiotics.net/quiste-ovarico-en-pocus-que-hago-si-parece-simple-y-el-dolor-es-intenso/"
 abstract: >
   Ante dolor pélvico agudo, una imagen anecoica de pared fina y lisa con
   refuerzo posterior sugiere un quiste de aspecto simple. Comprueba si nace
