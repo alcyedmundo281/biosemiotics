@@ -5101,6 +5101,75 @@
    "n_refs": 4
   },
   {
+   "id": "caso-01-disnea",
+   "tipo": "caso",
+   "titulo": "Disnea en POCUS: ¿bastan las líneas B para iniciar un diurético?",
+   "estado": "revisado",
+   "fecha_revision": "2026-12-26",
+   "ghost_id": null,
+   "ghost_sha256": "7a21e01e03f9c57cf9609901b588ba72ed7965be808e8980613cc936b418e13e",
+   "titulo_en": "Dyspnea on POCUS: are B-lines enough to start a diuretic?",
+   "abstract": "Una paciente con disnea y ortopnea presenta múltiples líneas B difusas en ambos pulmones. El patrón sugiere pérdida de aireación y, junto con la ingurgitación yugular y el aumento de peso, apoya iniciar un diurético por probable congestión cardiogénica. La fibrosis y la neumonía también pueden producir líneas B. ¿Qué cambiaría si encontráramos un perfil A?\n",
+   "sistema": "respiratorio",
+   "organo": "pulmon",
+   "nivel": "principiante",
+   "pregunta_clinica": "¿Hay evidencia suficiente de congestión cardiogénica para iniciar un diurético en esta paciente con disnea?",
+   "licencia": "CC BY 4.0",
+   "sintetico": true,
+   "revisado_por": "Alcy Torres",
+   "decision": "Las líneas B difusas bilaterales junto con signos clínicos de sobrecarga apoyan iniciar un diurético. Un perfil A discordante obliga a revisar la hipótesis.",
+   "descriptores": [
+    "disnea",
+    "lineas-b",
+    "perfil-a",
+    "edema-pulmonar",
+    "insuficiencia-cardiaca"
+   ],
+   "tags": [
+    "pocus",
+    "pulmon",
+    "disnea",
+    "caso-clinico"
+   ],
+   "signos": [
+    "signo-lineas-b",
+    "signo-perfil-a"
+   ],
+   "conceptos": [
+    "artefacto-reverberacion",
+    "ecogenicidad",
+    "tipos-de-sonda"
+   ],
+   "autores": [
+    {
+     "nombre": "Alcy Torres"
+    }
+   ],
+   "medios": [
+    {
+     "tipo": "imagen",
+     "destacada": true,
+     "id": "wikimedia:B lines on a lung ultrasound of a patient with fibrosis.jpg",
+     "descripcion": "Líneas B en una ecografía pulmonar de un paciente con fibrosis. Imagen independiente del caso sintético.",
+     "credito": "Benoit Veillette",
+     "fuente": "Wikimedia Commons",
+     "licencia_img": "CC BY-SA 4.0",
+     "fuente_url": "https://commons.wikimedia.org/wiki/File:B_lines_on_a_lung_ultrasound_of_a_patient_with_fibrosis.jpg",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "archivo_local": "assets/img/lineas-b.jpg"
+    }
+   ],
+   "n_loops": 0,
+   "n_imagenes": 1,
+   "refs": [
+    "lichtenstein2008",
+    "volpicelli2012",
+    "gargani2023",
+    "mcdonagh2021"
+   ],
+   "n_refs": 4
+  },
+  {
    "id": "caso-integracion-obstetrica",
    "tipo": "caso",
    "titulo": "Sangrado en el tercer trimestre: el borde placentario que no se ve",
