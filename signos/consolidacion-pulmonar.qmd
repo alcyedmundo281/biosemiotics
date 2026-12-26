@@ -1,14 +1,18 @@
 ---
-estado: revisado
+estado: publicado
+numero: 70
+doi_articulo: "10.5281/zenodo.25665239"
+volumen: 1
+fecha_publicacion: "2026-12-26T18:32:44.000Z"
 fecha_revision: 2026-12-26
 revisado_por: Alcy Torres
-ghost_id: null
+ghost_id: "6b3005e212008900019f74c9"
 id: signo-consolidacion-pulmonar
 tipo: signo
 titulo: "Consolidación pulmonar en POCUS: ¿por qué el pulmón se parece al hígado?"
 titulo_en: "Pulmonary consolidation on point-of-care ultrasound: why does the lung look like the liver?"
-url: ""
-fecha: null
+url: "https://www.biosemiotics.net/consolidacion-pulmonar-en-pocus-por-que-el-pulmon-se-parece-al-higado/"
+fecha: 2026-12-26
 doi: null
 abstract: >
   Una zona de aspecto hepático por encima del diafragma puede corresponder
@@ -36,6 +40,11 @@ falsos_positivos:
   - "Hígado o bazo interpretados como pulmón al perder de vista el diafragma."
   - "Artefacto en espejo del hígado por encima del diafragma."
   - "Derrame pleural con ecos internos confundido con tejido pulmonar."
+autores:
+  - nombre: "Alcy Edmundo Torres Guerrero"
+    orcid: "0000-0002-9742-375X"
+    afiliacion: "Universidad Central del Ecuador"
+    credit: [conceptualizacion, redaccion, supervision]
 medios:
   - tipo: imagen
     destacada: true
