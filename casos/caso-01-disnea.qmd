@@ -4,51 +4,125 @@ fecha_revision: null
 ghost_id: null
 id: caso-01-disnea
 tipo: caso
-titulo: "El disneico: ¿húmedo o seco?"
-
+titulo: "Disnea en POCUS: ¿bastan las líneas B para iniciar un diurético?"
+titulo_en: "Dyspnea on POCUS: are B-lines enough to start a diuretic?"
 abstract: >
-  Caso de disnea indiferenciada: el examen físico no distingue con fiabilidad al
-  paciente húmedo del seco. Con la sonda sobre un espacio intercostal se busca
-  primero la línea pleural y se lee la bifurcación: líneas B difusas bilaterales
-  indican diuretizar; un perfil A, no hacerlo, porque ese paciente empeora si se
-  le diuretiza. Los límites se heredan de las líneas B: fibrosis, neumonía,
-  SDRA. Viñeta sintética pendiente de redacción.
-
+  Una paciente con disnea y ortopnea presenta múltiples líneas B difusas
+  en ambos pulmones. El patrón sugiere pérdida de aireación y, junto con
+  la ingurgitación yugular y el aumento de peso, apoya iniciar un diurético
+  por probable congestión cardiogénica. La fibrosis y la neumonía también
+  pueden producir líneas B. ¿Qué cambiaría si encontráramos un perfil A?
+url: ""
 fecha: null
 organo: pulmon
+sistema: respiratorio
 signos: [signo-lineas-b, signo-perfil-a]
 conceptos: [artefacto-reverberacion, ecogenicidad, tipos-de-sonda]
 nivel: principiante
-decision_semiotica: "Líneas B difusas bilaterales → diurético. Perfil A → NO diurético."
+pregunta_clinica: "¿Hay evidencia suficiente de congestión cardiogénica para iniciar un diurético en esta paciente con disnea?"
+decision_semiotica: "Las líneas B difusas bilaterales junto con signos clínicos de sobrecarga apoyan iniciar un diurético. Un perfil A discordante obliga a revisar la hipótesis."
+descriptores: [disnea, lineas-b, perfil-a, edema-pulmonar, insuficiencia-cardiaca]
 taller: taller-01-pulmon
 video_lure: ''
 video_archivo: ''
 sintetico: true
+composite: false
 consentimiento: no_aplica
+medios: []
 doi: null
-refs: [lichtenstein2008, volpicelli2012]
+refs: [lichtenstein2008, volpicelli2012, gargani2023, mcdonagh2021]
 licencia: CC-BY-4.0
 ---
 
-**Caso sintético con fines docentes.** La viñeta es ficticia y no corresponde a un paciente real. Las imágenes de Wikimedia Commons, cuando se incluyan, son ilustraciones independientes y no estudios del paciente ficticio; cada una conserva su crédito y licencia.
+**Caso sintético con fines docentes.** La viñeta es ficticia y no corresponde a un paciente real. Las imágenes de Wikimedia Commons, cuando se incluyan, son ilustraciones independientes y no estudios del paciente ficticio. Cada una conserva su crédito y licencia.
 
 ## Viñeta clínica
-(viñeta sintética pendiente de redacción)
+
+«Anoche tuve que dormir sentada». Una mujer de 72 años con insuficiencia
+cardíaca y enfermedad pulmonar obstructiva crónica llega a urgencias por
+disnea progresiva. En los últimos días ha ganado peso y le cuesta ponerse
+los zapatos. El inhalador de rescate apenas le ha aliviado.
+
+Está alerta, respira deprisa y tiene las extremidades calientes. Mantiene
+la presión arterial. Con el tronco elevado se aprecia ingurgitación yugular.
+Hay edema en ambos tobillos. Al auscultar predominan las sibilancias.
 
 ## El problema antes de la sonda
-El examen físico no distingue con fiabilidad al paciente húmedo del seco.
+
+Las sibilancias hacen pensar en una exacerbación obstructiva. La dificultad
+para acostarse, el aumento de peso y las yugulares visibles sugieren que
+también puede haber congestión. Ambas causas pueden coexistir.
+
+Mientras el equipo monitoriza a la paciente y atiende sus necesidades
+respiratorias, queda una decisión pendiente. **¿Hay suficiente evidencia
+de congestión para iniciar un diurético ahora?** [mcdonagh2021]
 
 ## La adquisición
-Sonda sobre espacio intercostal, buscar primero la línea pleural.
+
+Mantén a la paciente semisentada. Usa una sonda convexa con ajuste pulmonar.
+Colócala en sentido longitudinal y busca dos costillas con sus sombras.
+Entre ellas, un poco más profunda, identifica la línea pleural. Ajusta la
+profundidad para ver hasta dónde llegan los artefactos verticales.
+
+Explora las regiones anteriores y laterales de ambos lados, arriba y abajo.
+Compara zonas equivalentes durante varios ciclos respiratorios. En la
+primera ventana basal aparecen dos trazos brillantes. Antes de decidir,
+completa el barrido. [volpicelli2012] [gargani2023]
 
 ## El signo
-Ver `signo-lineas-b` y `signo-perfil-a`.
+
+En varias zonas anteriores y laterales de cada lado se ven tres o más
+trazos verticales que nacen en la línea pleural, alcanzan el fondo de la
+pantalla sin atenuarse y borran las líneas horizontales a su paso. Se
+mueven con el deslizamiento pleural. La línea pleural es regular.
+
+Son [líneas B](https://www.biosemiotics.net/lineas-b-ultrasonido-pulmonar/).
+Lo que cambia la interpretación es encontrarlas en grupos y distribuidas
+por ambos pulmones. Este patrón indica menor aireación periférica y es
+compatible con edema pulmonar. Su causa se aclara al volver a la cabecera
+de la paciente. [gargani2023]
 
 ## La bifurcación
-Uno se diuretiza. El otro empeora si lo diuretizas.
+
+**En esta paciente**, el patrón difuso bilateral concuerda con la ortopnea,
+la ganancia de peso y la ingurgitación yugular. La hipótesis principal es
+insuficiencia cardíaca aguda con sobrecarga de líquido. En urgencias,
+iniciaría un diurético de asa intravenoso y vigilaría la disnea, la presión
+arterial, la diuresis, la función renal y los electrolitos. También buscaría
+el desencadenante y reevaluaría el componente obstructivo. [mcdonagh2021]
+
+**¿Y si solo cambiara la ecografía?** Imagina que en ambos campos anteriores
+hay deslizamiento pleural y líneas horizontales equidistantes que repiten
+la línea pleural por reverberación. Es un
+[perfil A](https://www.biosemiotics.net/perfil-a-leer-el-pulmon-seco-sin-confundirlo-con-neumotorax/).
+Si tampoco hay líneas B difusas en las zonas laterales, el edema pulmonar
+pierde fuerza como explicación de la disnea. Las yugulares siguen ingurgitadas.
+Antes de atribuir todo a la obstrucción, revisaría la exploración, buscaría
+congestión sistémica y completaría la valoración cardíaca. El perfil A por
+sí solo no permite decidir si necesita un diurético o líquidos.
+[lichtenstein2008] [gargani2023] [mcdonagh2021]
 
 ## Los límites
-Falsos positivos heredados de `signo-lineas-b`: fibrosis, neumonía, SDRA.
+
+- **Distribución.** Unas pocas líneas B basales pueden verse en personas
+  sanas. Un grupo focal junto a una consolidación orienta a una causa local,
+  como neumonía. [gargani2023]
+- **Causa.** La fibrosis y el síndrome de dificultad respiratoria aguda
+  también producen líneas B bilaterales. Una pleura irregular y zonas
+  respetadas invitan a reconsiderar el origen cardiogénico. [gargani2023]
+- **Ventana.** Si no reconoces la pleura o no puedes valorar el
+  deslizamiento, registra la limitación. Para llamar perfil A a esa vista
+  necesitas comprobar el deslizamiento. Incluso un perfil A bien obtenido
+  puede acompañar a una embolia pulmonar. [lichtenstein2008]
 
 ## Pregunta al parlamento
-¿Cuál es tu umbral de líneas B por espacio para actuar?
+
+Si encontraras un perfil A en esta paciente, ¿qué dato buscarías para
+explicar la ingurgitación yugular antes de decidir sobre el diurético?
+
+## El puente a la práctica
+
+Con un tutor, compara dos barridos pulmonares completos. Detén cada uno
+tras la primera ventana y anota tu impresión. Al terminar, describe en
+qué zonas viste líneas B y si había deslizamiento. Explica en una frase
+qué cambió al explorar el otro lado y qué dato clínico necesitas para actuar.
