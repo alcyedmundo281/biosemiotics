@@ -57,8 +57,8 @@ cuantitativos de la Oleada 3.
 ## 2. Estado actual (lo ya publicado)
 
 El banco contiene **69 entidades**: 22 conceptos, 45 signos y 2 casos.
-El índice contiene 68 entidades, todas publicadas.
-Hay **1 borrador** de caso. Alcy aprobó la ficha de quiste ovárico el 2026-12-25. Ghost la publicó el 2026-12-26 a las 00:48:08 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de pólipos vesiculares el 2026-12-25. Ghost la publicó ese día a las 18:27:38 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de colecistitis alitiásica el 2026-12-22. Ghost la publicó el 2026-12-22 a las 21:33:24 en Bogotá y la envió a 13 suscriptores. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
+El índice contiene 69 entidades, todas publicadas.
+Los dos casos están publicados. Alcy aprobó el [caso de disnea](https://www.biosemiotics.net/disnea-en-pocus-bastan-las-lineas-b-para-iniciar-un-diuretico/) el 2026-12-26. Ghost lo publicó como e69 a las 08:45:26 en Bogotá y lo envió a 13 suscriptores. [DOI de e69](https://doi.org/10.5281/zenodo.25658429). Alcy aprobó la ficha de quiste ovárico el 2026-12-25. Ghost la publicó el 2026-12-26 a las 00:48:08 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de pólipos vesiculares el 2026-12-25. Ghost la publicó ese día a las 18:27:38 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de colecistitis alitiásica el 2026-12-22. Ghost la publicó el 2026-12-22 a las 21:33:24 en Bogotá y la envió a 13 suscriptores. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
 Hay 45 signos con URL pública. ONSD fue revisado y publicado el
 2026-10-10, con envío por email a 12 suscriptores e imagen de Wikimedia Commons.
 Tiroides fue publicada el 2026-10-22 con imagen atribuida de Wikimedia Commons.
@@ -331,7 +331,7 @@ Cada cifra, verificada contra PubMed antes de publicar. Cada signo, con su secci
 - Oleada 1 completada: **8 de 8 signos**
 - Oleada 2 **escrita completa: 8 de 8 signos** (8 publicados, 0 esperando URL). La fila «colección/absceso, hernia complicada» se desdobló en dos: son dos significantes y dos decisiones distintas
 - Conceptos base pendientes de las oleadas 1–3: **0** — Doppler y «Cuantificación y sus límites» escritos y validados. **La Oleada 3 está completa**
-- Concepto base POCUS en la embarazada: **publicado**. El bloque de embarazo temprano está publicado completo. Hay **68 fichas publicadas**, incluida la de quiste ovárico. La primera edición conserva sus **56 fichas hasta el 2026-11-13**.
+- Concepto base POCUS en la embarazada: **publicado**. El bloque de embarazo temprano está publicado completo. Hay **69 fichas publicadas**, incluidos ambos casos clínicos. La primera edición conserva sus **56 fichas hasta el 2026-11-13**.
 - FAST/eFAST **completo**: 4 ventanas nuevas (Morrison, esplenorrenal, Douglas, hemotórax) + el nodo integrador `protocolo-fast` como concepto de técnica; pericardio y neumotórax se reutilizan de la Oleada 1
 - El banco superó las **~48 entidades** proyectadas; coartación aórtica
   cierra la Oleada 3. Con quiste ovárico se completaron los 45 signos del banco.
