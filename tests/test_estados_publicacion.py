@@ -75,14 +75,14 @@ class EstadosPublicacionTest(unittest.TestCase):
             build.estado_publicacion(e)
 
     def test_sqlite_conserva_borradores_y_deriva_booleano(self):
-        ent = build.cargar(REPO)
+        ent = [self.caso if e["id"] == self.caso["id"] else e for e in build.cargar(REPO)]
         self.raiz.joinpath("build").mkdir()
         ruta = build.build_sqlite(ent, self.raiz / "build")
         with closing(sqlite3.connect(ruta)) as db:
             self.assertEqual(db.execute("SELECT COUNT(*) FROM entidad").fetchone()[0], len(ent))
             self.assertEqual(db.execute("SELECT COUNT(*) FROM entidad WHERE publicado=1").fetchone()[0],
                              len(build.seleccionar_publicables(ent, True)))
-            self.assertEqual(db.execute("SELECT estado,publicado FROM entidad WHERE tipo='caso'").fetchone(),
+            self.assertEqual(db.execute("SELECT estado,publicado FROM entidad WHERE id=?", (self.caso["id"],)).fetchone(),
                              ("borrador", 0))
             self.assertEqual(db.execute("SELECT COUNT(*) FROM entidad WHERE fecha_revision IS NOT NULL").fetchone()[0],
                              sum(bool(e.get("fecha_revision")) for e in ent))
