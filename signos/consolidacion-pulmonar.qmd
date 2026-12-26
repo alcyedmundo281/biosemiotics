@@ -1,6 +1,7 @@
 ---
-estado: borrador
-fecha_revision: null
+estado: revisado
+fecha_revision: 2026-12-26
+revisado_por: Alcy Torres
 ghost_id: null
 id: signo-consolidacion-pulmonar
 tipo: signo
@@ -35,7 +36,17 @@ falsos_positivos:
   - "Hígado o bazo interpretados como pulmón al perder de vista el diafragma."
   - "Artefacto en espejo del hígado por encima del diafragma."
   - "Derrame pleural con ecos internos confundido con tejido pulmonar."
-medios: []
+medios:
+  - tipo: imagen
+    destacada: true
+    id: "wikimedia:Prospective-application-of-clinician-performed-lung-ultrasonography-during-the-2009-H1N1-influenza-2036-7902-4-16-S3.ogv"
+    descripcion: "Consolidación pulmonar subpleural con pequeños focos brillantes en una vista anterior derecha"
+    credito: "Tsung J, Kessler D y Shah V (fotograma del segundo 4)"
+    fuente: "Wikimedia Commons"
+    fuente_url: "https://commons.wikimedia.org/wiki/File:Prospective-application-of-clinician-performed-lung-ultrasonography-during-the-2009-H1N1-influenza-2036-7902-4-16-S3.ogv"
+    licencia_img: "CC BY 2.0"
+    licencia_url: "https://creativecommons.org/licenses/by/2.0/"
+    archivo_local: "assets/img/consolidacion-pulmonar.png"
 refs: [blanco2016, demi2023, buda2020pulmon, volpicelli2026]
 tags: [pocus, pulmon, consolidacion-pulmonar]
 licencia: CC-BY-4.0

@@ -56,8 +56,8 @@ cuantitativos de la Oleada 3.
 
 ## 2. Estado actual (lo ya publicado)
 
-El banco contiene **70 entidades** (22 conceptos, 46 signos y 2 casos). La consolidación pulmonar está en borrador.
-El índice contiene 69 entidades, todas publicadas.
+El banco contiene **70 entidades** (22 conceptos, 46 signos y 2 casos). La ficha de consolidación pulmonar está revisada y pendiente de publicación.
+El índice contiene 70 entidades, 69 con URL pública y una revisada sin URL.
 Los dos casos están publicados. Alcy aprobó el [caso de disnea](https://www.biosemiotics.net/disnea-en-pocus-bastan-las-lineas-b-para-iniciar-un-diuretico/) el 2026-12-26. Ghost lo publicó como e69 a las 08:45:26 en Bogotá y lo envió a 13 suscriptores. [DOI de e69](https://doi.org/10.5281/zenodo.25658429). Alcy aprobó la ficha de quiste ovárico el 2026-12-25. Ghost la publicó el 2026-12-26 a las 00:48:08 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de pólipos vesiculares el 2026-12-25. Ghost la publicó ese día a las 18:27:38 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de colecistitis alitiásica el 2026-12-22. Ghost la publicó el 2026-12-22 a las 21:33:24 en Bogotá y la envió a 13 suscriptores. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
 Hay 45 signos con URL pública. ONSD fue revisado y publicado el
 2026-10-10, con envío por email a 12 suscriptores e imagen de Wikimedia Commons.
@@ -291,7 +291,7 @@ de publicación asigna el número definitivo al publicar en Ghost.
 
 | Orden previsto | Tema | Tipo | Sistema y órgano de referencia | Nivel |
 |---|---|---|---|---|
-| e70 | [Consolidación pulmonar en POCUS](signos/consolidacion-pulmonar.qmd) · borrador para revisión clínica | Signo | respiratorio · pulmon | principiante |
+| e70 | [Consolidación pulmonar en POCUS](signos/consolidacion-pulmonar.qmd) · revisión clínica aprobada el 2026-12-26 | Signo | respiratorio · pulmon | principiante |
 | e71 | Broncograma aéreo dinámico y estático | Signo | respiratorio · pulmon | intermedio |
 | e72 | Neumonía o atelectasia ante una consolidación basal | Caso | respiratorio · pulmon | intermedio |
 | e73 | Ascitis en POCUS | Signo | digestivo · higado (ventana perihepática) | principiante |
