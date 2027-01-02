@@ -724,20 +724,37 @@ e. **Search Console.** En la propiedad `https://www.biosemiotics.net/`,
    detente y avisa a Alcy. Hay un cupo diario (referencia operativa de unas
    diez solicitudes). Registra el resultado de cada solicitud. Google
    decide cuándo rastrea e indexa. [Guía de Google](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
-f. **ORCID.** Genera un archivo de una sola entrada con
-   `python scripts/bibtex_seriado.py --id ID --salida build/biosemiotica-ficha.bib`.
-   El exportador exige autoría explícita en cada ficha seleccionada. Para
-   exportar una ficha nueva mientras se revisa la autoría histórica, usa
-   `--id` para seleccionar solo su entrada.
-   Comprueba la clave `biosemiotica2026e{n}` para 2026 (año UTC real para
-   otros volúmenes), la raya U+2014 del nombre del seriado, ISSN, volumen,
-   localizador `e{n}`, URL de Ghost y DOI de versión. Busca por título,
-   URL y DOI actual y anterior en ORCID. Con aprobación, importa el BibTeX
-   solo si falta la obra. Si existe y es editable, actualiza su cita y el
-   identificador DOI con relación Self y URL del resolver. Si la controla
-   otra fuente, informa la discrepancia y evita duplicados. Verifica el
-   resultado guardado y su visibilidad sin cambiar la privacidad.
-   [Guía de ORCID](https://support.orcid.org/hc/en-us/articles/360006894794-Importing-works-from-a-BibTeX-file).
+f. **ORCID mediante DataCite Commons.** Completa esta comprobación para cada
+   ficha nueva antes de congelar el PR padre. Conserva la revista y su ISSN
+   3144-7813. DataCite [excluye de ORCID Auto-Update](https://support.datacite.org/docs/orcid-auto-update-not-working)
+   los DOI con relación `IsPartOf`, incluso cuando identifica el ISSN.
+
+   1. Genera una referencia de control con
+      `python scripts/bibtex_seriado.py --id ID --salida build/biosemiotica-ficha.bib`.
+      Coteja la clave `biosemioticaAAAAeN` (año UTC), autoría explícita, título,
+      revista con raya U+2014, ISSN, volumen, eN, URL de Ghost y DOI de versión.
+      En DataCite confirma el estado `findable`, el ORCID del creador y la
+      relación `IsPartOf` con el ISSN. Si hay discrepancias, informa y detén el alta.
+   2. En la cuenta ORCID correcta revisa todas las páginas de obras, incluidas
+      las privadas y las versiones agrupadas. Compara título, URL canónica y
+      DOI actual y anteriores, sin distinguir mayúsculas ni prefijos de
+      resolución. Si existe, conserva la obra y registra su fuente. Si solo
+      coincide el DOI de concepto, hay una coincidencia parcial o no puedes
+      revisar la cuenta completa, aclara la duda antes de añadir nada.
+      Commons puede ofrecer el botón de alta para una obra de otra fuente.
+   3. Solo si falta y con aprobación vigente de Alcy, abre el DOI de versión
+      en [DataCite Commons](https://commons.datacite.org/). Comprueba la cuenta,
+      el título y el DOI. Espera el estado de vinculación y usa una sola vez
+      [Add to ORCID Record](https://support.datacite.org/docs/orcid-claiming).
+      Se requiere *Link Works to ORCID* en DataCite Profiles. Si ya figura
+      vinculada, pasa a verificar. Ante un error o demora, vuelve a consultar
+      ORCID antes de reintentar. No importes además el BibTeX.
+   4. Recarga ORCID. Verifica una sola obra, DOI de versión, título, autor,
+      fecha, tipo, fuente y visibilidad sin cambiar la privacidad. Informa
+      si ORCID muestra Zenodo u omite revista, volumen, eN o ISSN. Conserva
+      los metadatos originales y evita duplicar la obra para completar campos.
+      Registra en el informe el DOI y el resultado (existente, añadida y
+      verificada o pendiente con motivo). Al reanudar, repite la búsqueda.
 g. **Informe.** Adjunta URL y versión de Zenodo, DOI, estado DataCite,
    enlaces de Pages y Ghost, páginas y SHA-256, commit del despliegue,
    resultado de ORCID y Search Console por URL. Indica pendientes.

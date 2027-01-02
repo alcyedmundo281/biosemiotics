@@ -185,9 +185,14 @@ usar `--piloto`. Comprueba las autorizaciones externas y reanuda desde el
   `python scripts/verificar_scholar.py verificar --id ID`.
 - [ ] Solicita la indexación autorizada de las URL de Ghost y Pages en
   sus propiedades de Search Console. Comprueba Scholar por separado.
-- [ ] Genera `python scripts/bibtex_seriado.py --id ID --salida build/biosemiotica-ficha.bib`.
-  En ORCID busca antes de importar. Actualiza DOI, URL del DOI y BibTeX
-  en la obra existente o importa una sola entrada si falta. Verifica.
+- [ ] Sigue el paso f de `CLAUDE.md`. Genera el BibTeX de control con
+  `python scripts/bibtex_seriado.py --id ID --salida build/biosemiotica-ficha.bib`.
+  Confirma el DOI de versión `findable`, el ORCID y el ISSN 3144-7813
+  en `IsPartOf`. Conserva esa relación aunque impida la carga automática.
+- [ ] Busca por DOI, título y URL en toda la cuenta ORCID. Si falta la obra
+  y hay autorización, usa **Add to ORCID Record** en DataCite Commons
+  una sola vez. Si hay dudas, detente. No dupliques el alta con BibTeX.
+  Verifica la obra en ORCID y registra fuente, visibilidad y discrepancias.
 - [ ] Retoma los pasos 4 y 5 de «Después de publicar». El proveedor
   regenera el índice en el PR hijo una vez congelado el DOI del padre.
 
