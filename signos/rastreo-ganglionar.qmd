@@ -1,5 +1,6 @@
 ---
 estado: publicado
+doi_articulo: "10.5281/zenodo.25901840"
 numero: 64
 volumen: 1
 fecha_publicacion: "2026-12-13T02:12:56.000Z"
@@ -51,6 +52,8 @@ tags: [rastreo-ganglionar, pocus, extensiones]
 autores:
   - nombre: Alcy Edmundo
     apellido: Torres Guerrero
+    orcid: '0000-0002-9742-375X'
+    afiliacion: Powersemiotics
 licencia: CC-BY-4.0
 ---
 

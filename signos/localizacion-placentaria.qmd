@@ -1,5 +1,6 @@
 ---
 estado: publicado
+doi_articulo: "10.5281/zenodo.25901977"
 numero: 60
 volumen: 1
 fecha_publicacion: "2026-11-21T03:15:45.000Z"
@@ -49,7 +50,12 @@ refs: [derobertis2026pocusob, khalil2024tercertrimestre, jauniaux2026placenta, w
 tags: [pocus, obstetricia, embarazo, localizacion-placentaria]
 fecha: 2026-11-20
 actualizado: 2026-11-20
-licencia: CC BY 4.0
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+    orcid: '0000-0002-9742-375X'
+    afiliacion: Powersemiotics
+licencia: CC-BY-4.0
 ---
 
 ## La pregunta clínica

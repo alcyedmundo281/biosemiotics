@@ -1,5 +1,6 @@
 ---
 estado: publicado
+doi_articulo: "10.5281/zenodo.25901982"
 numero: 57
 volumen: 1
 fecha_publicacion: "2026-11-16T01:04:59.000Z"
@@ -50,7 +51,12 @@ refs: [derobertis2026pocusob, aium2024obstetrico, carvalho2023cardiofetal]
 tags: [pocus, obstetricia, embarazo, actividad-cardiaca-fetal, modo-m]
 fecha: 2026-11-14
 actualizado: 2026-11-14
-licencia: CC BY 4.0
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+    orcid: '0000-0002-9742-375X'
+    afiliacion: Powersemiotics
+licencia: CC-BY-4.0
 ---
 
 ## La pregunta clínica

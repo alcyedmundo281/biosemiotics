@@ -1,5 +1,6 @@
 ---
 estado: publicado
+doi_articulo: "10.5281/zenodo.25901968"
 numero: 62
 volumen: 1
 fecha_publicacion: "2026-12-01T12:53:30.000Z"
@@ -48,7 +49,12 @@ refs: [amin2023ait, aium2026cerebrovascular, gornik2021duplex, touboul2012mannhe
 tags: [pocus, vascular, carotidas, doppler]
 fecha: 2026-12-01
 actualizado: 2026-12-01
-licencia: CC BY 4.0
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+    orcid: '0000-0002-9742-375X'
+    afiliacion: Powersemiotics
+licencia: CC-BY-4.0
 ---
 
 ## La pregunta clínica

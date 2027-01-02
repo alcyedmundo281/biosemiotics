@@ -1,5 +1,6 @@
 ---
 estado: publicado
+doi_articulo: "10.5281/zenodo.25901978"
 numero: 58
 volumen: 1
 fecha_publicacion: "2026-11-19T22:51:44.000Z"
@@ -48,7 +49,12 @@ refs: [derobertis2026pocusob, nassar2006presentacion, aium2024obstetrico, kato20
 tags: [pocus, obstetricia, embarazo, presentacion-fetal]
 fecha: 2026-11-19
 actualizado: 2026-11-19
-licencia: CC BY 4.0
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+    orcid: '0000-0002-9742-375X'
+    afiliacion: Powersemiotics
+licencia: CC-BY-4.0
 ---
 
 ## La pregunta clínica
