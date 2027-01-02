@@ -56,7 +56,7 @@ cuantitativos de la Oleada 3.
 
 ## 2. Estado actual (lo ya publicado)
 
-El banco contiene **70 entidades** (22 conceptos, 46 signos y 2 casos). Ghost publicó la [consolidación pulmonar](https://www.biosemiotics.net/consolidacion-pulmonar-en-pocus-por-que-el-pulmon-se-parece-al-higado/) como e70 el 2026-12-26 a las 13:32:44 en Bogotá y la envió a 13 suscriptores. [DOI de e70](https://doi.org/10.5281/zenodo.25665239).
+El banco contiene **71 entidades** (22 conceptos, 47 signos y 2 casos): 70 publicadas y el broncograma aéreo en borrador. Ghost publicó la [consolidación pulmonar](https://www.biosemiotics.net/consolidacion-pulmonar-en-pocus-por-que-el-pulmon-se-parece-al-higado/) como e70 el 2026-12-26 a las 13:32:44 en Bogotá y la envió a 13 suscriptores. [DOI de e70](https://doi.org/10.5281/zenodo.25665239).
 El índice contiene 70 entidades, todas publicadas.
 Los dos casos están publicados. Alcy aprobó el [caso de disnea](https://www.biosemiotics.net/disnea-en-pocus-bastan-las-lineas-b-para-iniciar-un-diuretico/) el 2026-12-26. Ghost lo publicó como e69 a las 08:45:26 en Bogotá y lo envió a 13 suscriptores. [DOI de e69](https://doi.org/10.5281/zenodo.25658429). Alcy aprobó la ficha de quiste ovárico el 2026-12-25. Ghost la publicó el 2026-12-26 a las 00:48:08 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de pólipos vesiculares el 2026-12-25. Ghost la publicó ese día a las 18:27:38 en Bogotá y la envió a 13 suscriptores. Alcy aprobó la ficha de colecistitis alitiásica el 2026-12-22. Ghost la publicó el 2026-12-22 a las 21:33:24 en Bogotá y la envió a 13 suscriptores. Alcy aprobó rastreo ganglionar el 2026-12-12. Ghost lo publicó a las 21:12:56 en Bogotá y lo envió a 13 suscriptores.
 Hay 46 signos con URL pública. ONSD fue revisado y publicado el
@@ -292,7 +292,7 @@ de publicación asigna el número definitivo al publicar en Ghost.
 | Orden previsto | Tema | Tipo | Sistema y órgano de referencia | Nivel |
 |---|---|---|---|---|
 | e70 | [Consolidación pulmonar en POCUS](signos/consolidacion-pulmonar.qmd) · revisión clínica aprobada el 2026-12-26 · [publicada](https://www.biosemiotics.net/consolidacion-pulmonar-en-pocus-por-que-el-pulmon-se-parece-al-higado/) | Signo | respiratorio · pulmon | principiante |
-| e71 | Broncograma aéreo dinámico y estático | Signo | respiratorio · pulmon | intermedio |
+| e71 | [Broncograma aéreo dinámico y estático](signos/broncograma-aereo.qmd) · borrador pendiente de revisión clínica | Signo | respiratorio · pulmon | intermedio |
 | e72 | Neumonía o atelectasia ante una consolidación basal | Caso | respiratorio · pulmon | intermedio |
 | e73 | Ascitis en POCUS | Signo | digestivo · higado (ventana perihepática) | principiante |
 | e74 | Esteatosis hepática | Signo | digestivo · higado | principiante |
@@ -371,8 +371,8 @@ Oleada 1 y las rutas avanzadas que reutilizarán esos conceptos.
 Cada cifra, verificada contra PubMed antes de publicar. Cada signo, con su sección de límites ("dónde NO confiar"). El orden por oleada mantiene vivo el mensaje: *empezar es más fácil de lo que te dijeron.*
 
 ### Conteo
-- Banco actual: **70 entidades** (22 conceptos, 46 signos y 2 casos)
-- Signos publicados: **46 de 46**. Se publicaron quiste ovárico y pólipos vesiculares. Rastreo ganglionar publicado; arterial periférico publicado; carótidas publicada; actividad cardíaca fetal, presentación fetal y líquido amniótico publicados; coartación aórtica publicada; tiroides publicada; vaina del nervio óptico publicada; pancreatitis publicada
+- Banco actual: **71 entidades** (22 conceptos, 47 signos y 2 casos); broncograma aéreo en borrador
+- Signos publicados: **46 de 47**; broncograma aéreo pendiente de revisión clínica. Se publicaron quiste ovárico y pólipos vesiculares. Rastreo ganglionar publicado; arterial periférico publicado; carótidas publicada; actividad cardíaca fetal, presentación fetal y líquido amniótico publicados; coartación aórtica publicada; tiroides publicada; vaina del nervio óptico publicada; pancreatitis publicada
 - Conceptos esperando URL de Ghost: **0**
 - Conceptos en borrador: **0**; embarazo temprano no concluyente está publicado
 - Oleada 1 completada: **8 de 8 signos**
