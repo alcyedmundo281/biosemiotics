@@ -1511,11 +1511,12 @@
    "id": "signo-broncograma-aereo",
    "tipo": "signo",
    "titulo": "Broncograma aéreo en POCUS: ¿se mueve el aire o todo el pulmón?",
-   "estado": "revisado",
+   "estado": "publicado",
    "fecha_revision": "2027-01-01",
-   "ghost_id": null,
+   "ghost_id": "6b389a1252bfe20001f9e14e",
    "ghost_sha256": "6bde4da977e1aebfa76d55a3c77f63ce32218fbdd977a4e2676232cf67b92249",
    "titulo_en": "Air bronchograms on point-of-care ultrasound: is the air moving or the whole lung?",
+   "url": "https://www.biosemiotics.net/broncograma-aereo-en-pocus-se-mueve-el-aire-o-todo-el-pulmon/",
    "abstract": "Dentro de una consolidación, los puntos o ramas brillantes pueden desplazarse con la inspiración respecto del tejido que los rodea. Ese broncograma dinámico favorece neumonía frente a atelectasia obstructiva y orienta la evaluación clínica. Si permanece estático, la infección sigue siendo posible. Observa una secuencia respiratoria: el movimiento de toda la consolidación puede simular el signo y una fotografía no permite clasificarlo.\n",
    "sistema": "respiratorio",
    "organo": "pulmon",
@@ -1576,6 +1577,25 @@
      "afiliacion": "Universidad Central del Ecuador"
     }
    ],
+   "medios": [
+    {
+     "tipo": "imagen",
+     "destacada": true,
+     "id": "wikimedia:Portable-bedside-ultrasound-the-visual-stethoscope-of-the-21st-century-1757-7241-20-18-S5.ogv",
+     "descripcion": "Consolidación pulmonar con ecos brillantes en su interior; esta imagen fija no demuestra movimiento del aire bronquial",
+     "credito": "Gillman LM y Kirkpatrick AW; miniatura servida por Wikimedia Commons",
+     "fuente": "Wikimedia Commons",
+     "fuente_url": "https://commons.wikimedia.org/wiki/File:Portable-bedside-ultrasound-the-visual-stethoscope-of-the-21st-century-1757-7241-20-18-S5.ogv",
+     "licencia_img": "CC BY 2.0",
+     "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+     "archivo_local": "assets/img/broncograma-aereo.jpg",
+     "adaptacion": "Miniatura de vídeo generada por Wikimedia Commons; conservada sin modificaciones locales",
+     "original_local": "assets/img/broncograma-aereo-original.ogv",
+     "referencia": "gillman2012"
+    }
+   ],
+   "n_loops": 0,
+   "n_imagenes": 1,
    "refs": [
     "lichtenstein2009broncograma",
     "haaksma2022",
