@@ -1,13 +1,16 @@
 ---
-estado: revisado
+estado: publicado
+numero: 71
+volumen: 2
+fecha_publicacion: "2027-01-02T06:54:12.000Z"
 fecha_revision: 2027-01-01
 revisado_por: Alcy Torres
-ghost_id: null
+ghost_id: "6b389a1252bfe20001f9e14e"
 id: signo-broncograma-aereo
 tipo: signo
 titulo: "Broncograma aéreo en POCUS: ¿se mueve el aire o todo el pulmón?"
 titulo_en: "Air bronchograms on point-of-care ultrasound: is the air moving or the whole lung?"
-url: ""
+url: "https://www.biosemiotics.net/broncograma-aereo-en-pocus-se-mueve-el-aire-o-todo-el-pulmon/"
 doi: null
 abstract: >
   Dentro de una consolidación, los puntos o ramas brillantes pueden desplazarse
