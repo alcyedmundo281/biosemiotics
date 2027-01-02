@@ -684,13 +684,26 @@ a. **Post Header.** Usa los fragmentos generados en D para esta versión.
    | `citation_language` | es |
    | `citation_doi` | `doi_articulo` de la versión publicada, si existe |
 
-   En Ghost Starter incluye al inicio un único enlace «Descargar artículo
-   en PDF» a la URL estable de Pages con eN y el número real de páginas.
-   En Post Footer enlaza la ficha académica «PDF académico y DOI · eN».
-   Conserva el pie de imagen y el código ajeno. Actualiza enlaces existentes
-   en su sitio mediante **Update** sin reenviar el boletín. Comprueba ambos
-   enlaces y la ausencia de DOI obsoletos en el HTML público. Mantén
-   `citation_pdf_url` en el dominio del PDF.
+   **Descarga en Ghost y copia académica en Pages.** Para cada ficha:
+
+   1. En el registro público de Zenodo que resuelve el DOI de versión,
+      copia el enlace de descarga del PDF definitivo. La forma habitual es
+      `https://zenodo.org/records/{registro}/files/{archivo}?download=1`.
+      Usa el nombre real del archivo. No lo deduzcas de eN ni uses el DOI
+      de concepto. Verifica sin sesión que devuelve HTTP 200 y bytes PDF
+      con el mismo SHA-256 que el original y la copia de Pages. Si falla,
+      conserva el enlace vigente e informa la discrepancia.
+   2. En Ghost Starter deja al inicio un único enlace «Descargar artículo
+      en PDF» a esa descarga de Zenodo con eN y el número real de páginas.
+      En Post Footer conserva «PDF académico y DOI · eN» hacia
+      `https://atlas.biosemiotics.net/eN/`. El PDF de Scholar y la etiqueta
+      `citation_pdf_url` de la página académica siguen en Pages según D.
+   3. Para cambiar solo el destino, edita el enlace existente en su sitio.
+      Conserva texto, pie de imagen, DOI, etiquetas de cita y código ajeno.
+      Guarda con **Update** sin reenviar el boletín. Revisa en el HTML
+      público que hay una descarga y un enlace académico, ambos correctos.
+      Sigue la URL publicada, incluidos los parámetros añadidos por Ghost,
+      y coteja la huella del PDF. Registra ambos destinos en el informe.
 
 b. **Autoría.** Comprueba las etiquetas de autor y el byline visible. Las etiquetas
    salen de `autores` en el orden del banco, en formato `Apellido, Nombre`.
