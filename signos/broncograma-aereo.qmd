@@ -40,7 +40,7 @@ autores:
     orcid: "0000-0002-9742-375X"
     afiliacion: "Universidad Central del Ecuador"
 medios: []
-refs: [lichtenstein2009broncograma, haaksma2022, lyzniak2023, buda2020pulmon]
+refs: [lichtenstein2009broncograma, haaksma2022, lyzniak2023, buda2020pulmon, gillman2012]
 tags: [pocus, pulmon, broncograma-aereo]
 licencia: CC-BY-4.0
 ---

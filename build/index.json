@@ -1514,7 +1514,7 @@
    "estado": "revisado",
    "fecha_revision": "2027-01-01",
    "ghost_id": null,
-   "ghost_sha256": "f6901f49cf5b9ebddfdc45ed847acefa69c71813a4606e51421f8b715aee7e68",
+   "ghost_sha256": "6bde4da977e1aebfa76d55a3c77f63ce32218fbdd977a4e2676232cf67b92249",
    "titulo_en": "Air bronchograms on point-of-care ultrasound: is the air moving or the whole lung?",
    "abstract": "Dentro de una consolidación, los puntos o ramas brillantes pueden desplazarse con la inspiración respecto del tejido que los rodea. Ese broncograma dinámico favorece neumonía frente a atelectasia obstructiva y orienta la evaluación clínica. Si permanece estático, la infección sigue siendo posible. Observa una secuencia respiratoria: el movimiento de toda la consolidación puede simular el signo y una fotografía no permite clasificarlo.\n",
    "sistema": "respiratorio",
@@ -1580,9 +1580,10 @@
     "lichtenstein2009broncograma",
     "haaksma2022",
     "lyzniak2023",
-    "buda2020pulmon"
+    "buda2020pulmon",
+    "gillman2012"
    ],
-   "n_refs": 4
+   "n_refs": 5
   },
   {
    "id": "signo-carotidas",
