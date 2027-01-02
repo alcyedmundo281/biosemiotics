@@ -497,7 +497,7 @@
    "url": "https://www.biosemiotics.net/embarazo-temprano-limites-de-una-exploracion-no-concluyente/",
    "abstract": "Una exploración transabdominal puede terminar sin responder la pregunta clínica. Reconocer esa incertidumbre permite separar la limitación de la imagen, la localización pendiente y la actividad cardíaca no documentada. Este concepto enseña a conservar lo observado, explicar lo que falta y organizar la evaluación siguiente. Los síntomas y la estabilidad orientan la urgencia; una imagen insuficiente no demuestra normalidad ni pérdida gestacional.\n",
    "nivel": "principiante",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "revisado_por": "Alcy Torres",
    "tags": [
     "obstetrico",
@@ -506,7 +506,10 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [
@@ -1182,7 +1185,7 @@
    "significante": "Movimiento cardíaco repetitivo localizado en el tórax fetal, visible en modo B y registrable como un trazado temporal en modo M",
    "significado": "Actividad mecánica del corazón fetal durante el intervalo observado; no equivale a una evaluación del bienestar fetal",
    "umbral": "Esta ficha no utiliza un número aislado para declarar bienestar, indicar el alta o diagnosticar muerte fetal",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "revisado_por": "Alcy Torres",
    "fecha": "2026-11-14",
    "actualizado": "2026-11-14",
@@ -1212,7 +1215,10 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [
@@ -1450,7 +1456,7 @@
    "significante": "Señal Doppler distal no detectable o espectro amortiguado con ascenso sistólico lento, en una arteria identificada y tras comprobar la técnica",
    "significado": "Sospecha de flujo arterial distal comprometido que debe interpretarse con la cronología y el examen de la extremidad",
    "umbral": "Índice tobillo-brazo en reposo ≤0,90 anormal y >1,40 no compresible, según la guía ACC/AHA 2024",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "revisado_por": "Alcy Torres",
    "fecha": "2026-12-07",
    "actualizado": "2026-12-07",
@@ -1482,7 +1488,8 @@
     {
      "nombre": "Alcy Edmundo",
      "apellido": "Torres Guerrero",
-     "orcid": "0000-0002-9742-375X"
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [
@@ -1623,7 +1630,7 @@
    "significante": "Placa que reduce la luz de la carótida interna con aceleración focal del flujo en el mismo segmento",
    "significado": "Sospecha de estenosis aterosclerótica cuya gravedad requiere un estudio vascular completo",
    "umbral": "En dúplex formal, la IAC usa 180 cm/s de velocidad sistólica pico como referencia para una estenosis de al menos el 50 % de la carótida interna, en conjunto con la placa y los parámetros Doppler complementarios",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "revisado_por": "Alcy Torres",
    "fecha": "2026-12-01",
    "actualizado": "2026-12-01",
@@ -1653,7 +1660,10 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [
@@ -2762,7 +2772,7 @@
    "pregunta_clinica": "¿Puedo demostrar un embarazo en localización intrauterina normal con esta exploración transabdominal?",
    "significante": "Saco con saco vitelino o embrión, cuya relación con el endometrio y la anatomía uterina se reconoce en dos planos.",
    "significado": "Gestación identificada; la localización intrauterina normal requiere comprobar el sitio de implantación.",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "revisado_por": "Alcy Torres",
    "decision": "Documentar lo demostrado e integrar los síntomas; si la localización no es concluyente, asegurar evaluación obstétrica y continuidad del estudio. La inestabilidad requiere atención urgente.",
    "sonda": [
@@ -2787,7 +2797,10 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [
@@ -3954,7 +3967,7 @@
    "significante": "Mayor distancia vertical entre los bordes de un bolsillo amniótico de al menos 1 cm de ancho, libre de cordón y partes fetales",
    "significado": "Estimación semicuantitativa de la cantidad de líquido amniótico en una gestación única",
    "umbral": "Criterios ISUOG para el bolsillo vertical más profundo en gestación única: ≤ 2 cm, disminuido; > 2 y ≤ 8 cm, intervalo de referencia; > 8 cm, aumentado",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "revisado_por": "Alcy Torres",
    "fecha": "2026-11-19",
    "actualizado": "2026-11-19",
@@ -3983,7 +3996,10 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [
@@ -4029,7 +4045,7 @@
    "significante": "Borde placentario más próximo al cuello y orificio cervical interno identificados en un barrido del segmento uterino inferior",
    "significado": "Relación visible entre la placenta y el orificio cervical interno; puede sugerir inserción baja, previa o quedar indeterminada",
    "umbral": "El umbral de 20 mm pertenece a la evaluación obstétrica formal; una distancia transabdominal aislada no descarta inserción baja",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "revisado_por": "Alcy Torres",
    "fecha": "2026-11-20",
    "actualizado": "2026-11-20",
@@ -4058,7 +4074,10 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [
@@ -4484,7 +4503,7 @@
    "pregunta_clinica": "¿Qué parte fetal está más próxima a la entrada de la pelvis materna?",
    "significante": "Cabeza, tronco y polo pélvico fetal identificados durante el barrido en relación con el segmento uterino inferior",
    "significado": "Situación fetal y parte que se orienta hacia la entrada de la pelvis materna durante la exploración",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "revisado_por": "Alcy Torres",
    "fecha": "2026-11-19",
    "actualizado": "2026-11-19",
@@ -4513,7 +4532,10 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [
@@ -4683,7 +4705,9 @@
    "autores": [
     {
      "nombre": "Alcy Edmundo",
-     "apellido": "Torres Guerrero"
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [
@@ -5387,7 +5411,7 @@
    "abstract": "Una gestante del tercer trimestre consulta por sangrado vaginal. En el barrido transabdominal se observa actividad cardíaca fetal y una placenta posterior, pero la sombra fetal oculta el borde inferior. La relación con el orificio cervical interno queda indeterminada. El caso enseña a comunicar ese límite al equipo receptor, mantener la derivación obstétrica urgente y diferir el tacto vaginal digital mientras siga siendo posible una placenta previa.\n",
    "organo": "utero",
    "nivel": "intermedio",
-   "licencia": "CC BY 4.0",
+   "licencia": "CC-BY-4.0",
    "sintetico": true,
    "revisado_por": "Alcy Torres",
    "fecha": "2026-11-24",
@@ -5407,7 +5431,10 @@
    ],
    "autores": [
     {
-     "nombre": "Alcy Torres"
+     "nombre": "Alcy Edmundo",
+     "apellido": "Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Powersemiotics"
     }
    ],
    "medios": [

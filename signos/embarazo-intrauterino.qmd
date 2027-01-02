@@ -1,5 +1,6 @@
 ---
 estado: publicado
+doi_articulo: "10.5281/zenodo.25901984"
 numero: 55
 fecha_publicacion: "2026-11-03T22:18:45.000+00:00"
 fecha_revision: 2026-11-03
@@ -53,7 +54,12 @@ tags:
 - obstetrico
 - embarazo-temprano
 - genitourinario
-licencia: CC BY 4.0
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+    orcid: '0000-0002-9742-375X'
+    afiliacion: Powersemiotics
+licencia: CC-BY-4.0
 ---
 
 ## La pregunta clínica

@@ -1,5 +1,6 @@
 ---
 estado: publicado
+doi_articulo: "10.5281/zenodo.25901983"
 numero: 56
 fecha_publicacion: "2026-11-03T23:10:01.000+00:00"
 fecha_revision: 2026-11-03
@@ -51,7 +52,12 @@ medios:
   licencia_img: 'CC BY-SA 3.0'
   licencia_url: 'https://creativecommons.org/licenses/by-sa/3.0/'
   archivo_local: 'assets/img/embarazo-no-concluyente-commons.png'
-licencia: CC BY 4.0
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+    orcid: '0000-0002-9742-375X'
+    afiliacion: Powersemiotics
+licencia: CC-BY-4.0
 ---
 
 ## La pregunta que sigue abierta

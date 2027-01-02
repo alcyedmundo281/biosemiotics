@@ -1,5 +1,6 @@
 ---
 estado: publicado
+doi_articulo: "10.5281/zenodo.25901969"
 numero: 61
 volumen: 1
 fecha_publicacion: "2026-11-25T02:19:23.000Z"
@@ -41,7 +42,12 @@ medios:
     licencia_url: 'https://creativecommons.org/licenses/by-sa/4.0/'
     archivo_local: 'assets/img/localizacion-placentaria-previa.png'
 tags: [pocus, obstetricia, sangrado-anteparto, caso-clinico]
-licencia: CC BY 4.0
+autores:
+  - nombre: Alcy Edmundo
+    apellido: Torres Guerrero
+    orcid: '0000-0002-9742-375X'
+    afiliacion: Powersemiotics
+licencia: CC-BY-4.0
 ---
 
 **Caso sintético con fines docentes.** La viñeta es ficticia y no corresponde a una paciente real. Las imágenes de Wikimedia Commons, cuando se incluyan, son ilustraciones independientes y no estudios de la paciente ficticia.

@@ -49,5 +49,13 @@ class ArticuloTest(unittest.TestCase):
                 articulo.main()
             generar.assert_not_called()
 
+    def test_filiacion_de_la_ficha_en_pdf(self):
+        base = self.fichas[articulo.PILOTO[0]]
+        autor = dict(base["autores"][0], afiliacion="Powersemiotics & A")
+        with tempfile.TemporaryDirectory() as tmp, patch("articulo.subprocess.run"):
+            articulo.preparar(dict(base, autores=[autor]), self.bib, Path(tmp))
+            fuente = (Path(tmp) / "articulo.tex").read_text(encoding="utf8")
+            self.assertIn(r"Powersemiotics \& A", fuente)
+
     def test_escapa_latex(self):
         self.assertEqual(articulo.tex("A&B_1 50%"), r"A\&B\_1 50\%")
