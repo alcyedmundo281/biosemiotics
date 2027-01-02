@@ -94,7 +94,13 @@ def preparar(entidad, bibliografia, ruta):
         if not re.fullmatch(r"10\.5281/zenodo\.[0-9]+", doi_articulo):
             raise ValueError("DOI de Zenodo inválido")
         cita += " DOI " + doi_articulo
-    campos = dict(titulo=tex(f.titulo), autor=tex(nombre), orcid=orcid, revision=nota, anio=anio,
+    filiaciones = []
+    for persona, autor in zip(f.autores, entidad["autores"]):
+        afiliacion = autor.get("afiliacion")
+        if afiliacion:
+            texto = afiliacion if len(f.autores) == 1 else f"{persona} · {afiliacion}"
+            filiaciones.append(r"{\sffamily\small " + tex(texto) + r"\par}")
+    campos = dict(afiliaciones="\n".join(filiaciones), titulo=tex(f.titulo), autor=tex(nombre), orcid=orcid, revision=nota, anio=anio,
                   vol=f.volumen, folio=folio, fecha=qmd.fecha_larga(f.dia.isoformat()),
                   revista=tex(TITULO_SERIADO), issn=ISSN_SERIADO, url=tex(f.url),
                   tipo=tex(entidad["tipo"].upper() + "  ·  " + entidad["nivel"].upper()),

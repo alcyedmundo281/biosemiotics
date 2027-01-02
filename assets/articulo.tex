@@ -5,6 +5,8 @@
 \setsansfont{Libertinus Sans}
 \usepackage[spanish,es-noshorthands]{babel}
 \usepackage{graphicx,xcolor,fancyhdr,titlesec,needspace,microtype}
+\usepackage{array,longtable,booktabs,calc}
+\newcounter{none}
 \usepackage{xurl,hyperref}
 \definecolor{tinta}{HTML}{102E42}
 \definecolor{mar}{HTML}{006B70}
@@ -34,6 +36,7 @@
 {\sffamily\small\color{mar}@@tipo@@\quad / \quad @@fecha@@\par}
 {\raggedright\fontsize{24}{26}\selectfont\bfseries @@titulo@@\par}
 {\sffamily\bfseries @@autor@@\par}
+@@afiliaciones@@%
 {\sffamily\small @@orcid@@@@revision@@\par}
 \vspace{3pt}
 \begin{minipage}[t]{.55\linewidth}\vspace{0pt}
