@@ -12,6 +12,7 @@ titulo: "Broncograma aéreo en POCUS: ¿se mueve el aire o todo el pulmón?"
 titulo_en: "Air bronchograms on point-of-care ultrasound: is the air moving or the whole lung?"
 url: "https://www.biosemiotics.net/broncograma-aereo-en-pocus-se-mueve-el-aire-o-todo-el-pulmon/"
 doi: null
+doi_articulo: "10.5281/zenodo.25891857"
 abstract: >
   Dentro de una consolidación, los puntos o ramas brillantes pueden desplazarse
   con la inspiración respecto del tejido que los rodea. Ese broncograma dinámico
