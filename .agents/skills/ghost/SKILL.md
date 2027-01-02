@@ -179,9 +179,14 @@ usar `--piloto`. Comprueba las autorizaciones externas y reanuda desde el
   enlace en portada y el sitemap. Comprueba HTTPS, HTTP 200, SHA-256,
   resumen, `citation_doi` y `citation_pdf_url` en el Atlas académico.
 - [ ] En Ghost usa los fragmentos verificados.
-  Actualiza el bloque del encabezado, enlace PDF con páginas, enlace
-  académico del pie y lista «Todas las fichas» del Atlas. Evita duplicados
-  y usa **Update** sin otro correo. Verifica con
+  Enlaza «Descargar artículo en PDF» al archivo real del registro de
+  versión de Zenodo con `?download=1`. Incluye eN y las páginas. Conserva
+  «PDF académico y DOI» en el pie hacia la página eN del Atlas y deja
+  `citation_pdf_url` en Pages apuntando a la copia del mismo dominio.
+  Para fichas nuevas actualiza también la cabecera y «Todas las fichas».
+  Si solo cambia la descarga, edita únicamente su URL. Usa **Update** sin
+  otro correo. Comprueba ambos enlaces únicos y el SHA-256 de la descarga
+  pública frente a Pages y al PDF depositado. Verifica además con
   `python scripts/verificar_scholar.py verificar --id ID`.
 - [ ] Solicita la indexación autorizada de las URL de Ghost y Pages en
   sus propiedades de Search Console. Comprueba Scholar por separado.
