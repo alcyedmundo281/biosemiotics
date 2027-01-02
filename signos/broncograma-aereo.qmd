@@ -1,0 +1,153 @@
+---
+estado: revisado
+fecha_revision: 2027-01-01
+revisado_por: Alcy Torres
+ghost_id: null
+id: signo-broncograma-aereo
+tipo: signo
+titulo: "Broncograma aéreo en POCUS: ¿se mueve el aire o todo el pulmón?"
+titulo_en: "Air bronchograms on point-of-care ultrasound: is the air moving or the whole lung?"
+url: ""
+doi: null
+abstract: >
+  Dentro de una consolidación, los puntos o ramas brillantes pueden desplazarse
+  con la inspiración respecto del tejido que los rodea. Ese broncograma dinámico
+  favorece neumonía frente a atelectasia obstructiva y orienta la evaluación
+  clínica. Si permanece estático, la infección sigue siendo posible. Observa
+  una secuencia respiratoria: el movimiento de toda la consolidación puede
+  simular el signo y una fotografía no permite clasificarlo.
+sistema: respiratorio
+organo: pulmon
+nivel: intermedio
+ventana: intercostal
+sonda: [convexa, lineal, sectorial]
+escenario: [consulta, urgencias, hospitalizacion]
+pregunta_clinica: "Ante una consolidación basal, ¿el movimiento del broncograma ayuda a distinguir neumonía de atelectasia?"
+descriptores: [broncograma-aereo, consolidacion-pulmonar, neumonia, atelectasia, ecografia-pulmonar]
+mesh: [Ultrasonography, Lung, Pneumonia, Pulmonary Atelectasis]
+significante: "Puntos o ramas hiperecogénicos dentro de una consolidación; en el patrón dinámico se desplazan con la inspiración respecto del tejido circundante."
+significado: "El movimiento inspiratorio del aire bronquial indica permeabilidad de la vía aérea en la región observada y favorece neumonía frente a atelectasia por reabsorción. El patrón estático puede aparecer en ambas."
+decision: "Integra el patrón dinámico con la sospecha de infección y la gravedad. Si es estático o no evaluable, conserva el diagnóstico diferencial y amplía la evaluación cuando la clínica lo requiera."
+umbral: ""
+se_basa_en: [ecogenicidad, artefacto-reverberacion, tipos-de-sonda]
+contrasta_con: [signo-consolidacion-pulmonar, signo-derrame-pleural]
+falsos_positivos:
+  - "Desplazamiento respiratorio de toda la consolidación interpretado como movimiento del aire dentro de ella."
+  - "Cambio del plano por movimiento de la sonda que hace aparecer o desaparecer focos brillantes."
+  - "Ecos móviles dentro de líquido pleural confundidos con un broncograma intraparenquimatoso."
+autores:
+  - nombre: "Alcy Edmundo Torres Guerrero"
+    orcid: "0000-0002-9742-375X"
+    afiliacion: "Universidad Central del Ecuador"
+medios: []
+refs: [lichtenstein2009broncograma, haaksma2022, lyzniak2023, buda2020pulmon, gillman2012]
+tags: [pocus, pulmon, broncograma-aereo]
+licencia: CC-BY-4.0
+---
+
+## La pregunta clínica
+
+Un adulto consulta por tos, fiebre y dolor al inspirar. En la base derecha
+encuentras una zona de aspecto hepático con ramas brillantes. Ya reconoces
+la [consolidación pulmonar](https://www.biosemiotics.net/consolidacion-pulmonar-en-pocus-por-que-el-pulmon-se-parece-al-higado/).
+Ahora necesitas interpretar lo que ocurre dentro de ella.
+
+**¿Se desplaza el aire por los bronquios al inspirar, o toda la zona se mueve
+sin cambiar sus relaciones internas?**
+
+## Por qué el examen físico no basta
+
+La tos y la fiebre forman parte de la sospecha de infección. La auscultación
+no muestra el movimiento del aire bronquial dentro de una consolidación.
+La ecografía añade esa observación, que debe interpretarse junto con el
+contexto clínico. [buda2020pulmon]
+
+## Cómo se obtiene la ventana
+
+1. Usa una sonda convexa o sectorial para localizar la consolidación. Si es
+   superficial, la lineal puede ayudar a examinar sus detalles. Explora
+   sentado o acostado según la tolerancia del paciente. [buda2020pulmon]
+2. En la base, conserva el diafragma como referencia. Distingue el tejido
+   pulmonar del líquido pleural y ajusta la profundidad a la región de interés.
+3. Busca una rama brillante en su eje largo. Mantén la sonda estable y observa
+   su relación con el tejido vecino durante la respiración. [lyzniak2023]
+4. Guarda una secuencia y comprueba el hallazgo en otra vista. Completa el
+   barrido según la pregunta clínica; el primer hallazgo no representa todo
+   el tórax. [buda2020pulmon]
+
+## El signo
+
+El **broncograma aéreo** aparece como puntos o ramas brillantes dentro del
+pulmón consolidado. Para clasificarlo necesitas ver el movimiento:
+
+- **Dinámico:** los ecos avanzan hacia la periferia durante la inspiración,
+  respecto del tejido circundante.
+- **Estático:** los ecos conservan su posición dentro de ese tejido. Pueden
+  viajar con toda la consolidación sin mostrar movimiento interno.
+
+El primero indica entrada de aire por una vía permeable y favorece neumonía
+frente a atelectasia por reabsorción. El segundo se encuentra en ambas:
+no convierte por sí solo la imagen en atelectasia. [lichtenstein2009broncograma]
+
+La evidencia ayuda a entender esa asimetría. En el estudio de Lichtenstein,
+con pacientes ventilados y consolidación con broncograma, la sensibilidad
+fue 61% y la especificidad 94% para neumonía frente a atelectasia por
+reabsorción. [lichtenstein2009broncograma] En otra cohorte de UCI, Haaksma
+observó sensibilidad de 45% y especificidad de 99%. Son resultados de esas
+poblaciones, no garantías para cualquier paciente de consulta. [haaksma2022]
+
+## La bifurcación
+
+**Si el broncograma es dinámico y la clínica sugiere infección**, el hallazgo
+apoya la sospecha de neumonía. Integra gravedad, oxigenación y evaluación
+clínica para decidir tratamiento y lugar de atención. La imagen no identifica
+el microorganismo ni selecciona el antibiótico. [buda2020pulmon]
+
+**Si es estático**, mantén abiertas neumonía y atelectasia. No retires la
+sospecha de infección por la inmovilidad del broncograma.
+[lichtenstein2009broncograma] Si hay un derrame que comprime el pulmón,
+describe ambos hallazgos; pueden coexistir procesos distintos. Si la duda
+cambia la conducta, amplía la evaluación con imagen torácica o valoración
+especializada según el contexto. [buda2020pulmon]
+
+**Si no puedes evaluar el movimiento**, informa esa limitación. «No
+evaluable» expresa algo distinto de «estático» y evita una falsa certeza.
+
+## Dónde NO confiar
+
+- **Movimiento en bloque.** Compara los ecos con el tejido que los rodea,
+  no con el borde de la pantalla. Revisa el eje largo del broncograma.
+  [lyzniak2023]
+- **Plano cambiante.** Si la sonda se desplaza, repite la adquisición antes
+  de atribuir la aparición de ecos a la respiración.
+- **Ecos en líquido.** Las partículas que se mueven en un derrame pleural
+  no son un broncograma dentro del pulmón. [lyzniak2023]
+- **Una fotografía.** Permite mostrar focos brillantes, pero no demostrar
+  su comportamiento respiratorio.
+- **Ausencia del patrón dinámico.** Su sensibilidad limitada impide usarla
+  para descartar neumonía. [haaksma2022]
+- **Extrapolación.** El estudio de Haaksma excluyó, entre otros, pacientes
+  con síndrome de distrés respiratorio agudo, COVID-19 y trauma torácico
+  grave. No traslades automáticamente sus cifras a esos escenarios.
+  [haaksma2022]
+- **Etiologías superpuestas.** Hay consolidaciones con broncograma en
+  procesos distintos de neumonía. El signo debe responder a una pregunta
+  clínica concreta, no convertirse en una prueba universal de infección.
+  [lyzniak2023]
+
+## Practica esto
+
+Con un tutor, compara una secuencia con movimiento interno y otra con
+desplazamiento de toda la consolidación. Detén el vídeo y elige un foco
+brillante y una referencia del tejido vecino. Reanúdalo: ¿cambia la distancia
+entre ambos con la inspiración?
+
+Redacta dos informes breves. Describe lo observado antes de interpretar
+su causa, e incluye si el movimiento fue dinámico, estático o no evaluable.
+No guardes datos identificables para este ejercicio.
+
+## Discusión abierta
+
+Encuentras una consolidación basal con broncograma estático en un paciente
+febril. ¿Qué información clínica o de imagen te falta antes de atribuirla
+a atelectasia y apartar la posibilidad de neumonía?

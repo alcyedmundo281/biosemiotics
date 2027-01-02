@@ -1508,6 +1508,84 @@
    "n_refs": 2
   },
   {
+   "id": "signo-broncograma-aereo",
+   "tipo": "signo",
+   "titulo": "Broncograma aéreo en POCUS: ¿se mueve el aire o todo el pulmón?",
+   "estado": "revisado",
+   "fecha_revision": "2027-01-01",
+   "ghost_id": null,
+   "ghost_sha256": "6bde4da977e1aebfa76d55a3c77f63ce32218fbdd977a4e2676232cf67b92249",
+   "titulo_en": "Air bronchograms on point-of-care ultrasound: is the air moving or the whole lung?",
+   "abstract": "Dentro de una consolidación, los puntos o ramas brillantes pueden desplazarse con la inspiración respecto del tejido que los rodea. Ese broncograma dinámico favorece neumonía frente a atelectasia obstructiva y orienta la evaluación clínica. Si permanece estático, la infección sigue siendo posible. Observa una secuencia respiratoria: el movimiento de toda la consolidación puede simular el signo y una fotografía no permite clasificarlo.\n",
+   "sistema": "respiratorio",
+   "organo": "pulmon",
+   "nivel": "intermedio",
+   "ventana": "intercostal",
+   "pregunta_clinica": "Ante una consolidación basal, ¿el movimiento del broncograma ayuda a distinguir neumonía de atelectasia?",
+   "significante": "Puntos o ramas hiperecogénicos dentro de una consolidación; en el patrón dinámico se desplazan con la inspiración respecto del tejido circundante.",
+   "significado": "El movimiento inspiratorio del aire bronquial indica permeabilidad de la vía aérea en la región observada y favorece neumonía frente a atelectasia por reabsorción. El patrón estático puede aparecer en ambas.",
+   "licencia": "CC-BY-4.0",
+   "revisado_por": "Alcy Torres",
+   "decision": "Integra el patrón dinámico con la sospecha de infección y la gravedad. Si es estático o no evaluable, conserva el diagnóstico diferencial y amplía la evaluación cuando la clínica lo requiera.",
+   "sonda": [
+    "convexa",
+    "lineal",
+    "sectorial"
+   ],
+   "escenario": [
+    "consulta",
+    "urgencias",
+    "hospitalizacion"
+   ],
+   "descriptores": [
+    "broncograma-aereo",
+    "consolidacion-pulmonar",
+    "neumonia",
+    "atelectasia",
+    "ecografia-pulmonar"
+   ],
+   "mesh": [
+    "Ultrasonography",
+    "Lung",
+    "Pneumonia",
+    "Pulmonary Atelectasis"
+   ],
+   "tags": [
+    "pocus",
+    "pulmon",
+    "broncograma-aereo"
+   ],
+   "falsos_positivos": [
+    "Desplazamiento respiratorio de toda la consolidación interpretado como movimiento del aire dentro de ella.",
+    "Cambio del plano por movimiento de la sonda que hace aparecer o desaparecer focos brillantes.",
+    "Ecos móviles dentro de líquido pleural confundidos con un broncograma intraparenquimatoso."
+   ],
+   "se_basa_en": [
+    "ecogenicidad",
+    "artefacto-reverberacion",
+    "tipos-de-sonda"
+   ],
+   "contrasta_con": [
+    "signo-consolidacion-pulmonar",
+    "signo-derrame-pleural"
+   ],
+   "autores": [
+    {
+     "nombre": "Alcy Edmundo Torres Guerrero",
+     "orcid": "0000-0002-9742-375X",
+     "afiliacion": "Universidad Central del Ecuador"
+    }
+   ],
+   "refs": [
+    "lichtenstein2009broncograma",
+    "haaksma2022",
+    "lyzniak2023",
+    "buda2020pulmon",
+    "gillman2012"
+   ],
+   "n_refs": 5
+  },
+  {
    "id": "signo-carotidas",
    "tipo": "signo",
    "titulo": "Carótidas: estenosis y grosor íntima-media",
