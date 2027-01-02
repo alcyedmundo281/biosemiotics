@@ -1,6 +1,7 @@
 ---
-estado: borrador
-fecha_revision: null
+estado: revisado
+fecha_revision: 2027-01-01
+revisado_por: Alcy Torres
 ghost_id: null
 id: signo-broncograma-aereo
 tipo: signo
