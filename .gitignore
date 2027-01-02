@@ -13,3 +13,5 @@ __pycache__/
 tmp/
 output/
 .venv/
+# Credencial local de Zenodo: nunca se versiona (el repositorio es público).
+docs/clave_zenodo.txt
